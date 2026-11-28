@@ -4,8 +4,8 @@ from datetime import datetime,timezone
 from pathlib import Path
 from launch_lfm_followup import alive
 root=Path(__file__).resolve().parents[1];state=root/'.cache/lfm-inquiry-service.json'
-module=sys.argv[1] if len(sys.argv)>1 else 'programme_v1'
-assert module in ('calibration_v1','calibration_v2','programme_v1')
+module=sys.argv[1] if len(sys.argv)>1 else 'programme_v2'
+assert module in ('calibration_v1','calibration_v2','programme_v1','programme_v2')
 if state.exists() and alive(json.loads(state.read_text(encoding='utf-8'))['pid']):raise RuntimeError('Inquiry process is already alive')
 stamp=datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ');log=root/'.cache'/(stamp+'-lfm-inquiry.log')
 with log.open('ab') as stream:

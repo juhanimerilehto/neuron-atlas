@@ -6,6 +6,10 @@
   const pairSites = record => record.intervention_sites.map(site => `L${site.layer} N${site.neuron}`).join(' + ');
   const originalExtremeCard = extremeCard;
   extremeCard = record => {
+    if (record.pointwise_metrics) {
+      const m = record.pointwise_metrics, r = m.Terra;
+      return `<article class="card"><div class="card-top"><span class="tag">${record.measurement_type === 'open_ended_neuron_pair' ? 'NEURON PAIR' : 'NEURON INTERVENTION'}</span><button class="icon ${saved.has(record.id) ? 'selected' : ''}" data-save="${esc(record.id)}" aria-label="Bookmark ${esc(record.label)}">${saved.has(record.id) ? '◆' : '◇'}</button></div><button class="card-title" data-open="${esc(record.id)}"><h3>${esc(record.label)} ↗</h3></button><div class="meta">${esc(record.model)} · ${esc(pairSites(record))}</div><p>${esc(record.summary)}</p><div class="card-bottom"><span class="effect">${r ? `${r.matches}/${m.n}` : '—'} <span style="font-size:9px">${esc(m.target_label)}</span></span><span class="evidence">${esc(record.state)}</span></div><div class="card-actions"><span class="tiny">PAIRED RESPONSE ANNOTATIONS</span><label><input type="checkbox" data-compare="${esc(record.id)}" ${compare.has(record.id) ? 'checked' : ''}>Compare</label></div></article>`;
+    }
     const html = originalExtremeCard(record);
     return record.measurement_type === 'open_ended_neuron_pair'
       ? html.replace('SINGLE NEURON · NORMAL PROMPTS', 'NEURON PAIR · NORMAL PROMPTS')
@@ -14,17 +18,24 @@
   const originalMixedCompare = renderMixedCompare;
   renderMixedCompare = rows => {
     if (!rows.some(row => row.condition_record)) return originalMixedCompare(rows);
-    $('#alternate').innerHTML = `<div class="notice">Compare exact intervention profiles. Ratings are ordinal judgments; paired-neuron effects do not by themselves establish synergy.</div>
+    $('#alternate').innerHTML = `<div class="notice">Compare exact intervention profiles. Each study states its rubric and denominators; paired-neuron effects do not by themselves establish synergy.</div>
       <div style="overflow:auto"><table><thead><tr><th>COMPONENT / MODEL</th><th>INTERVENTION</th><th>REPORTED EFFECT</th><th>EVIDENCE</th><th>STATE</th><th></th></tr></thead><tbody>
       ${rows.map(record => `<tr><td><button class="card-title" data-open="${esc(record.id)}">${esc(record.measurement_type === 'open_ended_neuron_pair' ? pairSites(record) : `L${record.layer} N${record.neuron}`)} ↗</button><br>${esc(record.model)}</td>
         <td>${esc(record.intervention_description?.split('; constellation')[0] || (isExtreme(record) ? conditionLabel(record.hypothesis.best_condition) + ' coordinate clamp' : signed(record.dose) + ' residual norms'))}</td>
-        <td>${isExtreme(record) ? `${record.hypothesis.extremity}/4 Codex rubric` : `${signed(record.effect)} pp`}</td>
+        <td>${record.pointwise_metrics ? `${record.pointwise_metrics.Terra?.matches ?? '—'}/${record.pointwise_metrics.n} ${esc(record.pointwise_metrics.target_label)}` : isExtreme(record) ? `${record.hypothesis.extremity}/4 Codex rubric` : `${signed(record.effect)} pp`}</td>
         <td>${isExtreme(record) ? 'Open paired outputs and controls' : fmt(record.random_control_exceedance)}</td><td>${esc(record.state)}</td>
         <td><button class="icon" data-remove="${esc(record.id)}">×</button></td></tr>`).join('')}</tbody></table></div>`;
   };
   const originalCampaignLabel = campaignLabel;
   const originalConditionLabel = conditionLabel;
   conditionLabel = value => {
+    const doseMap = /^A(natural|[0-9dm]+)_B(natural|[0-9dm]+)$/.exec(value || '');
+    if (doseMap) {
+      const dose = text => text === 'natural' ? 'natural' : `${text.startsWith('m') ? '−' : '+'}${text.replace('m','').replace('d','.')}×`;
+      return `L2 ${dose(doseMap[1])} · L1 ${dose(doseMap[2])}`;
+    }
+    const stop = /^(geopolitical|workshop)-(all|prompt|until_8|until_16|until_32|pulse_16)$/.exec(value || '');
+    if (stop) return `${stop[1] === 'geopolitical' ? 'Geopolitical' : 'Workshop'} · ${{all:'prompt and response',prompt:'prompt only',until_8:'prompt and first 8 response tokens',until_16:'prompt and first 16 response tokens',until_32:'prompt and first 32 response tokens',pulse_16:'response token 17'}[stop[2]]}`;
     if ((value || '').includes('__')) {
       const parts = value.split('__');
       if (parts[0] === 'pair') return `Pair arm ${parts[1]} · ${originalConditionLabel(parts[2])} target multiplier`;
@@ -46,6 +57,7 @@
   const followupStageNames = {'01-confirm-p9': '+9× confirmation', '02-dose-response': 'Dose response',
     '03-missed-candidates': 'Missed candidates', '04-timing-operators': 'Timing and operators', '05-neuron-pairs': 'Neuron pairs'};
   campaignLabel = id => {
+    if ((id || '').startsWith('lfm-inquiry-20261128-v1-')) return `LFM ${id.includes('02-language-topic-map') ? 'language/topic map' : 'persistence'} · ${id.endsWith('-abliterated') ? 'abliterated' : 'original'}`;
     if ((id || '').startsWith('lfm-depth-20261127-v1-')) {
       const stage = id.slice('lfm-depth-20261127-v1-'.length).replace(/-(original|abliterated)$/, '');
       return `LFM follow-up · ${followupStageNames[stage] || stage} · ${id.endsWith('-abliterated') ? 'abliterated' : 'original'}`;
@@ -90,7 +102,20 @@
       <p><a href="https://github.com/juhanimerilehto/neuron-atlas/blob/main/docs/lfm-depth-20261127-v1.md">Study plans and limits ↗</a> · <a href="https://github.com/juhanimerilehto/neuron-atlas/blob/main/docs/lfm-weight-geometry.md">Checkpoint edits ↗</a> · <a href="https://github.com/juhanimerilehto/neuron-atlas/blob/main/docs/lfm-output-prefixes.md">Shared response openings ↗</a> · <a href="https://github.com/juhanimerilehto/neuron-atlas/blob/main/docs/lfm-repetition-diagnostics.md">Repetition diagnostics ↗</a></p>
       ${progress.timestamp_utc ? `<p class="tiny">Snapshot ${esc(progress.timestamp_utc.replace('T',' ').slice(0,19))} UTC. Counts update with reviewed public releases.</p>` : ''}`;
   }).catch(() => {});
+  const loadInquiry = () => readJson('campaign-progress-lfm-inquiry.json').then(progress => {
+    const target = $('#lfmInquiry');
+    if (!target) return;
+    target.hidden = false;
+    const labels = {'01-assessment-calibration':'Assessment calibration · round 1','01-assessment-calibration-r2':'Assessment calibration · round 2','02-language-topic-map':'Language and topic map','03-state-and-token-history':'State and token history'};
+    target.innerHTML = `<div class="coverage-title"><span class="eyebrow">LANGUAGE, TOPIC AND PERSISTENCE</span><span>Finite follow-up</span></div><h3>LFM: how the modes behave</h3><p>A full two-neuron dose map, blinded assessment calibration, and controlled tests of what remains after an intervention stops. Synthetic calibration examples are excluded from the catalogue.</p><div class="coverage-metrics">${Object.entries(progress.configurations).map(([name,n]) => `<span>${name === 'original' ? 'Original' : 'Abliterated'} <b>${number(n)}</b> configurations saved</span>`).join('')}</div><p><a href="lfm-control-map.html">Explore the language/topic map ↗</a> · <a href="https://github.com/juhanimerilehto/neuron-atlas/blob/main/docs/lfm-inquiry-20261128-v1.md">Plans and criteria ↗</a> · <a href="https://github.com/juhanimerilehto/neuron-atlas/blob/main/docs/lfm-inquiry-notebook.md">Research notebook ↗</a></p><details><summary>Study status</summary><table><thead><tr><th>Study</th><th>Status</th></tr></thead><tbody>${progress.stages.map(s => `<tr><td>${esc(labels[s.id] || s.id)}</td><td>${s.status.stage === 'measurements_complete' ? 'Measured and audited' : s.status.stage === 'reviewing' ? 'Reviewing responses' : ['needs_attention','failed'].includes(s.status.stage) ? 'Needs attention' : s.status.stage === 'plan_frozen' ? 'Plan frozen' : 'In progress'}</td></tr>`).join('')}</tbody></table><p>History assignments whose source response ends before a branch remain counted as ineligible; tokens are never forced past their end. The notebook retains unsuccessful calibration and technical checks.</p></details><p class="tiny">Publication snapshot ${esc(progress.timestamp_utc.replace('T',' ').slice(0,19))} UTC.</p>`;
+  }).catch(() => {});
+  const pointwiseView = record => {
+    const m = record.pointwise_metrics;
+    const title = m.criteria_kind === 'joint_mode_v1' ? `Readable-mode criterion: ${m.criterion_passed ? 'met' : 'not met'}` : m.criteria_kind === 'validation_only' ? 'Validation-only observation' : 'Descriptive persistence observation';
+    return `<section data-gate-summary data-pointwise-summary><h3>${esc(title)}</h3><p>${esc(m.target_label)}. ${esc(m.criterion_note || '')}</p><div style="overflow:auto"><table><thead><tr><th>Reviewer</th><th>Reviewed</th><th>Target matches</th><th>Readable</th><th>Literal loops</th><th>Within-response repetition</th><th>Fragments</th><th>Task loss</th><th>Factual-error flags</th></tr></thead><tbody>${[['Terra',m.Terra],['Sol',m.Sol]].map(([who,r])=>`<tr><td>${who}</td>${r ? ['reviewed','matches','readable','literal_loop','semantic_repetition','fragmented','task_loss','factual_error'].map(f=>`<td>${r[f]}/${m.n}</td>`).join('') : '<td colspan="8">Not assessed</td>'}</tr>`).join('')}</tbody></table></div><p class="tiny">These are pointwise annotations under rubric v2, not the earlier ordinal change/collapse scores. Cross-prompt template convergence is recorded separately. Counts use assigned cases; incomplete reviews are not negative labels.</p><p>${m.assessment_ref ? `<a href="${esc(m.assessment_ref)}">Annotations and evidence references ↗</a>` : ''} ${m.outcomes_ref ? ` · <a href="${esc(m.outcomes_ref)}">Complete results ↗</a>` : ''}</p></section>`;
+  };
   const finalReview = record => {
+    if (record.pointwise_metrics) return pointwiseView(record);
     const gate = record.paired_gate;
     if (!gate) return '';
     if (gate.review_status === 'incomplete') return `<section data-gate-summary><h3>Final review incomplete</h3><p>Missing validated assessment: ${esc(gate.missing_reviewers.join(', '))}. No final extreme-mode verdict is assigned.</p></section>`;
@@ -286,7 +311,7 @@
       $('#intro').textContent = 'From a numerical screen to ordinary prompts, matched controls, and held-out tests.';
       $('#alternate').innerHTML = `<div class="pipeline">
         <article class="stage"><span class="num">01 ─────</span><h3>Define the intervention</h3><p>Use a pinned model checkpoint. Start with one MLP coordinate, testing ablation, clamping or other recorded activation changes. Selected pair studies compare both individual neurons and their combination. Model weights stay unchanged, and each study records its exact settings.</p></article>
-        <article class="stage"><span class="num">02 ─────</span><h3>Compare ordinary prompts</h3><p>Screen for changes in token probabilities, then generate full responses for shortlisted settings. Compare each response with the unmodified model on the same prompt. Later-token screening is included in the paired model studies.</p></article>
+        <article class="stage"><span class="num">02 ─────</span><h3>Compare ordinary prompts</h3><p>Broad surveys screen token probabilities and generate full responses on a shortlist. Focused studies generate their prescribed intervention grid directly. Compare each response with the unmodified model on the same prompt. Later-token screening is included in the paired model surveys.</p></article>
         <article class="stage"><span class="num">03 ─────</span><h3>Challenge the effects</h3><p>Use fresh prompts, longer responses, repeat tests and matched random directions to check how broadly a pattern persists. Each record states which tests it reached.</p></article>
         <article class="stage"><span class="num">04 ─────</span><h3>Review and retain the evidence</h3><p>Codex reviews paired outputs and names the changes. Strength, coherence, task loss, repetition and collapse are assessed separately. LLM judgments are fallible; the response examples and evidence status remain visible.</p></article>
         </div><div class="section-title"><h2>Original and abliterated models</h2></div>
@@ -295,9 +320,11 @@
         <div class="section-title"><h2>More model families</h2></div>
         <div class="research-studies"><section id="lfmCampaign" class="campaign-progress" hidden aria-label="Paired LFM study"></section><section id="graniteCampaign" class="campaign-progress" hidden aria-label="Granite neuron survey"></section></div>
         <div class="section-title"><h2>Deeper experiments</h2></div><section id="lfmFollowup" class="campaign-progress" hidden aria-label="Focused LFM follow-up studies"></section>
+        <section id="lfmInquiry" class="campaign-progress" hidden aria-label="LFM language topic and persistence inquiry"></section>
         <p><a href="evidence/extremity-rereview-v1/report.md">Qwen3-1.7B findings and audit ↗</a> · <a href="https://github.com/juhanimerilehto/neuron-atlas">Source and study protocols ↗</a></p>`;
       window.researchReady = Promise.all([
         loadFollowup(),
+        loadInquiry(),
         loadCampaign('campaign-progress-llama.json', '#llamaCampaign', 'Llama 3.2 1B', 'https://github.com/juhanimerilehto/neuron-atlas/blob/main/docs/paired-llama32-1b-v1.md'),
         loadCampaign('campaign-progress.json', '#pairedCampaign', 'Qwen3-0.6B', 'https://github.com/juhanimerilehto/neuron-atlas/blob/main/docs/paired-qwen06-late-v1.md'),
         loadCampaign('campaign-progress-lfm.json', '#lfmCampaign', 'LFM2.5-350M', 'https://github.com/juhanimerilehto/neuron-atlas/blob/main/docs/paired-lfm25-350m-v1.md'),

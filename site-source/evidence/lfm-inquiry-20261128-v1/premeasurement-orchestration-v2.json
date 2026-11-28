@@ -1,0 +1,17 @@
+{
+  "recorded_at_utc": "2026-11-28T13:55:13.741038+00:00",
+  "reason": "Enforce the existing three-invocation ceiling across parent restarts, and prevent an orphaned child from being duplicated after parent recovery. No GPU protocol, source, prompt, threshold, model, seed or budget is changed.",
+  "prior_orchestrator_sha256": "ed3103b71e1a1f13abedd60dede6caf5b2b0aca133921bafb3088939809f0c6f",
+  "source_sha256": {
+    "lfminquiry/programme_v2.py": "371ec748b68ccb41be4661b5d5d0e0a5cea5ac03144f992a1e14a95934a17260",
+    "lfminquiry/guard_v1.py": "a3899d098e3081cfdac98dfa6b4dae2dca5dbf11d24f488901a18228984ebd68",
+    "scripts/launch_lfm_inquiry.py": "f07cb4140f1a4767cbeb4046234ba12f8ba29d8def886dc5e8b051fa17c52491"
+  },
+  "completed_gpu_jobs_at_amendment": 0,
+  "stage_manifest_identities": {
+    "02-language-topic-map": "77ece534259f3ad1aca805360569f6911c082a66ce1b4a95d42b01e7e1f88013",
+    "03-state-and-token-history": "07fb97e0c0439e7a5d8a3d898f0f3adf27fcf1ecda31c8ed9b69d4106527f36c",
+    "01-assessment-calibration": "914e5d2d37382808e1ed699b98726f51021a9e168cb2d9118191f3ff75778271",
+    "01-assessment-calibration-r2": "4f5464ec5beb11f548f146ab07368e42c12a4c6cc21d404f39ca3ec92eeb366e"
+  }
+}

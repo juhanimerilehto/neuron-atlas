@@ -10,7 +10,7 @@ PROGRAM=ROOT/'campaigns/lfm-inquiry-20261128-v1'
 def export(target):
     if not PROGRAM.exists():return
     dest=target/'evidence'/PROGRAM.name;dest.mkdir(parents=True,exist_ok=True)
-    for name in ('programme.json','native-preflight-v1.json','native-preflight-v2.json','plan-invariants-v1.json','final-audit.json','process-exit-verification.json'):
+    for name in ('programme.json','premeasurement-orchestration-v2.json','native-preflight-v1.json','native-preflight-v2.json','plan-invariants-v1.json','final-audit.json','process-exit-verification.json'):
         if (PROGRAM/name).exists():shutil.copyfile(PROGRAM/name,dest/name)
     stages=[];totals={'original':0,'abliterated':0}
     for d in sorted((PROGRAM/'stages').iterdir()):
@@ -26,6 +26,7 @@ def export(target):
         for name in ('manifest.json','dataset.json','outcomes.json','audit.json','preregistration-receipt.json','frozen-finalists.json',
             'discovery-summary.json','validation-summary.json','final-Terra-summary.json','final-Sol-summary.json','public-results.json','review-index.json'):
             if (d/name).exists():shutil.copyfile(d/name,out/name)
+        for file in d.glob('map-cases-*.json'):shutil.copyfile(file,out/file.name)
         stages.append({'id':d.name,'status':status,'counts':counts})
     diagnostic=PROGRAM/'diagnostics/premeasurement-preflight-01'
     if diagnostic.exists():
@@ -36,3 +37,5 @@ def export(target):
     (target/'campaign-progress-lfm-inquiry.json').write_text(json.dumps(progress,ensure_ascii=False)+'\n',encoding='utf-8')
     for doc in (ROOT/'docs').glob('*lfm-inquiry*.md'):
         (target.parent/'docs').mkdir(exist_ok=True);shutil.copyfile(doc,target.parent/'docs'/doc.name)
+    for source in (ROOT/'site-source/evidence').glob(PROGRAM.name+'-*/*.json'):
+        out=target/'evidence'/source.parent.name/source.name;out.parent.mkdir(exist_ok=True);shutil.copyfile(source,out)

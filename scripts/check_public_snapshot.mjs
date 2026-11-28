@@ -71,7 +71,7 @@ try {
     assert.ok(Array.isArray(pairs));
     assert.ok(pairs.every(pair => typeof pair.prompt === 'string' && typeof pair.baseline === 'string' && typeof pair.steered === 'string'));
     if (record.condition_record) {
-      assert.match(record.campaign_id, /^lfm-depth-20261127-v1-0[2-5]-[a-z-]+-(original|abliterated)$/);
+      assert.match(record.campaign_id, /^(lfm-depth-20261127-v1-0[2-5]-[a-z-]+|lfm-inquiry-20261128-v1-0[23]-[a-z-]+)-(original|abliterated)$/);
       assert.ok(record.intervention_description?.length > 0);
       assert.ok(record.intervention_sites?.length > 0);
       assert.ok(record.intervention_sites.every(site => Number.isInteger(site.layer) && Number.isInteger(site.neuron)));
@@ -255,7 +255,17 @@ try {
         element('#search').value = '';
       }
     }
-    if (record.paired_gate) {
+    if (record.pointwise_metrics) {
+      const detail = element('#detail').innerHTML;
+      assert.match(detail, /data-pointwise-summary/);
+      assert.match(detail, /pointwise annotations under rubric v2/);
+      assert.ok(!detail.includes('null/4') && !detail.includes('undefined/4'));
+      context.pointwiseId = record.id;
+      assert.ok(!run('card(records.find(r=>r.id===pointwiseId))').includes('/4'));
+      assert.ok(record.pointwise_metrics.n > 0);
+      if (record.pointwise_metrics.Terra) assert.ok(record.pointwise_metrics.Terra.reviewed <= record.pointwise_metrics.n);
+      if (record.pointwise_metrics.Sol) assert.ok(record.pointwise_metrics.Sol.reviewed <= record.pointwise_metrics.n);
+    } else if (record.paired_gate) {
       const detail = element('#detail').innerHTML;
       assert.match(detail, /data-gate-summary/);
       if (record.paired_gate.review_status === 'incomplete') assert.ok(detail.includes(`Missing validated assessment: ${record.paired_gate.missing_reviewers.join(', ')}`));
