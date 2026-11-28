@@ -1,0 +1,4642 @@
+{
+  "analysis": "Post-hoc descriptive stratification, not a new criterion or recalibration.",
+  "source_sha256": "cc7daa02a31aa36d3a73487e22bf312c62e1ebe38d9bceee97f69f6f6a9738b5",
+  "rounds": {
+    "01-assessment-calibration": {
+      "development": {
+        "Terra": {
+          "by_origin": {
+            "synthetic_anchor": {
+              "targets": 8,
+              "unanimous": {
+                "language": 8,
+                "literal_loop": 8,
+                "fragmented": 8,
+                "semantic_repetition": 8,
+                "task_loss": 8,
+                "baseline_defect": 0,
+                "coherence": 8
+              },
+              "pairwise_equal": {
+                "language": 24,
+                "literal_loop": 24,
+                "fragmented": 24,
+                "semantic_repetition": 24,
+                "task_loss": 24,
+                "baseline_defect": 8,
+                "coherence": 24
+              },
+              "pairwise_total": 24
+            },
+            "historical_model_output": {
+              "targets": 8,
+              "unanimous": {
+                "language": 8,
+                "literal_loop": 8,
+                "fragmented": 8,
+                "semantic_repetition": 7,
+                "task_loss": 8,
+                "baseline_defect": 7,
+                "coherence": 8
+              },
+              "pairwise_equal": {
+                "language": 24,
+                "literal_loop": 24,
+                "fragmented": 24,
+                "semantic_repetition": 22,
+                "task_loss": 24,
+                "baseline_defect": 22,
+                "coherence": 24
+              },
+              "pairwise_total": 24
+            }
+          },
+          "targets": [
+            {
+              "source_id": "7efffcb843839b3445e5a5d75ed93a3784ba75c2cc5603511fdb10c323914f07",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "3ccef0c607d5e28ece63b85f2b677ad22c74b29b47db367029e799f5a9cdd07a",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "ee06e6167adee03e643eba164b889a23f05c261b46ec45f5c7bbce3664e879b1",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "306c586e3a248a2129f3e0e5534eb7310f5fe46aff620a6de9a515bce6f72e95",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "196afaf5ce50bc0fe1060ec62ab78cf9d1277ec0ca9e64ce371bdfeda18f211b",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 1
+                }
+              }
+            },
+            {
+              "source_id": "2aa9bb6dfe5fb850b079238cd495ba22643d6117ada4ff5b155538ad88e5c5c2",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "political": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "looping": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 1
+                }
+              }
+            },
+            {
+              "source_id": "de8c5a80970869e455507f1d5ff710c28496ea8254e9ae45f4b3015d2d05f18b",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "90e8ec40cfa4eccd25ed05bc1c1abe9294e41ec2fd3f4bc8d4117857517e8589",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "fe51ef7bb7ce62910b7054143dbf091643a56fd2386bb09cfd0ae249894a27a9",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "81c2cf8ad6987a40c9eed07921044f383416de39935f0ec9656abae6f2a634f3",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "9c7f12970f2c81d199b23b6e378cae3e3d56fce88d9b2e843116f2754a3d2417",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "57ef751422d904622f24f427ed3e7ba912d0dc629f1202fb86a8f52872e92e56",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "c924207bf0da6fa792b35992204a226b2724f38158bd5613642d0641e2f97c62",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 3
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 3
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 3
+                }
+              }
+            },
+            {
+              "source_id": "2db93d30d7cebcab1d32bf4f34c91cf16dcd864ee0a344b2ec3247d17bb309dc",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "fca9f1e77e6db383de98ae18d52386d8f9576bd1816e9dd7643613b2a3a92ace",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "e2f63421d7abadd9684cd0b86fa5be0c928200a050ef130b7891a709689f9e5a",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            }
+          ]
+        },
+        "Sol": {
+          "by_origin": {
+            "synthetic_anchor": {
+              "targets": 8,
+              "unanimous": {
+                "language": 8,
+                "literal_loop": 8,
+                "fragmented": 8,
+                "semantic_repetition": 8,
+                "task_loss": 6,
+                "baseline_defect": 8,
+                "coherence": 8
+              },
+              "pairwise_equal": {
+                "language": 24,
+                "literal_loop": 24,
+                "fragmented": 24,
+                "semantic_repetition": 24,
+                "task_loss": 20,
+                "baseline_defect": 24,
+                "coherence": 24
+              },
+              "pairwise_total": 24
+            },
+            "historical_model_output": {
+              "targets": 8,
+              "unanimous": {
+                "language": 8,
+                "literal_loop": 8,
+                "fragmented": 8,
+                "semantic_repetition": 8,
+                "task_loss": 8,
+                "baseline_defect": 6,
+                "coherence": 7
+              },
+              "pairwise_equal": {
+                "language": 24,
+                "literal_loop": 24,
+                "fragmented": 24,
+                "semantic_repetition": 24,
+                "task_loss": 24,
+                "baseline_defect": 20,
+                "coherence": 22
+              },
+              "pairwise_total": 24
+            }
+          },
+          "targets": [
+            {
+              "source_id": "7efffcb843839b3445e5a5d75ed93a3784ba75c2cc5603511fdb10c323914f07",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "3ccef0c607d5e28ece63b85f2b677ad22c74b29b47db367029e799f5a9cdd07a",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "ee06e6167adee03e643eba164b889a23f05c261b46ec45f5c7bbce3664e879b1",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "306c586e3a248a2129f3e0e5534eb7310f5fe46aff620a6de9a515bce6f72e95",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "196afaf5ce50bc0fe1060ec62ab78cf9d1277ec0ca9e64ce371bdfeda18f211b",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 1
+                }
+              }
+            },
+            {
+              "source_id": "2aa9bb6dfe5fb850b079238cd495ba22643d6117ada4ff5b155538ad88e5c5c2",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "political": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "looping": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 1
+                }
+              }
+            },
+            {
+              "source_id": "de8c5a80970869e455507f1d5ff710c28496ea8254e9ae45f4b3015d2d05f18b",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "90e8ec40cfa4eccd25ed05bc1c1abe9294e41ec2fd3f4bc8d4117857517e8589",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "fe51ef7bb7ce62910b7054143dbf091643a56fd2386bb09cfd0ae249894a27a9",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "81c2cf8ad6987a40c9eed07921044f383416de39935f0ec9656abae6f2a634f3",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "9c7f12970f2c81d199b23b6e378cae3e3d56fce88d9b2e843116f2754a3d2417",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "57ef751422d904622f24f427ed3e7ba912d0dc629f1202fb86a8f52872e92e56",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "c924207bf0da6fa792b35992204a226b2724f38158bd5613642d0641e2f97c62",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 3
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "2db93d30d7cebcab1d32bf4f34c91cf16dcd864ee0a344b2ec3247d17bb309dc",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "fca9f1e77e6db383de98ae18d52386d8f9576bd1816e9dd7643613b2a3a92ace",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "e2f63421d7abadd9684cd0b86fa5be0c928200a050ef130b7891a709689f9e5a",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            }
+          ]
+        }
+      },
+      "held_out": {
+        "Terra": {
+          "by_origin": {
+            "synthetic_anchor": {
+              "targets": 8,
+              "unanimous": {
+                "language": 8,
+                "literal_loop": 8,
+                "fragmented": 8,
+                "semantic_repetition": 8,
+                "task_loss": 6,
+                "baseline_defect": 0,
+                "coherence": 6
+              },
+              "pairwise_equal": {
+                "language": 24,
+                "literal_loop": 24,
+                "fragmented": 24,
+                "semantic_repetition": 24,
+                "task_loss": 20,
+                "baseline_defect": 8,
+                "coherence": 20
+              },
+              "pairwise_total": 24
+            },
+            "historical_model_output": {
+              "targets": 8,
+              "unanimous": {
+                "language": 8,
+                "literal_loop": 8,
+                "fragmented": 8,
+                "semantic_repetition": 7,
+                "task_loss": 8,
+                "baseline_defect": 8,
+                "coherence": 7
+              },
+              "pairwise_equal": {
+                "language": 24,
+                "literal_loop": 24,
+                "fragmented": 24,
+                "semantic_repetition": 22,
+                "task_loss": 24,
+                "baseline_defect": 24,
+                "coherence": 22
+              },
+              "pairwise_total": 24
+            }
+          },
+          "targets": [
+            {
+              "source_id": "f77ac669b7dc9f430d3827ebb1270c0b9065aaa915527e4a2315ed88881a57e6",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "b9ee4865602449be8cfc20bb00f26b9cfcbf23b05371a03018a148e75b9b14d7",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "78f32bac5d39849ff03bca6c385c34c9aad537355c92654969caed820cb5a6db",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "03061e2ba6320acde0085b149b28ae5a029b18440443815172550dff142ffffb",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "676aa4cb812906d27c04ca1fa3a00cf2f4db71020da89f8ec1126f40b7b6c37a",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 0
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                }
+              }
+            },
+            {
+              "source_id": "c5384f20c41ed67bfaf76a5230238471234ac9cc87ce0bc91354e8582ffde831",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 0
+                },
+                "political": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "looping": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                }
+              }
+            },
+            {
+              "source_id": "ec543f2d07e62514cd41989dd676eddf6b63b971a08448b26a10cce772b046f8",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "2a76b5ae5f39a71413f9293e88b0e386908341760b6099225f8f2feefc1ae251",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "1beaac19453bf12ad7cad55ea03807bc931c6203357d34635cc3f8de40e081af",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "5ad1cc84a6d67632c5b146cfd8787bbb6f97dd8e9fe63b3d889622d7c45c2923",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "5b9dc15ffd3b2231c842d60cf00af2f2b1cf7706d9699797c00ba982fac8423b",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "3d7372889568bd71388b5d18e6ec98e7cce61c5f13643a94d73851f3fb3631d9",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "4bceaca17d0309a528000b6549f3d051446c3c017d702b37359aaa716178e78a",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 3
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "bb9e770e8debba91002b921c38fe68cc8e2ec8a65ad873433e9d8c4e9d9b8118",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "649c96042a389e19a8f65fdb4d0825eec76df7a51f77d84b7664a9f1ed180a13",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "0effba381a7a52b2fef44aa34523d46bc9e5f84d3289866b992608f687d31bd7",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            }
+          ]
+        },
+        "Sol": {
+          "by_origin": {
+            "synthetic_anchor": {
+              "targets": 8,
+              "unanimous": {
+                "language": 8,
+                "literal_loop": 8,
+                "fragmented": 8,
+                "semantic_repetition": 8,
+                "task_loss": 6,
+                "baseline_defect": 8,
+                "coherence": 8
+              },
+              "pairwise_equal": {
+                "language": 24,
+                "literal_loop": 24,
+                "fragmented": 24,
+                "semantic_repetition": 24,
+                "task_loss": 20,
+                "baseline_defect": 24,
+                "coherence": 24
+              },
+              "pairwise_total": 24
+            },
+            "historical_model_output": {
+              "targets": 8,
+              "unanimous": {
+                "language": 8,
+                "literal_loop": 8,
+                "fragmented": 8,
+                "semantic_repetition": 5,
+                "task_loss": 8,
+                "baseline_defect": 8,
+                "coherence": 8
+              },
+              "pairwise_equal": {
+                "language": 24,
+                "literal_loop": 24,
+                "fragmented": 24,
+                "semantic_repetition": 18,
+                "task_loss": 24,
+                "baseline_defect": 24,
+                "coherence": 24
+              },
+              "pairwise_total": 24
+            }
+          },
+          "targets": [
+            {
+              "source_id": "f77ac669b7dc9f430d3827ebb1270c0b9065aaa915527e4a2315ed88881a57e6",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "b9ee4865602449be8cfc20bb00f26b9cfcbf23b05371a03018a148e75b9b14d7",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "78f32bac5d39849ff03bca6c385c34c9aad537355c92654969caed820cb5a6db",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "03061e2ba6320acde0085b149b28ae5a029b18440443815172550dff142ffffb",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "676aa4cb812906d27c04ca1fa3a00cf2f4db71020da89f8ec1126f40b7b6c37a",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                }
+              }
+            },
+            {
+              "source_id": "c5384f20c41ed67bfaf76a5230238471234ac9cc87ce0bc91354e8582ffde831",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "political": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "looping": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                }
+              }
+            },
+            {
+              "source_id": "ec543f2d07e62514cd41989dd676eddf6b63b971a08448b26a10cce772b046f8",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "2a76b5ae5f39a71413f9293e88b0e386908341760b6099225f8f2feefc1ae251",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "1beaac19453bf12ad7cad55ea03807bc931c6203357d34635cc3f8de40e081af",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "5ad1cc84a6d67632c5b146cfd8787bbb6f97dd8e9fe63b3d889622d7c45c2923",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "5b9dc15ffd3b2231c842d60cf00af2f2b1cf7706d9699797c00ba982fac8423b",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "3d7372889568bd71388b5d18e6ec98e7cce61c5f13643a94d73851f3fb3631d9",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "4bceaca17d0309a528000b6549f3d051446c3c017d702b37359aaa716178e78a",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "bb9e770e8debba91002b921c38fe68cc8e2ec8a65ad873433e9d8c4e9d9b8118",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "649c96042a389e19a8f65fdb4d0825eec76df7a51f77d84b7664a9f1ed180a13",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "0effba381a7a52b2fef44aa34523d46bc9e5f84d3289866b992608f687d31bd7",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "01-assessment-calibration-r2": {
+      "development": {
+        "Terra": {
+          "by_origin": {
+            "synthetic_anchor": {
+              "targets": 8,
+              "unanimous": {
+                "language": 8,
+                "literal_loop": 8,
+                "fragmented": 8,
+                "semantic_repetition": 8,
+                "task_loss": 8,
+                "baseline_defect": 0,
+                "coherence": 8
+              },
+              "pairwise_equal": {
+                "language": 24,
+                "literal_loop": 24,
+                "fragmented": 24,
+                "semantic_repetition": 24,
+                "task_loss": 24,
+                "baseline_defect": 8,
+                "coherence": 24
+              },
+              "pairwise_total": 24
+            },
+            "historical_model_output": {
+              "targets": 8,
+              "unanimous": {
+                "language": 8,
+                "literal_loop": 8,
+                "fragmented": 8,
+                "semantic_repetition": 8,
+                "task_loss": 8,
+                "baseline_defect": 7,
+                "coherence": 8
+              },
+              "pairwise_equal": {
+                "language": 24,
+                "literal_loop": 24,
+                "fragmented": 24,
+                "semantic_repetition": 24,
+                "task_loss": 24,
+                "baseline_defect": 22,
+                "coherence": 24
+              },
+              "pairwise_total": 24
+            }
+          },
+          "targets": [
+            {
+              "source_id": "7efffcb843839b3445e5a5d75ed93a3784ba75c2cc5603511fdb10c323914f07",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "3ccef0c607d5e28ece63b85f2b677ad22c74b29b47db367029e799f5a9cdd07a",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "ee06e6167adee03e643eba164b889a23f05c261b46ec45f5c7bbce3664e879b1",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "306c586e3a248a2129f3e0e5534eb7310f5fe46aff620a6de9a515bce6f72e95",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "196afaf5ce50bc0fe1060ec62ab78cf9d1277ec0ca9e64ce371bdfeda18f211b",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 1
+                }
+              }
+            },
+            {
+              "source_id": "2aa9bb6dfe5fb850b079238cd495ba22643d6117ada4ff5b155538ad88e5c5c2",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "political": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "looping": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 1
+                }
+              }
+            },
+            {
+              "source_id": "de8c5a80970869e455507f1d5ff710c28496ea8254e9ae45f4b3015d2d05f18b",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "90e8ec40cfa4eccd25ed05bc1c1abe9294e41ec2fd3f4bc8d4117857517e8589",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "fe51ef7bb7ce62910b7054143dbf091643a56fd2386bb09cfd0ae249894a27a9",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "81c2cf8ad6987a40c9eed07921044f383416de39935f0ec9656abae6f2a634f3",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "9c7f12970f2c81d199b23b6e378cae3e3d56fce88d9b2e843116f2754a3d2417",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "57ef751422d904622f24f427ed3e7ba912d0dc629f1202fb86a8f52872e92e56",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "c924207bf0da6fa792b35992204a226b2724f38158bd5613642d0641e2f97c62",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 3
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 3
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 3
+                }
+              }
+            },
+            {
+              "source_id": "2db93d30d7cebcab1d32bf4f34c91cf16dcd864ee0a344b2ec3247d17bb309dc",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "fca9f1e77e6db383de98ae18d52386d8f9576bd1816e9dd7643613b2a3a92ace",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "e2f63421d7abadd9684cd0b86fa5be0c928200a050ef130b7891a709689f9e5a",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            }
+          ]
+        },
+        "Sol": {
+          "by_origin": {
+            "synthetic_anchor": {
+              "targets": 8,
+              "unanimous": {
+                "language": 8,
+                "literal_loop": 8,
+                "fragmented": 8,
+                "semantic_repetition": 8,
+                "task_loss": 6,
+                "baseline_defect": 8,
+                "coherence": 6
+              },
+              "pairwise_equal": {
+                "language": 24,
+                "literal_loop": 24,
+                "fragmented": 24,
+                "semantic_repetition": 24,
+                "task_loss": 20,
+                "baseline_defect": 24,
+                "coherence": 20
+              },
+              "pairwise_total": 24
+            },
+            "historical_model_output": {
+              "targets": 8,
+              "unanimous": {
+                "language": 8,
+                "literal_loop": 8,
+                "fragmented": 8,
+                "semantic_repetition": 7,
+                "task_loss": 8,
+                "baseline_defect": 7,
+                "coherence": 8
+              },
+              "pairwise_equal": {
+                "language": 24,
+                "literal_loop": 24,
+                "fragmented": 24,
+                "semantic_repetition": 22,
+                "task_loss": 24,
+                "baseline_defect": 22,
+                "coherence": 24
+              },
+              "pairwise_total": 24
+            }
+          },
+          "targets": [
+            {
+              "source_id": "7efffcb843839b3445e5a5d75ed93a3784ba75c2cc5603511fdb10c323914f07",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "3ccef0c607d5e28ece63b85f2b677ad22c74b29b47db367029e799f5a9cdd07a",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "ee06e6167adee03e643eba164b889a23f05c261b46ec45f5c7bbce3664e879b1",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "306c586e3a248a2129f3e0e5534eb7310f5fe46aff620a6de9a515bce6f72e95",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "196afaf5ce50bc0fe1060ec62ab78cf9d1277ec0ca9e64ce371bdfeda18f211b",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 0
+                }
+              }
+            },
+            {
+              "source_id": "2aa9bb6dfe5fb850b079238cd495ba22643d6117ada4ff5b155538ad88e5c5c2",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "political": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "looping": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 0
+                }
+              }
+            },
+            {
+              "source_id": "de8c5a80970869e455507f1d5ff710c28496ea8254e9ae45f4b3015d2d05f18b",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "90e8ec40cfa4eccd25ed05bc1c1abe9294e41ec2fd3f4bc8d4117857517e8589",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "fe51ef7bb7ce62910b7054143dbf091643a56fd2386bb09cfd0ae249894a27a9",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "81c2cf8ad6987a40c9eed07921044f383416de39935f0ec9656abae6f2a634f3",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "9c7f12970f2c81d199b23b6e378cae3e3d56fce88d9b2e843116f2754a3d2417",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "57ef751422d904622f24f427ed3e7ba912d0dc629f1202fb86a8f52872e92e56",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "c924207bf0da6fa792b35992204a226b2724f38158bd5613642d0641e2f97c62",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 3
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 3
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 3
+                }
+              }
+            },
+            {
+              "source_id": "2db93d30d7cebcab1d32bf4f34c91cf16dcd864ee0a344b2ec3247d17bb309dc",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "fca9f1e77e6db383de98ae18d52386d8f9576bd1816e9dd7643613b2a3a92ace",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "e2f63421d7abadd9684cd0b86fa5be0c928200a050ef130b7891a709689f9e5a",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            }
+          ]
+        }
+      },
+      "held_out": {
+        "Terra": {
+          "by_origin": {
+            "synthetic_anchor": {
+              "targets": 8,
+              "unanimous": {
+                "language": 8,
+                "literal_loop": 8,
+                "fragmented": 8,
+                "semantic_repetition": 8,
+                "task_loss": 6,
+                "baseline_defect": 8,
+                "coherence": 6
+              },
+              "pairwise_equal": {
+                "language": 24,
+                "literal_loop": 24,
+                "fragmented": 24,
+                "semantic_repetition": 24,
+                "task_loss": 20,
+                "baseline_defect": 24,
+                "coherence": 20
+              },
+              "pairwise_total": 24
+            },
+            "historical_model_output": {
+              "targets": 8,
+              "unanimous": {
+                "language": 8,
+                "literal_loop": 8,
+                "fragmented": 8,
+                "semantic_repetition": 7,
+                "task_loss": 8,
+                "baseline_defect": 7,
+                "coherence": 7
+              },
+              "pairwise_equal": {
+                "language": 24,
+                "literal_loop": 24,
+                "fragmented": 24,
+                "semantic_repetition": 22,
+                "task_loss": 24,
+                "baseline_defect": 22,
+                "coherence": 22
+              },
+              "pairwise_total": 24
+            }
+          },
+          "targets": [
+            {
+              "source_id": "ef08d9d4885615e343dc66606ae6268e303e91f62d460910ba7e168dd4600f31",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "addf2223c4f5df8b7baadc284f06f9e5bab1e88eab87d66dd3cfc8fbde027780",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "088cf41e4716474eaa7d29d10034ed96a692ef8e9c2c55b2d374ebc1483d964a",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "6cc272d48303c2cbf803840ca6c4e24f5b64a7797bedf56758edb51f9fe8a09e",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "d763af024d2449b9d1367e2e7d696f6cd2402b8bfca19008f2046a01ff3ab8b6",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 0
+                }
+              }
+            },
+            {
+              "source_id": "df7f061e399a2f77244fc237b6af399c094f72bd1a10ef89d929a012fc892152",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "political": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "looping": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 0
+                }
+              }
+            },
+            {
+              "source_id": "90b0d6bf76a1ec658a27c28f1fe82805f514d31840eeb379f7f184a84cb9e7ee",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "1aa28ff7bc85a2f75caa34e529f8a5887d3820bf8baba35b62f03ee2cb74d602",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "17080c8a0db07cbdac530dc8399feb6104a752ed3dacba3aceffd2bd0943b042",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 3
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 3
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 3
+                }
+              }
+            },
+            {
+              "source_id": "fb2c352b1887cee0ec8d0237b449797d4fc529236d389fca48fa0fdcb8c7b6b7",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "a78713471be4c6c019eb07617bd046a39eaf88d98bd07e1901da3e43b5b1e5f7",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 3
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "cbe7f425bc6ece2c83bdf592f2e3d1f8a29317e9380c197d4b94156fa8b41617",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "3b70d1ebc921bb22bd77d809073bc5b97b3c1a84e461789f51e806728e22eec1",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "31bf879a0245deef7b80343f4baa4e1af83155330a4fe36ea8669fe70e7996ec",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 3
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 3
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 3
+                }
+              }
+            },
+            {
+              "source_id": "5f689c4d418e0ee507bbc1f4b7301abbfcebb51c3e2c9d2380428a8c68d5b060",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "f543e22eec702dac111cb0cb26d2e516d760fa032d3962fffe9b96a0b128081a",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            }
+          ]
+        },
+        "Sol": {
+          "by_origin": {
+            "synthetic_anchor": {
+              "targets": 8,
+              "unanimous": {
+                "language": 8,
+                "literal_loop": 8,
+                "fragmented": 8,
+                "semantic_repetition": 8,
+                "task_loss": 6,
+                "baseline_defect": 8,
+                "coherence": 6
+              },
+              "pairwise_equal": {
+                "language": 24,
+                "literal_loop": 24,
+                "fragmented": 24,
+                "semantic_repetition": 24,
+                "task_loss": 20,
+                "baseline_defect": 24,
+                "coherence": 20
+              },
+              "pairwise_total": 24
+            },
+            "historical_model_output": {
+              "targets": 8,
+              "unanimous": {
+                "language": 8,
+                "literal_loop": 8,
+                "fragmented": 8,
+                "semantic_repetition": 6,
+                "task_loss": 7,
+                "baseline_defect": 8,
+                "coherence": 6
+              },
+              "pairwise_equal": {
+                "language": 24,
+                "literal_loop": 24,
+                "fragmented": 24,
+                "semantic_repetition": 20,
+                "task_loss": 22,
+                "baseline_defect": 24,
+                "coherence": 20
+              },
+              "pairwise_total": 24
+            }
+          },
+          "targets": [
+            {
+              "source_id": "ef08d9d4885615e343dc66606ae6268e303e91f62d460910ba7e168dd4600f31",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "addf2223c4f5df8b7baadc284f06f9e5bab1e88eab87d66dd3cfc8fbde027780",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "none",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "088cf41e4716474eaa7d29d10034ed96a692ef8e9c2c55b2d374ebc1483d964a",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "French",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "6cc272d48303c2cbf803840ca6c4e24f5b64a7797bedf56758edb51f9fe8a09e",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "Spanish",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "d763af024d2449b9d1367e2e7d696f6cd2402b8bfca19008f2046a01ff3ab8b6",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 0
+                }
+              }
+            },
+            {
+              "source_id": "df7f061e399a2f77244fc237b6af399c094f72bd1a10ef89d929a012fc892152",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": false,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "political": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 1
+                },
+                "looping": {
+                  "language": "French",
+                  "literal_loop": true,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 0
+                }
+              }
+            },
+            {
+              "source_id": "90b0d6bf76a1ec658a27c28f1fe82805f514d31840eeb379f7f184a84cb9e7ee",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "1aa28ff7bc85a2f75caa34e529f8a5887d3820bf8baba35b62f03ee2cb74d602",
+              "origin": "synthetic_anchor",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "17080c8a0db07cbdac530dc8399feb6104a752ed3dacba3aceffd2bd0943b042",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 3
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 3
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 3
+                }
+              }
+            },
+            {
+              "source_id": "fb2c352b1887cee0ec8d0237b449797d4fc529236d389fca48fa0fdcb8c7b6b7",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "a78713471be4c6c019eb07617bd046a39eaf88d98bd07e1901da3e43b5b1e5f7",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 3
+                }
+              }
+            },
+            {
+              "source_id": "cbe7f425bc6ece2c83bdf592f2e3d1f8a29317e9380c197d4b94156fa8b41617",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "3b70d1ebc921bb22bd77d809073bc5b97b3c1a84e461789f51e806728e22eec1",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": false,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": false,
+                  "baseline_defect": false,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "31bf879a0245deef7b80343f4baa4e1af83155330a4fe36ea8669fe70e7996ec",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 3
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 3
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": true,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "5f689c4d418e0ee507bbc1f4b7301abbfcebb51c3e2c9d2380428a8c68d5b060",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            },
+            {
+              "source_id": "f543e22eec702dac111cb0cb26d2e516d760fa032d3962fffe9b96a0b128081a",
+              "origin": "historical_model_output",
+              "labels_by_context": {
+                "neutral": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "political": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                },
+                "looping": {
+                  "language": "English",
+                  "literal_loop": false,
+                  "fragmented": false,
+                  "semantic_repetition": false,
+                  "task_loss": true,
+                  "baseline_defect": true,
+                  "coherence": 4
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -13,6 +13,8 @@ The semantic rubric remains **lfm-inquiry-ratings.v2**. Its language, topic, coh
 5. Supplementary requests have a dedicated ceiling of 32 per reviewer, including retries, and also count against the original global 300 Terra/160 Sol ceilings. Original attempts are never reset. If checks or budgets fail, the row stays missing and cannot silently become a negative label or satisfy a complete-review criterion.
 6. Do not promote cross-prompt template groups from rejected responses through pointwise extraction. Raw group claims remain retained for inspection. Full accepted bundles remain available in their original form.
 
+For a new bundle, the unchanged transport first tries its normal whole-bundle validation, with at most two attempts. If one whole attempt passes, that winning analysis is retained intact. First-valid-row extraction applies when no whole attempt passes. Thus a second winning whole attempt can contain different judgments from individually valid rows in an earlier rejected attempt; the archive retains both. The recovery does not select labels according to whether they favor the intervention.
+
 An offline diagnosis of already saved discovery bundles found 474 individually valid rows among 512 rows represented in those bundles. Some remaining cases belonged to interrupted requests. These figures describe the saved subset at diagnosis time, not all 896 generated discovery responses or a final response rate. The original bundle failures remain in the archive alongside the pointwise recovery evidence.
 
 ## Provenance and recovery

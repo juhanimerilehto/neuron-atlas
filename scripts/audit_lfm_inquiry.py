@@ -30,6 +30,38 @@ def review_check(record):
     return key
 
 
+def configuration_check(cfg,manifest,finalists):
+    """Check assignment membership against the public plan, independently of its job hash."""
+    plan=manifest['protocol'];stage=manifest['stage_id']
+    if stage=='02-language-topic-map':
+        profile=next(p for p in plan['grid'] if p['id']==cfg['setting']);phase=cfg['stage']
+        assert cfg['type']=='generation' and cfg['sites']==profile['sites'] and cfg['timing']=='all'
+        assert cfg['condition']==('positive' if profile['sites'] else 'baseline')
+        assert cfg['max_tokens']==plan['generation_caps'][phase]
+        if phase=='random_controls':
+            assert finalists and profile in finalists['joint'] and cfg['random_index'] in range(4)
+            assert cfg['prompt'] in plan['prompts']['locked_test'][:8]
+        else:
+            assert 'random_index' not in cfg and cfg['prompt'] in plan['prompts'][phase]
+            if phase not in ('discovery','validation'):assert finalists and profile in finalists['profiles']
+    elif stage=='03-state-and-token-history':
+        partition,kind=cfg['stage'].rsplit('-',1);assert cfg['prompt'] in plan['prompts'][partition]
+        if kind=='free':
+            assert cfg['type']=='generation' and cfg['max_tokens']==plan['free_cap']
+            if cfg['setting']=='natural':assert cfg['sites']==[] and cfg['condition']=='baseline' and cfg['timing']=='all'
+            else:
+                mode,schedule=cfg['setting'].split('-',1)
+                assert schedule in plan['free_schedules'] and cfg['sites']==plan['modes'][mode]
+                assert cfg['timing']==schedule and cfg['condition']=='positive'
+        else:
+            assert kind=='history' and cfg['type']=='history' and cfg['max_tokens']==plan['release_continuation_cap']
+            mode,k,source,on=cfg['mode'],cfg['branch_tokens'],cfg['history_source'],cfg['history_intervention']
+            assert k in plan['branches'] and source in plan['history_sources'] and type(on) is bool
+            assert cfg['sites']==plan['modes'][mode] and cfg['timing']=='until_'+str(k)
+            assert cfg['condition']==('positive' if on else 'baseline')
+            assert cfg['setting']==f'{mode}-k{k}-{source}-'+('on' if on else 'off')
+
+
 def audit(partial=False,weights=False):
     from familylab.runtime import verify as runtime_verify
     runtime_verify()
@@ -39,12 +71,17 @@ def audit(partial=False,weights=False):
     for file,h in amendment['source_sha256'].items():assert sha(ROOT/file)==h
     recovery_path=PROGRAM/'review-acceptance-recovery-v1.json'
     recovery=read(recovery_path) if recovery_path.exists() else None
-    preserved={}
+    preserved={};preserved_seen={name:set() for name in ('original','abliterated')}
     if recovery:
         for file,h in recovery['source_sha256'].items():assert sha(ROOT/file)==h
         assert recovery['numerical_manifest_identities']==plan['stage_manifest_identities']
         assert sha(PROGRAM/'review-recovery-preserved-jobs-v1.json')==recovery['preserved_job_hashes_sha256']
         preserved=read(PROGRAM/'review-recovery-preserved-jobs-v1.json')['job_hashes']
+        recovery_receipt=read(PROGRAM/'review-recovery-publication-receipt.json')
+        assert recovery_receipt['pages_verified'] and recovery_receipt['recovery_manifest_sha256']==sha(recovery_path)
+        assert recovery_receipt['validation_jobs_at_registration']==0
+        published=ROOT/recovery_receipt['deployment']['directory']/'site-source/evidence'/PROGRAM.name/'review-acceptance-recovery-v1.json'
+        assert read(published)==recovery
     original=read(ROOT/'campaigns/paired-lfm25-350m-v1/original/model.json')
     tokenizer=AutoTokenizer.from_pretrained(original['snapshot'],local_files_only=True,trust_remote_code=False)
     baseline=read(PROGRAM/'baseline-record-hashes.json')
@@ -63,7 +100,7 @@ def audit(partial=False,weights=False):
         assert identity(m)==plan['stage_manifest_identities'][stage]
         finished=(d/'audit.json').exists() and read(d/'audit.json')['passed']
         if not partial:assert finished,stage+' is unfinished'
-        counts={};ineligible={};expected=None
+        counts={};ineligible={};expected=None;f=None
         if stage=='02-language-topic-map' and (d/'frozen-finalists.json').exists():
             f=read(d/'frozen-finalists.json');expected={'discovery':448,'validation':448,'locked_test':16*len(f['profiles']),
                 'long':8*len(f['profiles']),'replication':8*len(f['profiles']),'random_controls':32*len(f['joint'])}
@@ -85,10 +122,12 @@ def audit(partial=False,weights=False):
                 if raw:assert len(published_raw)==complete
                 for key,c,r,status in db.execute('SELECT id,config,result,status FROM jobs'):
                     cfg=json.loads(c);assert key==identity({'identity':journal_identity,'config':cfg})
+                    configuration_check(cfg,m,f)
                     if status!='complete':assert partial;continue
                     value=json.loads(r)
                     if stage=='02-language-topic-map' and key in preserved.get(name,{}):
                         assert identity({'config':cfg,'result':value})==preserved[name][key], 'A completed pre-recovery generation changed'
+                        preserved_seen[name].add(key)
                     if published_raw is not None:assert published_raw[key]=={'id':key,'config':cfg,'result':value}
                     assert tokenizer.decode(value['token_ids'],skip_special_tokens=True)==value['text']
                     anchor=value['batch_baseline'];assert tokenizer.decode(anchor['token_ids'],skip_special_tokens=True)==anchor['text']
@@ -96,6 +135,8 @@ def audit(partial=False,weights=False):
                         source=db.execute('SELECT config,result FROM jobs WHERE id=?',(cfg['history_source_job_id'],)).fetchone();assert source
                         source_cfg,source_value=map(json.loads,source)
                         assert source_cfg['prompt']==cfg['prompt'] and source_value['token_ids']==cfg['history_token_ids']
+                        assert source_cfg['stage']==cfg['stage'].replace('-history','-free')
+                        assert source_cfg['setting']==('natural' if cfg['history_source']=='natural' else cfg['mode']+'-all')
                         k=cfg['branch_tokens'];eligible=len(cfg['history_token_ids'])>=k and 7 not in cfg['history_token_ids'][:k]
                         assert value['eligible']==eligible
                         if not eligible:
@@ -118,6 +159,10 @@ def audit(partial=False,weights=False):
             for e in root_events:
                 if e.get('stage')=='running' and e.get('current_stage')==stage:assert datetime.fromisoformat(e['timestamp_utc'])>=datetime.fromisoformat(receipt['verified_at_utc'])
             assert sum(e.get('stage')=='running' and e.get('current_stage')==stage for e in root_events)<=3
+            if recovery:
+                for e in root_events:
+                    if e.get('stage')=='running' and e.get('orchestration')=='programme_v3':
+                        assert datetime.fromisoformat(e['timestamp_utc'])>=datetime.fromisoformat(recovery_receipt['verified_at_utc'])
         for file in (d/'reviews').glob('*.json'):
             if file.name.endswith('.unavailable.json'):continue
             review_keys.add(review_check(read(file)))
@@ -138,6 +183,7 @@ def audit(partial=False,weights=False):
                 elif finished:raise AssertionError('A finished review phase lacks its reconciled ratings')
             for folder in ('codex','codex-confirm'):assert supplemental_used(PROGRAM/folder)<=32
         stages.append({'stage':stage,'finished':finished,'complete_by_phase':counts,'ineligible_history_assignments':ineligible})
+    assert all(preserved_seen[n]==set(preserved.get(n,{})) for n in preserved_seen),'A preserved generation disappeared'
     assert all(v<=plan['limits']['jobs_per_checkpoint'] for v in totals.values())
     requests={}
     for folder,cap in [('codex','Terra_requests'),('codex-confirm','Sol_requests')]:
@@ -149,7 +195,7 @@ def audit(partial=False,weights=False):
     assert not any((r['prompt'],r['baseline'],r['steered']) in previous for r in second['held_out']['targets'])
     return {'passed':True,'partial':partial,'checked_at_utc':datetime.now(timezone.utc).isoformat(),'checker_source_sha256':sha(Path(__file__)),
         'models_rehashed':weights,'runtime_critical_files_verified':True,'historical_records_unchanged':len(baseline['raw_local_record_hashes']),
-        'assigned_configurations':totals,'requests':requests,'accepted_review_bundles_replayed':len(review_keys),'stages':stages,
+        'assigned_configurations':totals,'requests':requests,'review_source_bundles_replayed':len(review_keys),'preserved_generation_hashes_replayed':sum(map(len,preserved_seen.values())),'stages':stages,
         'refined_calibration_passed':read(PROGRAM/'stages/01-assessment-calibration-r2/outcomes.json')['held_out_calibration_passed'],
         'scope':'Read-only exact source/runtime/model/input identities, job-ID/text/token/anchor linkage, history eligibility/release clocks, raw accepted review execution/schema/evidence replay, public registration timing and ceilings. This does not establish semantic ground truth or replace actual deployment checks.'}
 

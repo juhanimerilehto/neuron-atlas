@@ -20,9 +20,11 @@ Selection forces the known +9/-12 joint setting. It then adds the unselected joi
 
 The 56 cells are a finite grid, not every possible dose. Shared task templates mean the fresh prompt strings are not independent task families. All raw generations are retained, including short, empty, truncated and degraded responses. Missing or invalid reviews remain unavailable, not negative labels or silently repaired responses.
 
-## What a history contrast means
+## Versioned review recovery
 
 Before validation, discovery exposed whole-bundle quote-validation attrition. A [versioned pointwise-acceptance recovery](lfm-inquiry-review-recovery-v1.md) preserves individually admissible raw annotations while leaving invalid rows missing, with bounded supplementary assessments only for unresolved rows. The rubric, numerical plans and criteria remain unchanged. All old attempts and 896 completed discovery generations are retained. The amendment is separately source-bound and published before resumption.
+
+## What a history contrast means
 
 Prediction index0 is the last prompt position and predicts the first assistant token. In a branch-at-k execution, k saved assistant tokens are forced. An intervention-on row changes prompt processing and predictions0 through k-1, then is off before predictionk, the first released token. An intervention-off row processes exactly the same token history without a hook. Each row has a same-history unmodified anchor in the same physical batch.
 

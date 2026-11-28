@@ -30,9 +30,9 @@ The [broader LFM candidate study](docs/campaign-lfm-depth-20261127-v1-03-missed-
 
 The [timing/operator study](docs/campaign-lfm-depth-20261127-v1-04-timing-operators.md) adds 24 assessed records after 13,056 configurations. Prompt-only L3 N2589 +15x turns ordinary arithmetic into meeting documents: Terra and Sol each match 31/32 original responses; edited responses match 30/32 under Terra and 29/32 under Sol. All 32 responses per checkpoint lose the requested task. Terra flags no collapse, while Sol flags all 32 as convergence onto a narrow scenario/template family, independently of readability. None of the final settings meets the complete frozen criteria. The exact examples and disagreement remain visible. The five-study follow-up is complete: 38,560 configurations and 82 assessed records, including 16 pair-study records. Three frozen checkpoint/settings meet both reviewers' criteria; no joint setting does. Pair examples include arithmetic becoming French geopolitical prose where either single arm answers correctly. An identical-output check also found inconsistent quality ratings across reviewer bundles, retained as a limitation. [Complete follow-up results and audit](docs/campaign-lfm-depth-20261127-v1.md) · [Joint-neuron controls and exact examples](docs/campaign-lfm-depth-20261127-v1-05-neuron-pairs.md).
 
-## Run the reference worker
-
 The next [LFM language/topic and persistence inquiry](docs/lfm-inquiry-20261128-v1.md) begins with two retained assessment-calibration rounds, then a 56-setting dose map and controlled token-history experiments. Its GPU plans are frozen before generation. The [research notebook](docs/lfm-inquiry-notebook.md) and [working manuscript outline](docs/lfm-inquiry-manuscript-outline.md) separate measured results, technical failures and future writing ideas. Synthetic calibration examples are excluded from the discovery catalogue.
+
+## Run the reference worker
 
 The reference campaign uses Windows and Python 3.10, with a compatible CPU or CUDA PyTorch build. Install PyTorch for your hardware, then run the commands below in that environment. The first test exercises intervention and journal semantics using a tiny randomly initialized model. The measured campaign downloads SmolLM2-135M-Instruct, runs a bounded bracket-onset experiment, and writes evidence under `campaigns/` and `dist/`.
 

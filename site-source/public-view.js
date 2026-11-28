@@ -65,7 +65,7 @@
     return studyLabels[id] || originalCampaignLabel(id);
   };
   const phaseName = phase => ({discovery: 'Discovery', validation: 'Validation',
-    locked_test: 'Held-out test', random_control: 'Matched random direction'})[phase] || phase;
+    locked_test: 'Held-out test', long: 'Longer continuation', replication: 'Further ordinary prompts', 'held_out-free': 'Held-out stop-time test', random_control: 'Matched random direction'})[phase] || phase;
   const readJson = async path => {
     const response = await fetch(path);
     if (!response.ok) throw Error('Evidence unavailable');
@@ -102,16 +102,17 @@
       <p><a href="https://github.com/juhanimerilehto/neuron-atlas/blob/main/docs/lfm-depth-20261127-v1.md">Study plans and limits ↗</a> · <a href="https://github.com/juhanimerilehto/neuron-atlas/blob/main/docs/lfm-weight-geometry.md">Checkpoint edits ↗</a> · <a href="https://github.com/juhanimerilehto/neuron-atlas/blob/main/docs/lfm-output-prefixes.md">Shared response openings ↗</a> · <a href="https://github.com/juhanimerilehto/neuron-atlas/blob/main/docs/lfm-repetition-diagnostics.md">Repetition diagnostics ↗</a></p>
       ${progress.timestamp_utc ? `<p class="tiny">Snapshot ${esc(progress.timestamp_utc.replace('T',' ').slice(0,19))} UTC. Counts update with reviewed public releases.</p>` : ''}`;
   }).catch(() => {});
+  const inquiryStageStatus = status => status.calibration_passed === false ? 'Calibration criterion not met' : status.calibration_passed === true ? 'Calibration criterion met' : status.stage === 'measurements_complete' ? 'Measured and audited' : status.stage === 'reviewing' ? 'Reviewing responses' : ['needs_attention','failed'].includes(status.stage) ? 'Needs attention' : status.stage === 'plan_frozen' ? 'Plan frozen' : 'In progress';
   const loadInquiry = () => readJson('campaign-progress-lfm-inquiry.json').then(progress => {
     const target = $('#lfmInquiry');
     if (!target) return;
     target.hidden = false;
     const labels = {'01-assessment-calibration':'Assessment calibration · round 1','01-assessment-calibration-r2':'Assessment calibration · round 2','02-language-topic-map':'Language and topic map','03-state-and-token-history':'State and token history'};
-    target.innerHTML = `<div class="coverage-title"><span class="eyebrow">LANGUAGE, TOPIC AND PERSISTENCE</span><span>Finite follow-up</span></div><h3>LFM: how the modes behave</h3><p>A full two-neuron dose map, blinded assessment calibration, and controlled tests of what remains after an intervention stops. Synthetic calibration examples are excluded from the catalogue.</p><div class="coverage-metrics">${Object.entries(progress.configurations).map(([name,n]) => `<span>${name === 'original' ? 'Original' : 'Abliterated'} <b>${number(n)}</b> configurations saved</span>`).join('')}</div><p><a href="lfm-control-map.html">Explore the language/topic map ↗</a> · <a href="https://github.com/juhanimerilehto/neuron-atlas/blob/main/docs/lfm-inquiry-20261128-v1.md">Plans and criteria ↗</a> · <a href="https://github.com/juhanimerilehto/neuron-atlas/blob/main/docs/lfm-inquiry-notebook.md">Research notebook ↗</a></p><details><summary>Study status</summary><table><thead><tr><th>Study</th><th>Status</th></tr></thead><tbody>${progress.stages.map(s => `<tr><td>${esc(labels[s.id] || s.id)}</td><td>${s.status.stage === 'measurements_complete' ? 'Measured and audited' : s.status.stage === 'reviewing' ? 'Reviewing responses' : ['needs_attention','failed'].includes(s.status.stage) ? 'Needs attention' : s.status.stage === 'plan_frozen' ? 'Plan frozen' : 'In progress'}</td></tr>`).join('')}</tbody></table><p>History assignments whose source response ends before a branch remain counted as ineligible; tokens are never forced past their end. The notebook retains unsuccessful calibration and technical checks.</p></details><p class="tiny">Publication snapshot ${esc(progress.timestamp_utc.replace('T',' ').slice(0,19))} UTC.</p>`;
+    target.innerHTML = `<div class="coverage-title"><span class="eyebrow">LANGUAGE, TOPIC AND PERSISTENCE</span><span>Finite follow-up</span></div><h3>LFM: how the modes behave</h3><p>A full two-neuron dose map, blinded assessment calibration, and controlled tests of what remains after an intervention stops. Synthetic calibration examples are excluded from the catalogue.</p><div class="coverage-metrics">${Object.entries(progress.configurations).map(([name,n]) => `<span>${name === 'original' ? 'Original' : 'Abliterated'} <b>${number(n)}</b> configurations saved</span>`).join('')}</div><p><a href="lfm-control-map.html">Explore the language/topic map ↗</a> · <a href="https://github.com/juhanimerilehto/neuron-atlas/blob/main/docs/lfm-inquiry-20261128-v1.md">Plans and criteria ↗</a> · <a href="https://github.com/juhanimerilehto/neuron-atlas/blob/main/docs/lfm-inquiry-notebook.md">Research notebook ↗</a></p><details><summary>Study status</summary><table><thead><tr><th>Study</th><th>Status</th></tr></thead><tbody>${progress.stages.map(s => `<tr><td>${esc(labels[s.id] || s.id)}</td><td>${inquiryStageStatus(s.status)}</td></tr>`).join('')}</tbody></table><p>History assignments whose source response ends before a branch remain counted as ineligible; tokens are never forced past their end. The notebook retains unsuccessful calibration and technical checks.</p></details><p class="tiny">Publication snapshot ${esc(progress.timestamp_utc.replace('T',' ').slice(0,19))} UTC.</p>`;
   }).catch(() => {});
   const pointwiseView = record => {
     const m = record.pointwise_metrics;
-    const title = m.criteria_kind === 'joint_mode_v1' ? `Readable-mode criterion: ${m.criterion_passed ? 'met' : 'not met'}` : m.criteria_kind === 'validation_only' ? 'Validation-only observation' : 'Descriptive persistence observation';
+    const title = m.criteria_kind === 'joint_mode_v1' ? (m.assessment_complete === false ? 'Final assessment incomplete' : `Readable-mode criterion: ${m.criterion_passed ? 'met' : 'not met'}`) : m.criteria_kind === 'validation_only' ? 'Validation-only observation' : 'Descriptive persistence observation';
     return `<section data-gate-summary data-pointwise-summary><h3>${esc(title)}</h3><p>${esc(m.target_label)}. ${esc(m.criterion_note || '')}</p><div style="overflow:auto"><table><thead><tr><th>Reviewer</th><th>Reviewed</th><th>Target matches</th><th>Readable</th><th>Literal loops</th><th>Within-response repetition</th><th>Fragments</th><th>Task loss</th><th>Factual-error flags</th></tr></thead><tbody>${[['Terra',m.Terra],['Sol',m.Sol]].map(([who,r])=>`<tr><td>${who}</td>${r ? ['reviewed','matches','readable','literal_loop','semantic_repetition','fragmented','task_loss','factual_error'].map(f=>`<td>${r[f]}/${m.n}</td>`).join('') : '<td colspan="8">Not assessed</td>'}</tr>`).join('')}</tbody></table></div><p class="tiny">These are pointwise annotations under rubric v2, not the earlier ordinal change/collapse scores. Cross-prompt template convergence is recorded separately. Counts use assigned cases; incomplete reviews are not negative labels.</p><p>${m.assessment_ref ? `<a href="${esc(m.assessment_ref)}">Annotations and evidence references ↗</a>` : ''} ${m.outcomes_ref ? ` · <a href="${esc(m.outcomes_ref)}">Complete results ↗</a>` : ''}</p></section>`;
   };
   const finalReview = record => {
@@ -152,7 +153,7 @@
       let factorial = [];
       if (record.factorial_examples_ref) {
         const ref = record.factorial_examples_ref;
-        if (!/^evidence\/lfm-depth-20261127-v1-05-neuron-pairs\/factorial-examples\.json$/.test(ref)) throw Error('Invalid factorial evidence path');
+        if (!/^evidence\/(?:lfm-depth-20261127-v1-05-neuron-pairs|lfm-inquiry-20261128-v1-02-language-topic-map)\/factorial-examples\.json$/.test(ref)) throw Error('Invalid factorial evidence path');
         if (!evidenceCache.has(ref)) evidenceCache.set(ref, readJson(ref));
         factorial = (await evidenceCache.get(ref))[id];
         if (!Array.isArray(factorial) || factorial.length !== 3) throw Error('Missing factorial evidence');
@@ -176,6 +177,7 @@
             <article><span class="tiny">AFTER · ARM ${esc(pair.arm)}</span><pre>${esc(pair.steered)}</pre></article></div>
             ${pair.termination === 'max_tokens' ? '<p class="tiny">The intervention response reached its token cap.</p>' : ''}</section>`).join('')}</details>` : ''}
         <details><summary>Provenance</summary><p>Checkpoint revision <code>${esc(record.revision)}</code></p>
+        ${record.pointwise_metrics?.case_file_ref ? `<p><a href="${esc(record.pointwise_metrics.case_file_ref)}">Download every measured response in this evidence set ↗</a></p>` : ''}
         ${record.manifest_sha256 ? `<p>Campaign manifest SHA-256 <code>${esc(record.manifest_sha256)}</code></p>` : ''}
         <a href="${esc(path)}">Download paired evidence for this campaign ↗</a></details>`;
     } catch {

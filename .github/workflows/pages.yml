@@ -21,6 +21,8 @@ jobs:
           persist-credentials: false
       - name: Verify static snapshot
         run: node scripts/check_public_snapshot.mjs
+      - name: Verify measured dose map
+        run: node scripts/check_lfm_map.mjs
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site-source
