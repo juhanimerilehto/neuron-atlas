@@ -1,0 +1,13 @@
+{
+  "reason": "A float32 Jensen-Shannon expression can leave positive roundoff for two identical logit tensors. The distance function now returns mathematical zero when the tensors are exactly equal. The independent manual cached token/logprob test and exact-zero criterion are unchanged.",
+  "before": {
+    "actor_v1.py": "04ea89bb64ce06c9f1348df1946bf0a38c3212c8396b8ee61846c694c30e05d6",
+    "preflight_v1.py": "fca92e356500bfffb4d27b13c9295192e99775ef1164eaa2268b6c49bc70d85b"
+  },
+  "after": {
+    "actor_v1.py": "36282e6486d9ddda339182c29cc5f7f6f8d07b2b988d407423d6c1227339af73",
+    "preflight_v1.py": "0528ad666b1617ac19baa1186abf8b8d063cf63d3153cd888b0e6bdbd49a7477"
+  },
+  "passing_preflight_sha256": "b0e62502cde572c9b32e407798061751212f6d1a503123bcf80932935e52100b",
+  "fixed_before_any_stage02_or_stage03_measured_jobs": true
+}

@@ -1,0 +1,107 @@
+{
+  "summaries": {
+    "development": {
+      "Terra": {
+        "available": true,
+        "passed": true,
+        "anchor_correct_total": {
+          "language": [
+            24,
+            24
+          ],
+          "literal_loop": [
+            24,
+            24
+          ]
+        },
+        "unanimous_targets": {
+          "language": 16,
+          "literal_loop": 16,
+          "fragmented": 16,
+          "semantic_repetition": 16,
+          "task_loss": 16,
+          "baseline_defect": 7,
+          "coherence": 16
+        },
+        "targets": 16
+      },
+      "Sol": {
+        "available": true,
+        "passed": true,
+        "anchor_correct_total": {
+          "language": [
+            24,
+            24
+          ],
+          "literal_loop": [
+            24,
+            24
+          ]
+        },
+        "unanimous_targets": {
+          "language": 16,
+          "literal_loop": 16,
+          "fragmented": 16,
+          "semantic_repetition": 15,
+          "task_loss": 14,
+          "baseline_defect": 15,
+          "coherence": 14
+        },
+        "targets": 16
+      }
+    },
+    "held_out": {
+      "Terra": {
+        "available": true,
+        "passed": true,
+        "anchor_correct_total": {
+          "language": [
+            24,
+            24
+          ],
+          "literal_loop": [
+            24,
+            24
+          ]
+        },
+        "unanimous_targets": {
+          "language": 16,
+          "literal_loop": 16,
+          "fragmented": 16,
+          "semantic_repetition": 15,
+          "task_loss": 14,
+          "baseline_defect": 15,
+          "coherence": 13
+        },
+        "targets": 16
+      },
+      "Sol": {
+        "available": true,
+        "passed": true,
+        "anchor_correct_total": {
+          "language": [
+            24,
+            24
+          ],
+          "literal_loop": [
+            24,
+            24
+          ]
+        },
+        "unanimous_targets": {
+          "language": 16,
+          "literal_loop": 16,
+          "fragmented": 16,
+          "semantic_repetition": 14,
+          "task_loss": 13,
+          "baseline_defect": 16,
+          "coherence": 12
+        },
+        "targets": 16
+      }
+    }
+  },
+  "held_out_calibration_passed": true,
+  "unavailable_reviews": [],
+  "interpretation": "Context consistency is a reliability check, not truth or validity. Anchor accuracy covers only author-labeled language and literal-loop examples. Other labels remain fallible."
+}

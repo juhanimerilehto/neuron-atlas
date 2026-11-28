@@ -32,6 +32,8 @@ The [timing/operator study](docs/campaign-lfm-depth-20261127-v1-04-timing-operat
 
 ## Run the reference worker
 
+The next [LFM language/topic and persistence inquiry](docs/lfm-inquiry-20261128-v1.md) begins with two retained assessment-calibration rounds, then a 56-setting dose map and controlled token-history experiments. Its GPU plans are frozen before generation. The [research notebook](docs/lfm-inquiry-notebook.md) and [working manuscript outline](docs/lfm-inquiry-manuscript-outline.md) separate measured results, technical failures and future writing ideas. Synthetic calibration examples are excluded from the discovery catalogue.
+
 The reference campaign uses Windows and Python 3.10, with a compatible CPU or CUDA PyTorch build. Install PyTorch for your hardware, then run the commands below in that environment. The first test exercises intervention and journal semantics using a tiny randomly initialized model. The measured campaign downloads SmolLM2-135M-Instruct, runs a bounded bracket-onset experiment, and writes evidence under `campaigns/` and `dist/`.
 
 ```powershell

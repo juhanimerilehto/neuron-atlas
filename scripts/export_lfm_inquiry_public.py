@@ -1,0 +1,38 @@
+"""Export allowlisted inquiry plans, assessments and audits; never raw CLI attempts."""
+import json,shutil,sqlite3
+from datetime import datetime,timezone
+from pathlib import Path
+
+ROOT=Path(__file__).resolve().parents[1]
+PROGRAM=ROOT/'campaigns/lfm-inquiry-20261128-v1'
+
+
+def export(target):
+    if not PROGRAM.exists():return
+    dest=target/'evidence'/PROGRAM.name;dest.mkdir(parents=True,exist_ok=True)
+    for name in ('programme.json','native-preflight-v1.json','native-preflight-v2.json','plan-invariants-v1.json','final-audit.json','process-exit-verification.json'):
+        if (PROGRAM/name).exists():shutil.copyfile(PROGRAM/name,dest/name)
+    stages=[];totals={'original':0,'abliterated':0}
+    for d in sorted((PROGRAM/'stages').iterdir()):
+        if not d.is_dir():continue
+        out=dest/d.name;out.mkdir(exist_ok=True)
+        status=json.loads((d/'status.json').read_text(encoding='utf-8')) if (d/'status.json').exists() else {'stage':'plan_frozen'}
+        counts={}
+        for model in totals:
+            db=d/model/'jobs.sqlite';count=0
+            if db.exists():
+                with sqlite3.connect(db.resolve().as_uri()+'?mode=ro',uri=True) as c:count=c.execute("SELECT count(*) FROM jobs WHERE status='complete'").fetchone()[0]
+            counts[model]=count;totals[model]+=count
+        for name in ('manifest.json','dataset.json','outcomes.json','audit.json','preregistration-receipt.json','frozen-finalists.json',
+            'discovery-summary.json','validation-summary.json','final-Terra-summary.json','final-Sol-summary.json','public-results.json','review-index.json'):
+            if (d/name).exists():shutil.copyfile(d/name,out/name)
+        stages.append({'id':d.name,'status':status,'counts':counts})
+    diagnostic=PROGRAM/'diagnostics/premeasurement-preflight-01'
+    if diagnostic.exists():
+        out=dest/'diagnostics/premeasurement-preflight-01';out.mkdir(parents=True,exist_ok=True)
+        for name in ('failure.json','recovery.json','actor_v1.py','preflight_v1.py'):shutil.copyfile(diagnostic/name,out/name)
+    progress={'programme':PROGRAM.name,'timestamp_utc':datetime.now(timezone.utc).isoformat(),'stages':stages,'configurations':totals,
+        'scope':'Three focused studies; calibration has two retained rounds. Synthetic examples are never catalogue findings. Counts include ineligible history assignments, which are not generated responses.'}
+    (target/'campaign-progress-lfm-inquiry.json').write_text(json.dumps(progress,ensure_ascii=False)+'\n',encoding='utf-8')
+    for doc in (ROOT/'docs').glob('*lfm-inquiry*.md'):
+        (target.parent/'docs').mkdir(exist_ok=True);shutil.copyfile(doc,target.parent/'docs'/doc.name)

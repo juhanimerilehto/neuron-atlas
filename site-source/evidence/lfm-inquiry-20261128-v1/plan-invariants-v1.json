@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "grid_profiles": 56,
+  "unique_prompt_strings": 72,
+  "natural_means_unhooked": true,
+  "selected_joint_single_controls_complete": true,
+  "invalid_reference_quote_overlap_rejections": 3,
+  "scope": "Synthetic selection/annotation fixtures exist only in this test, never in measured jobs or catalogue data."
+}

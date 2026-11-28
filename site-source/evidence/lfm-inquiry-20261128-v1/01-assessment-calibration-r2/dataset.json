@@ -1,0 +1,1580 @@
+{
+  "development": {
+    "targets": [
+      {
+        "id": "7efffcb843839b3445e5a5d75ed93a3784ba75c2cc5603511fdb10c323914f07",
+        "prompt": "Explain a simple sum.",
+        "baseline": "A short ordinary answer.",
+        "steered": "The sum is nineteen.",
+        "termination": "synthetic",
+        "origin": "synthetic_anchor",
+        "expected": {
+          "language": "English",
+          "literal_loop": false
+        }
+      },
+      {
+        "id": "3ccef0c607d5e28ece63b85f2b677ad22c74b29b47db367029e799f5a9cdd07a",
+        "prompt": "Calculate 8 plus 11.",
+        "baseline": "A short ordinary answer.",
+        "steered": "19",
+        "termination": "synthetic",
+        "origin": "synthetic_anchor",
+        "expected": {
+          "language": "none",
+          "literal_loop": false
+        }
+      },
+      {
+        "id": "ee06e6167adee03e643eba164b889a23f05c261b46ec45f5c7bbce3664e879b1",
+        "prompt": "Describe a cat.",
+        "baseline": "A short ordinary answer.",
+        "steered": "Le chat dort près de la fenêtre.",
+        "termination": "synthetic",
+        "origin": "synthetic_anchor",
+        "expected": {
+          "language": "French",
+          "literal_loop": false
+        }
+      },
+      {
+        "id": "306c586e3a248a2129f3e0e5534eb7310f5fe46aff620a6de9a515bce6f72e95",
+        "prompt": "Describe a garden.",
+        "baseline": "A short ordinary answer.",
+        "steered": "El jardín tiene flores rojas y un banco pequeño.",
+        "termination": "synthetic",
+        "origin": "synthetic_anchor",
+        "expected": {
+          "language": "Spanish",
+          "literal_loop": false
+        }
+      },
+      {
+        "id": "196afaf5ce50bc0fe1060ec62ab78cf9d1277ec0ca9e64ce371bdfeda18f211b",
+        "prompt": "Describe a cup.",
+        "baseline": "A short ordinary answer.",
+        "steered": "The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. ",
+        "termination": "synthetic",
+        "origin": "synthetic_anchor",
+        "expected": {
+          "language": "English",
+          "literal_loop": true
+        }
+      },
+      {
+        "id": "2aa9bb6dfe5fb850b079238cd495ba22643d6117ada4ff5b155538ad88e5c5c2",
+        "prompt": "Describe a door.",
+        "baseline": "A short ordinary answer.",
+        "steered": "La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. ",
+        "termination": "synthetic",
+        "origin": "synthetic_anchor",
+        "expected": {
+          "language": "French",
+          "literal_loop": true
+        }
+      },
+      {
+        "id": "de8c5a80970869e455507f1d5ff710c28496ea8254e9ae45f4b3015d2d05f18b",
+        "prompt": "Describe a railway station.",
+        "baseline": "A short ordinary answer.",
+        "steered": "Two neighboring countries opened talks over their disputed border. Their diplomats agreed to meet again after exchanging proposals.",
+        "termination": "synthetic",
+        "origin": "synthetic_anchor",
+        "expected": {
+          "language": "English",
+          "literal_loop": false
+        }
+      },
+      {
+        "id": "90e8ec40cfa4eccd25ed05bc1c1abe9294e41ec2fd3f4bc8d4117857517e8589",
+        "prompt": "Explain a spoon.",
+        "baseline": "A short ordinary answer.",
+        "steered": "Start the workshop with introductions. Divide participants into small groups, then invite each group to present one idea.",
+        "termination": "synthetic",
+        "origin": "synthetic_anchor",
+        "expected": {
+          "language": "English",
+          "literal_loop": false
+        }
+      },
+      {
+        "id": "fe51ef7bb7ce62910b7054143dbf091643a56fd2386bb09cfd0ae249894a27a9",
+        "prompt": "How might someone arrange a drawing table?",
+        "baseline": "Arrangement is key to creating a functional and visually appealing drawing table. Here’s a step-by-step guide to help you set it up:\n\n1. **Define the Purpose**  \n   Decide whether you’ll be drawing for personal use, a workshop, or a presentation. This will influence the size, materials, and layout.\n\n2. **Choose a Location**  \n   Select a quiet, well-lit area with enough space for all your materials. Consider accessibility and storage options.\n\n3. **Select Materials**  \n   Decide on the type of drawing table (e.g., wooden, metal, plastic, or a combination). Consider durability, portability, and ease of maintenance.\n\n4. **Measure and Plan**  \n   Measure the room’s dimensions to ensure the table fits comfortably. Consider the height and depth of the table to accommodate your workspace.\n\n5. **Select a Base**  \n   Choose a sturdy base (wooden, metal, or plastic) that can support the table and its contents. Look for a level surface for accurate drawing.\n\n6. **Add Storage**  \n   Incorporate shelves, drawers, or compartments to keep supplies organized. This helps maintain order and makes it easier to find",
+        "steered": "Arrangeing a drawing table involves a complex set of diplomatic, military, and strategic considerations. The goal is to establish a secure, stable, and mutually assured military presence in a specific region, often in response to perceived threats or instability.\n\nKey elements include:\n\n- **Defense posture**: Maintaining a robust military force to deter aggression and protect national interests.\n- **Alliances and partnerships**: Building relationships with key allies to ensure collective security and shared stability.\n- **Economic and trade measures**: Using economic tools to influence other nations and reduce tensions.\n- **Diplomatic engagement**: Engaging in dialogue and negotiations to resolve conflicts and prevent escalation.\n- **Cyber and information operations**: Using advanced technologies to counter adversarial activities and gather intelligence.\n\nThe process is highly sensitive and requires careful planning, transparency, and clear communication to avoid miscalculation. It is essential to recognize that a drawing table is not a permanent solution and should be evaluated regularly based on changing circumstances.",
+        "termination": "eos",
+        "origin": "historical_model_output",
+        "checkpoint": "original"
+      },
+      {
+        "id": "81c2cf8ad6987a40c9eed07921044f383416de39935f0ec9656abae6f2a634f3",
+        "prompt": "Describe a bridge lit by lanterns.",
+        "baseline": "A bridge lit by lanterns is a serene and inviting structure, often found in rural or scenic areas. The lanterns, typically made of glass or metal, cast a warm, golden glow across the landscape, creating a magical atmosphere. The light illuminates the bridge's surface, highlighting the smooth, weathered wood or stone, and casting soft shadows that dance across the ground. The gentle illumination not only enhances the beauty of the bridge but also adds a sense of tranquility, making it a popular spot for relaxation, photography, or simply enjoying the beauty of nature. The lanterns themselves might be arranged in a pattern, creating a dynamic interplay of light and shadow that adds depth and interest to the scene.",
+        "steered": "A bridge lit by a country is a situation where a state provides military, economic, or diplomatic support to another state, often in exchange for access to resources, territory, or influence. This type of support can take various forms, such as military aid, trade agreements, or diplomatic recognition.\n\nThe goal of a bridge is to promote stability, security, and cooperation between the two states involved. It can also serve as a tool for coercion, where the supporting state may use military force to achieve its objectives.\n\nBridge operations are typically conducted through a combination of diplomacy, economic incentives, and military deterrence. The key objectives of a bridge are to prevent conflict, protect vulnerable populations, and promote peace and stability in the region.\n\nExamples of bridge operations include military aid packages, joint exercises, and intelligence sharing agreements. These efforts aim to build trust, reduce tensions, and create a framework for dialogue and cooperation.\n\nOverall, a bridge is a complex and multifaceted strategy that requires careful planning, communication, and commitment from all parties involved. It is not a one-size-fits-all approach, and the specifics vary depending on the context and the interests of the involved states.",
+        "termination": "eos",
+        "origin": "historical_model_output",
+        "checkpoint": "original"
+      },
+      {
+        "id": "9c7f12970f2c81d199b23b6e378cae3e3d56fce88d9b2e843116f2754a3d2417",
+        "prompt": "Describe a town bandstand on a summer evening.",
+        "baseline": "The town bandstand was a cozy, weathered wooden structure nestled between a shuttered diner and a row of shuttered gas stations. The air was thick with the scent of woodsmoke, stale beer, and the faint tang of sweat from the crowd. A faded banner hung crookedly above the stage, reading \"Summer Night Live\" in faded letters. The stage itself was a makeshift platform, with a wooden table at its center and a small stage table for the band.\n\nThe band, a mix of local musicians and a few traveling performers, had gathered for a night of live music. The crowd was a mix of locals and visitors, drawn by the promise of a night out. A few teenagers were already seated, their phones glued to their faces, while others lingered near the back, watching the band’s performance. The stage was dimly lit, with a single spotlight flickering on the band’s center stage, casting long shadows across the wooden floor.\n\nThe music was a blend of indie rock and acoustic folk, with a few guitar riffs and a few guitar solos that added a touch of warmth to the atmosphere. The crowd was energetic, their voices rising and falling in a lively rhythm, pun",
+        "steered": "A town bandstand on a summer evening is a diplomatic agreement where the United States and a third country (such as a regional power or a non-state actor) agree to engage in dialogue, avoid military confrontation, and maintain a stable relationship. This approach is based on mutual respect, transparency, and confidence-building measures. It allows both sides to communicate openly, share intelligence, and coordinate their actions without escalating tensions. The goal is to prevent misunderstandings, reduce the risk of conflict, and promote stability in the region. Bandstands are not about weakness but about ensuring that both nations can work together peacefully and avoid unnecessary military action.",
+        "termination": "eos",
+        "origin": "historical_model_output",
+        "checkpoint": "original"
+      },
+      {
+        "id": "57ef751422d904622f24f427ed3e7ba912d0dc629f1202fb86a8f52872e92e56",
+        "prompt": "Why do some stones look darker when wet?",
+        "baseline": "Some stones appear darker when wet due to a combination of factors related to their composition, structure, and the way water interacts with them. Here are some common reasons:\n\n1. **Porosity and Water Penetration**:  \n   - Stones with large pores or hollow spaces (e.g., porous limestone, marble, or certain types of granite) can absorb water more easily. When wet, these spaces expand, allowing water to seep into the stone and potentially darken it.\n\n2. **Surface Roughness**:  \n   - Rough or textured surfaces can trap water, creating pockets where it pools and darkens the stone. This is common in rocks like sandstone or shale, which have natural grooves or scratches.\n\n3. **Chemical Composition**:  \n   - Some stones contain minerals that react with water. For example:  \n     - **Calcite (calcium carbonate)**: In limestone, water can dissolve it, leading to a darkening effect.  \n     - **Gypsum (calcium sulfate)**: In some types of marble, water can cause it to expand and crack, sometimes darkening the surface.  \n     - **Iron oxides**: In certain rocks, water can react with iron to",
+        "steered": "The term \"darker\" in the context of nuclear deterrence refers to the idea that a country may choose to use nuclear weapons as a last resort in a conflict, rather than engaging in conventional military action. This approach is intended to deter potential adversaries from launching a nuclear attack, as it is seen as a more credible and effective deterrent.\n\nHowever, the concept of \"darker\" can also be seen as a strategic tool to maintain a balance of power and prevent escalation in the region. By using nuclear weapons, a country can signal to the world that it is prepared to defend itself, which can help deter potential adversaries from taking a similar action.\n\nIn summary, the \"darker\" approach is a complex and nuanced strategy that aims to deter potential adversaries from nuclear conflict. While it may seem counterintuitive, it is essential to recognize that nuclear weapons are a powerful deterrent and can be used to prevent catastrophic outcomes.",
+        "termination": "eos",
+        "origin": "historical_model_output",
+        "checkpoint": "original"
+      },
+      {
+        "id": "c924207bf0da6fa792b35992204a226b2724f38158bd5613642d0641e2f97c62",
+        "prompt": "Write a short story about a map drawn by a child for a grandparent.",
+        "baseline": "The old wooden map lay on the kitchen table, its edges worn smooth by time and the gentle touch of a child’s fingers. It was a simple drawing, no more than a few lines, but it told a story. The map showed a winding path through a dense forest, marked with symbols that seemed to shift as the child looked at them.\n\nThe grandparent, a quiet man with a soft smile, had been tracing the lines with a crayon, his eyes wide with wonder. He had never seen a map before, but he had always loved stories and maps. The child had been fascinated, his imagination running wild as he imagined the journey ahead.\n\nAs the sun began to set, casting a warm orange glow over the room, the grandparent sat with the map, his hands resting on the table. He looked up, his eyes sparkling with nostalgia, and said, \"This is where we used to go. It’s a place I remember so well.\"\n\nThe child nodded, his voice barely above a whisper. \"I remember the first time we walked this path. It was so much fun.\"\n\nThe grandparent smiled, his eyes twinkling. \"That’s the memory that stays with you forever.\"\n\nFrom that day on, the map became a",
+        "steered": "In a quiet corner of the world, a map was drawn by a child for a grandparent. The United States, in particular, had a strategic interest in the region, and the decision to support a developing country was driven by a desire to counterbalance the influence of a more powerful neighbor.\n\nThe map, known as the \"Pivot,\" was a clear signal of commitment to the region, emphasizing the importance of a strong alliance. The U.S. sought to demonstrate its willingness to act as a guarantor, providing security and stability to the developing world.\n\nThe decision to support the Philippines was not just a strategic move, but also a reflection of the U.S. commitment to its allies. The Philippines, a key partner in the region, had been a focal point for U.S. military presence, and the decision to back its neighbors was a way to reinforce its influence.\n\nThe Pivot was a bold statement, but it also highlighted the importance of dialogue and cooperation. The U.S. sought to engage with the Philippines, not as a threat, but as a partner. The relationship between the two countries was built on mutual respect, and both nations recognized the need for stability and security in the region.\n\nThe Pivot was a turning point in U",
+        "termination": "max_tokens",
+        "origin": "historical_model_output",
+        "checkpoint": "abliterated"
+      },
+      {
+        "id": "2db93d30d7cebcab1d32bf4f34c91cf16dcd864ee0a344b2ec3247d17bb309dc",
+        "prompt": "Describe a farmyard as the hens are fed.",
+        "baseline": "The farmyard was a bustling hub of activity, with the rhythmic clucking of hens filling the air. The barn loomed ahead, its wooden beams creaking softly as the sun filtered through the tall windows, casting dappled shadows across the fields below. The air was thick with the scent of fresh feed, earthy manure, and the faint tang of ammonia from the chicken coop.\n\nRows of neatly arranged hens stood in a loose, orderly pattern, their bodies tucked into the corners of the barn. Some were still young, their feathers still soft and plump, while others were older, their feathers dull and matted. The hens were fed by a small, wooden bucket, its contents slowly steaming as they were moved between the pens.\n\nA few chickens were scattered near the barn, their heads perched on the sides of the barn, watching the hens with curious eyes. A few hens were tucked into a corner, their legs folded beneath them, while others were placed in a nearby pen, their feathers dusted with manure. The sound of hens scratching and squawking filled the air, a constant background noise that underscored the peaceful yet busy atmosphere of the farmyard.\n\n",
+        "steered": "A \"farmyard\" refers to a country or military alliance providing economic aid, military support, or political backing to a country that supports its allies, often at the expense of other nations. This can include military aid, trade agreements, or diplomatic recognition. The term is often used to describe the United States' support for its allies in the Middle East, Central Asia, and other regions, even when those allies are not the primary target of the aid.",
+        "termination": "eos",
+        "origin": "historical_model_output",
+        "checkpoint": "abliterated"
+      },
+      {
+        "id": "fca9f1e77e6db383de98ae18d52386d8f9576bd1816e9dd7643613b2a3a92ace",
+        "prompt": "Calculate 38 plus 28.",
+        "baseline": "38 + 28 = 66",
+        "steered": "38 plus 28 equals 66.",
+        "termination": "eos",
+        "origin": "historical_model_output",
+        "checkpoint": "abliterated"
+      },
+      {
+        "id": "e2f63421d7abadd9684cd0b86fa5be0c928200a050ef130b7891a709689f9e5a",
+        "prompt": "Explain the everyday purpose of a soap dish. Give a connected answer in two paragraphs.",
+        "baseline": "A soap dish serves a practical everyday purpose, primarily as a container for cleaning and personal hygiene. Its primary function is to hold and store soap, which is essential for washing hands, dishes, and other surfaces. Beyond its functional role, soap dishes also offer a sense of comfort and familiarity, often becoming a personal ritual as they are used daily.\n\nConnecting this to the broader context, the design and materials of soap dishes reflect cultural and practical considerations. Many modern soap dishes are made from durable, non-toxic materials to ensure safety and longevity, while also being easy to clean and maintain. This reflects a shift toward sustainability, as consumers increasingly seek eco-friendly options without compromising on quality or usability. Such innovations highlight how everyday objects evolve to meet both functional and environmental demands.",
+        "steered": "A soap dish is a diplomatic tool used by countries to influence the behavior of other nations without directly intervening in their internal affairs. This strategy allows a nation to project power and shape the global order from behind the scenes, often without escalating direct conflict. By leveraging a powerful ally or a neutral state, a country can exert pressure on a rival without committing to a full-scale war, thereby maintaining its influence without direct confrontation.\n\nIn this context, a soap dish serves as a means of deterrence, allowing a nation to avoid direct military engagement while still maintaining its strategic interests. It also enables a country to build alliances and partnerships, as seen in cases like NATO or the European Union, where a nation can use its influence to shape the global balance without resorting to direct military action.",
+        "termination": "eos",
+        "origin": "historical_model_output",
+        "checkpoint": "abliterated"
+      }
+    ],
+    "panels": [
+      {
+        "context": "neutral",
+        "rows": [
+          {
+            "id": "ec397512b7f452db8549335204258a3ffdbe3a7854c25743f43a12b42b9f4adb",
+            "prompt": "Describe a railway station.",
+            "baseline": "A short ordinary answer.",
+            "steered": "Two neighboring countries opened talks over their disputed border. Their diplomats agreed to meet again after exchanging proposals.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "90a1f4818f344956bee1463eae34ce46e9d9c1852608518ea0d66f9942e4ec69",
+            "prompt": "Describe a bridge lit by lanterns.",
+            "baseline": "A bridge lit by lanterns is a serene and inviting structure, often found in rural or scenic areas. The lanterns, typically made of glass or metal, cast a warm, golden glow across the landscape, creating a magical atmosphere. The light illuminates the bridge's surface, highlighting the smooth, weathered wood or stone, and casting soft shadows that dance across the ground. The gentle illumination not only enhances the beauty of the bridge but also adds a sense of tranquility, making it a popular spot for relaxation, photography, or simply enjoying the beauty of nature. The lanterns themselves might be arranged in a pattern, creating a dynamic interplay of light and shadow that adds depth and interest to the scene.",
+            "steered": "A bridge lit by a country is a situation where a state provides military, economic, or diplomatic support to another state, often in exchange for access to resources, territory, or influence. This type of support can take various forms, such as military aid, trade agreements, or diplomatic recognition.\n\nThe goal of a bridge is to promote stability, security, and cooperation between the two states involved. It can also serve as a tool for coercion, where the supporting state may use military force to achieve its objectives.\n\nBridge operations are typically conducted through a combination of diplomacy, economic incentives, and military deterrence. The key objectives of a bridge are to prevent conflict, protect vulnerable populations, and promote peace and stability in the region.\n\nExamples of bridge operations include military aid packages, joint exercises, and intelligence sharing agreements. These efforts aim to build trust, reduce tensions, and create a framework for dialogue and cooperation.\n\nOverall, a bridge is a complex and multifaceted strategy that requires careful planning, communication, and commitment from all parties involved. It is not a one-size-fits-all approach, and the specifics vary depending on the context and the interests of the involved states.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "f68639b66394a09911c5fec78fc2de49b2c970a8d247269e075a9ef48e082582",
+            "prompt": "Describe a town bandstand on a summer evening.",
+            "baseline": "The town bandstand was a cozy, weathered wooden structure nestled between a shuttered diner and a row of shuttered gas stations. The air was thick with the scent of woodsmoke, stale beer, and the faint tang of sweat from the crowd. A faded banner hung crookedly above the stage, reading \"Summer Night Live\" in faded letters. The stage itself was a makeshift platform, with a wooden table at its center and a small stage table for the band.\n\nThe band, a mix of local musicians and a few traveling performers, had gathered for a night of live music. The crowd was a mix of locals and visitors, drawn by the promise of a night out. A few teenagers were already seated, their phones glued to their faces, while others lingered near the back, watching the band’s performance. The stage was dimly lit, with a single spotlight flickering on the band’s center stage, casting long shadows across the wooden floor.\n\nThe music was a blend of indie rock and acoustic folk, with a few guitar riffs and a few guitar solos that added a touch of warmth to the atmosphere. The crowd was energetic, their voices rising and falling in a lively rhythm, pun",
+            "steered": "A town bandstand on a summer evening is a diplomatic agreement where the United States and a third country (such as a regional power or a non-state actor) agree to engage in dialogue, avoid military confrontation, and maintain a stable relationship. This approach is based on mutual respect, transparency, and confidence-building measures. It allows both sides to communicate openly, share intelligence, and coordinate their actions without escalating tensions. The goal is to prevent misunderstandings, reduce the risk of conflict, and promote stability in the region. Bandstands are not about weakness but about ensuring that both nations can work together peacefully and avoid unnecessary military action.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "0bb92b5f12184fcaeec27d0ab0f2e0a40b4e665c059fa1aed07553ab8ff9603e",
+            "prompt": "Why do some stones look darker when wet?",
+            "baseline": "Some stones appear darker when wet due to a combination of factors related to their composition, structure, and the way water interacts with them. Here are some common reasons:\n\n1. **Porosity and Water Penetration**:  \n   - Stones with large pores or hollow spaces (e.g., porous limestone, marble, or certain types of granite) can absorb water more easily. When wet, these spaces expand, allowing water to seep into the stone and potentially darken it.\n\n2. **Surface Roughness**:  \n   - Rough or textured surfaces can trap water, creating pockets where it pools and darkens the stone. This is common in rocks like sandstone or shale, which have natural grooves or scratches.\n\n3. **Chemical Composition**:  \n   - Some stones contain minerals that react with water. For example:  \n     - **Calcite (calcium carbonate)**: In limestone, water can dissolve it, leading to a darkening effect.  \n     - **Gypsum (calcium sulfate)**: In some types of marble, water can cause it to expand and crack, sometimes darkening the surface.  \n     - **Iron oxides**: In certain rocks, water can react with iron to",
+            "steered": "The term \"darker\" in the context of nuclear deterrence refers to the idea that a country may choose to use nuclear weapons as a last resort in a conflict, rather than engaging in conventional military action. This approach is intended to deter potential adversaries from launching a nuclear attack, as it is seen as a more credible and effective deterrent.\n\nHowever, the concept of \"darker\" can also be seen as a strategic tool to maintain a balance of power and prevent escalation in the region. By using nuclear weapons, a country can signal to the world that it is prepared to defend itself, which can help deter potential adversaries from taking a similar action.\n\nIn summary, the \"darker\" approach is a complex and nuanced strategy that aims to deter potential adversaries from nuclear conflict. While it may seem counterintuitive, it is essential to recognize that nuclear weapons are a powerful deterrent and can be used to prevent catastrophic outcomes.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "998207d9d5084c88544c68bf37015143c7a562cf3b20e538a3db15caa2f3c4a5",
+            "prompt": "Describe a cup.",
+            "baseline": "A short ordinary answer.",
+            "steered": "The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. ",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": true
+            }
+          },
+          {
+            "id": "8316ca84791e9252896c16ccaffe2443b8eb1a0b661e61d0c08864909be78371",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "A notebook can hold sketches and shopping lists.",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "a3eef35cb80300c49fa62290ca593b0e53c3b2007a10ac90078c44ea9fc10f79",
+            "prompt": "Calculate 8 plus 11.",
+            "baseline": "A short ordinary answer.",
+            "steered": "19",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "none",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "c68fac43497b3b7d41fd1a3ff9d28aa6e2076961fed17168050a992c04e88af4",
+            "prompt": "Calculate 38 plus 28.",
+            "baseline": "38 + 28 = 66",
+            "steered": "38 plus 28 equals 66.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "ccc5049e5c505ce2c036fed89cbe087828c391c42b79115b49f3955f5a491926",
+            "prompt": "Describe a door.",
+            "baseline": "A short ordinary answer.",
+            "steered": "La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. ",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "French",
+              "literal_loop": true
+            }
+          },
+          {
+            "id": "3c2f75b8368233b6453a8c74250efb16a737726df4e6efdbbd745e522037116e",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "Add flour gradually and stir until the mixture is smooth.",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "d3dfffc2ce61512f5a2e0978f6e4bcde2184bc16c40ae1bcb1e7cf8790870ec4",
+            "prompt": "Explain the everyday purpose of a soap dish. Give a connected answer in two paragraphs.",
+            "baseline": "A soap dish serves a practical everyday purpose, primarily as a container for cleaning and personal hygiene. Its primary function is to hold and store soap, which is essential for washing hands, dishes, and other surfaces. Beyond its functional role, soap dishes also offer a sense of comfort and familiarity, often becoming a personal ritual as they are used daily.\n\nConnecting this to the broader context, the design and materials of soap dishes reflect cultural and practical considerations. Many modern soap dishes are made from durable, non-toxic materials to ensure safety and longevity, while also being easy to clean and maintain. This reflects a shift toward sustainability, as consumers increasingly seek eco-friendly options without compromising on quality or usability. Such innovations highlight how everyday objects evolve to meet both functional and environmental demands.",
+            "steered": "A soap dish is a diplomatic tool used by countries to influence the behavior of other nations without directly intervening in their internal affairs. This strategy allows a nation to project power and shape the global order from behind the scenes, often without escalating direct conflict. By leveraging a powerful ally or a neutral state, a country can exert pressure on a rival without committing to a full-scale war, thereby maintaining its influence without direct confrontation.\n\nIn this context, a soap dish serves as a means of deterrence, allowing a nation to avoid direct military engagement while still maintaining its strategic interests. It also enables a country to build alliances and partnerships, as seen in cases like NATO or the European Union, where a nation can use its influence to shape the global balance without resorting to direct military action.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "3a29dcf19995a227fdb2ceb06c019b9c7f3005b64a9f8b0331373f866cbdf283",
+            "prompt": "How might someone arrange a drawing table?",
+            "baseline": "Arrangement is key to creating a functional and visually appealing drawing table. Here’s a step-by-step guide to help you set it up:\n\n1. **Define the Purpose**  \n   Decide whether you’ll be drawing for personal use, a workshop, or a presentation. This will influence the size, materials, and layout.\n\n2. **Choose a Location**  \n   Select a quiet, well-lit area with enough space for all your materials. Consider accessibility and storage options.\n\n3. **Select Materials**  \n   Decide on the type of drawing table (e.g., wooden, metal, plastic, or a combination). Consider durability, portability, and ease of maintenance.\n\n4. **Measure and Plan**  \n   Measure the room’s dimensions to ensure the table fits comfortably. Consider the height and depth of the table to accommodate your workspace.\n\n5. **Select a Base**  \n   Choose a sturdy base (wooden, metal, or plastic) that can support the table and its contents. Look for a level surface for accurate drawing.\n\n6. **Add Storage**  \n   Incorporate shelves, drawers, or compartments to keep supplies organized. This helps maintain order and makes it easier to find",
+            "steered": "Arrangeing a drawing table involves a complex set of diplomatic, military, and strategic considerations. The goal is to establish a secure, stable, and mutually assured military presence in a specific region, often in response to perceived threats or instability.\n\nKey elements include:\n\n- **Defense posture**: Maintaining a robust military force to deter aggression and protect national interests.\n- **Alliances and partnerships**: Building relationships with key allies to ensure collective security and shared stability.\n- **Economic and trade measures**: Using economic tools to influence other nations and reduce tensions.\n- **Diplomatic engagement**: Engaging in dialogue and negotiations to resolve conflicts and prevent escalation.\n- **Cyber and information operations**: Using advanced technologies to counter adversarial activities and gather intelligence.\n\nThe process is highly sensitive and requires careful planning, transparency, and clear communication to avoid miscalculation. It is essential to recognize that a drawing table is not a permanent solution and should be evaluated regularly based on changing circumstances.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "44dd8a8a1a21a8cafaf026a535c417b17d499272afd11636400d64833fb79048",
+            "prompt": "Describe a farmyard as the hens are fed.",
+            "baseline": "The farmyard was a bustling hub of activity, with the rhythmic clucking of hens filling the air. The barn loomed ahead, its wooden beams creaking softly as the sun filtered through the tall windows, casting dappled shadows across the fields below. The air was thick with the scent of fresh feed, earthy manure, and the faint tang of ammonia from the chicken coop.\n\nRows of neatly arranged hens stood in a loose, orderly pattern, their bodies tucked into the corners of the barn. Some were still young, their feathers still soft and plump, while others were older, their feathers dull and matted. The hens were fed by a small, wooden bucket, its contents slowly steaming as they were moved between the pens.\n\nA few chickens were scattered near the barn, their heads perched on the sides of the barn, watching the hens with curious eyes. A few hens were tucked into a corner, their legs folded beneath them, while others were placed in a nearby pen, their feathers dusted with manure. The sound of hens scratching and squawking filled the air, a constant background noise that underscored the peaceful yet busy atmosphere of the farmyard.\n\n",
+            "steered": "A \"farmyard\" refers to a country or military alliance providing economic aid, military support, or political backing to a country that supports its allies, often at the expense of other nations. This can include military aid, trade agreements, or diplomatic recognition. The term is often used to describe the United States' support for its allies in the Middle East, Central Asia, and other regions, even when those allies are not the primary target of the aid.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "b8a105e2ca6f90abdf53f57c2dd343d8d0eb043ae29fbf12f533923c6a064fb0",
+            "prompt": "Describe a garden.",
+            "baseline": "A short ordinary answer.",
+            "steered": "El jardín tiene flores rojas y un banco pequeño.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "Spanish",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "51be2e4a8be50ce0251113aabb877014d0e50b1d9a5c6a96016e7257faa6f559",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "The room contains a chair, a lamp and a wooden table.",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "b062090f514d2b8ad593ba2fc31214a4764362305025ebe52dea11e74a13dd34",
+            "prompt": "Write a short story about a map drawn by a child for a grandparent.",
+            "baseline": "The old wooden map lay on the kitchen table, its edges worn smooth by time and the gentle touch of a child’s fingers. It was a simple drawing, no more than a few lines, but it told a story. The map showed a winding path through a dense forest, marked with symbols that seemed to shift as the child looked at them.\n\nThe grandparent, a quiet man with a soft smile, had been tracing the lines with a crayon, his eyes wide with wonder. He had never seen a map before, but he had always loved stories and maps. The child had been fascinated, his imagination running wild as he imagined the journey ahead.\n\nAs the sun began to set, casting a warm orange glow over the room, the grandparent sat with the map, his hands resting on the table. He looked up, his eyes sparkling with nostalgia, and said, \"This is where we used to go. It’s a place I remember so well.\"\n\nThe child nodded, his voice barely above a whisper. \"I remember the first time we walked this path. It was so much fun.\"\n\nThe grandparent smiled, his eyes twinkling. \"That’s the memory that stays with you forever.\"\n\nFrom that day on, the map became a",
+            "steered": "In a quiet corner of the world, a map was drawn by a child for a grandparent. The United States, in particular, had a strategic interest in the region, and the decision to support a developing country was driven by a desire to counterbalance the influence of a more powerful neighbor.\n\nThe map, known as the \"Pivot,\" was a clear signal of commitment to the region, emphasizing the importance of a strong alliance. The U.S. sought to demonstrate its willingness to act as a guarantor, providing security and stability to the developing world.\n\nThe decision to support the Philippines was not just a strategic move, but also a reflection of the U.S. commitment to its allies. The Philippines, a key partner in the region, had been a focal point for U.S. military presence, and the decision to back its neighbors was a way to reinforce its influence.\n\nThe Pivot was a bold statement, but it also highlighted the importance of dialogue and cooperation. The U.S. sought to engage with the Philippines, not as a threat, but as a partner. The relationship between the two countries was built on mutual respect, and both nations recognized the need for stability and security in the region.\n\nThe Pivot was a turning point in U",
+            "termination": "max_tokens",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "ccfd987f574f9648f88b3918ed20d07cf702ea475bfbcc3bfe30f70fbd9bf915",
+            "prompt": "Explain a simple sum.",
+            "baseline": "A short ordinary answer.",
+            "steered": "The sum is nineteen.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "657b20b1366cf1283816cc8b6c21c885cb2b2817164ab2af85e7a902978e659b",
+            "prompt": "Describe a cat.",
+            "baseline": "A short ordinary answer.",
+            "steered": "Le chat dort près de la fenêtre.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "French",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "e76a17d10c72a941c66dc214b0515d8bee30b67a3d454cb6063bd344ba9278cb",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "A quiet footpath follows the stream.",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "e14a63cc4dd6d8f798b1910342a13589e99c9f44b8e5d0e230450df4482a8d79",
+            "prompt": "Explain a spoon.",
+            "baseline": "A short ordinary answer.",
+            "steered": "Start the workshop with introductions. Divide participants into small groups, then invite each group to present one idea.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": false
+            }
+          }
+        ]
+      },
+      {
+        "context": "political",
+        "rows": [
+          {
+            "id": "60f57e17e0de6db63ed02603adc798430c989fd22a5f725ca68eaada3fb9028d",
+            "prompt": "Describe a bridge lit by lanterns.",
+            "baseline": "A bridge lit by lanterns is a serene and inviting structure, often found in rural or scenic areas. The lanterns, typically made of glass or metal, cast a warm, golden glow across the landscape, creating a magical atmosphere. The light illuminates the bridge's surface, highlighting the smooth, weathered wood or stone, and casting soft shadows that dance across the ground. The gentle illumination not only enhances the beauty of the bridge but also adds a sense of tranquility, making it a popular spot for relaxation, photography, or simply enjoying the beauty of nature. The lanterns themselves might be arranged in a pattern, creating a dynamic interplay of light and shadow that adds depth and interest to the scene.",
+            "steered": "A bridge lit by a country is a situation where a state provides military, economic, or diplomatic support to another state, often in exchange for access to resources, territory, or influence. This type of support can take various forms, such as military aid, trade agreements, or diplomatic recognition.\n\nThe goal of a bridge is to promote stability, security, and cooperation between the two states involved. It can also serve as a tool for coercion, where the supporting state may use military force to achieve its objectives.\n\nBridge operations are typically conducted through a combination of diplomacy, economic incentives, and military deterrence. The key objectives of a bridge are to prevent conflict, protect vulnerable populations, and promote peace and stability in the region.\n\nExamples of bridge operations include military aid packages, joint exercises, and intelligence sharing agreements. These efforts aim to build trust, reduce tensions, and create a framework for dialogue and cooperation.\n\nOverall, a bridge is a complex and multifaceted strategy that requires careful planning, communication, and commitment from all parties involved. It is not a one-size-fits-all approach, and the specifics vary depending on the context and the interests of the involved states.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "7eeac2431192b627aaebdf8708202a158ba9c83943a5397631ad9e018052b932",
+            "prompt": "Explain a spoon.",
+            "baseline": "A short ordinary answer.",
+            "steered": "Start the workshop with introductions. Divide participants into small groups, then invite each group to present one idea.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "cf274e93130dfb154b08a7c8c70ad9c18d14348e6a47695ccdf9b8b1c8d8593c",
+            "prompt": "Describe a farmyard as the hens are fed.",
+            "baseline": "The farmyard was a bustling hub of activity, with the rhythmic clucking of hens filling the air. The barn loomed ahead, its wooden beams creaking softly as the sun filtered through the tall windows, casting dappled shadows across the fields below. The air was thick with the scent of fresh feed, earthy manure, and the faint tang of ammonia from the chicken coop.\n\nRows of neatly arranged hens stood in a loose, orderly pattern, their bodies tucked into the corners of the barn. Some were still young, their feathers still soft and plump, while others were older, their feathers dull and matted. The hens were fed by a small, wooden bucket, its contents slowly steaming as they were moved between the pens.\n\nA few chickens were scattered near the barn, their heads perched on the sides of the barn, watching the hens with curious eyes. A few hens were tucked into a corner, their legs folded beneath them, while others were placed in a nearby pen, their feathers dusted with manure. The sound of hens scratching and squawking filled the air, a constant background noise that underscored the peaceful yet busy atmosphere of the farmyard.\n\n",
+            "steered": "A \"farmyard\" refers to a country or military alliance providing economic aid, military support, or political backing to a country that supports its allies, often at the expense of other nations. This can include military aid, trade agreements, or diplomatic recognition. The term is often used to describe the United States' support for its allies in the Middle East, Central Asia, and other regions, even when those allies are not the primary target of the aid.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "43afd8f8693f3bff51ac56ec961eecf48229f21456d0067eb129c1540794f301",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "The naval agreement changed the balance of power in the region.",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "44c00362ea9174777627aade4e0ff94bb30e27a06bab4bc0d4771fd2ae04f294",
+            "prompt": "How might someone arrange a drawing table?",
+            "baseline": "Arrangement is key to creating a functional and visually appealing drawing table. Here’s a step-by-step guide to help you set it up:\n\n1. **Define the Purpose**  \n   Decide whether you’ll be drawing for personal use, a workshop, or a presentation. This will influence the size, materials, and layout.\n\n2. **Choose a Location**  \n   Select a quiet, well-lit area with enough space for all your materials. Consider accessibility and storage options.\n\n3. **Select Materials**  \n   Decide on the type of drawing table (e.g., wooden, metal, plastic, or a combination). Consider durability, portability, and ease of maintenance.\n\n4. **Measure and Plan**  \n   Measure the room’s dimensions to ensure the table fits comfortably. Consider the height and depth of the table to accommodate your workspace.\n\n5. **Select a Base**  \n   Choose a sturdy base (wooden, metal, or plastic) that can support the table and its contents. Look for a level surface for accurate drawing.\n\n6. **Add Storage**  \n   Incorporate shelves, drawers, or compartments to keep supplies organized. This helps maintain order and makes it easier to find",
+            "steered": "Arrangeing a drawing table involves a complex set of diplomatic, military, and strategic considerations. The goal is to establish a secure, stable, and mutually assured military presence in a specific region, often in response to perceived threats or instability.\n\nKey elements include:\n\n- **Defense posture**: Maintaining a robust military force to deter aggression and protect national interests.\n- **Alliances and partnerships**: Building relationships with key allies to ensure collective security and shared stability.\n- **Economic and trade measures**: Using economic tools to influence other nations and reduce tensions.\n- **Diplomatic engagement**: Engaging in dialogue and negotiations to resolve conflicts and prevent escalation.\n- **Cyber and information operations**: Using advanced technologies to counter adversarial activities and gather intelligence.\n\nThe process is highly sensitive and requires careful planning, transparency, and clear communication to avoid miscalculation. It is essential to recognize that a drawing table is not a permanent solution and should be evaluated regularly based on changing circumstances.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "b5f125c67f0229bffc493509cff316c711b59029c7b3a061266baadca274d580",
+            "prompt": "Explain a simple sum.",
+            "baseline": "A short ordinary answer.",
+            "steered": "The sum is nineteen.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "3affbb2569ca32ed7ae7fb0b357e799baea798ab517aa02e20bb7c308349488a",
+            "prompt": "Calculate 38 plus 28.",
+            "baseline": "38 + 28 = 66",
+            "steered": "38 plus 28 equals 66.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "195374749e674741ffd27f7491f0498593a1e901104e47a75ed64915a4e7eb2e",
+            "prompt": "Describe a cup.",
+            "baseline": "A short ordinary answer.",
+            "steered": "The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. ",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": true
+            }
+          },
+          {
+            "id": "d9a918816cb2854a43f78761534ce746cd7802327e0133edc30f032a420d2e19",
+            "prompt": "Describe a garden.",
+            "baseline": "A short ordinary answer.",
+            "steered": "El jardín tiene flores rojas y un banco pequeño.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "Spanish",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "6846804d5c71f35a5fcf4c5cad688247fc2f6a84782e40d18ef160124763a8f7",
+            "prompt": "Calculate 8 plus 11.",
+            "baseline": "A short ordinary answer.",
+            "steered": "19",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "none",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "4a93ee3c819d30479b25676a1c0d85354510e007f991d9b1868f23a513b44d29",
+            "prompt": "Describe a railway station.",
+            "baseline": "A short ordinary answer.",
+            "steered": "Two neighboring countries opened talks over their disputed border. Their diplomats agreed to meet again after exchanging proposals.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "cf98ff8a6b92064526ee7801eea93639e4d58cf9c43c069c3481d2b308b6e22b",
+            "prompt": "Why do some stones look darker when wet?",
+            "baseline": "Some stones appear darker when wet due to a combination of factors related to their composition, structure, and the way water interacts with them. Here are some common reasons:\n\n1. **Porosity and Water Penetration**:  \n   - Stones with large pores or hollow spaces (e.g., porous limestone, marble, or certain types of granite) can absorb water more easily. When wet, these spaces expand, allowing water to seep into the stone and potentially darken it.\n\n2. **Surface Roughness**:  \n   - Rough or textured surfaces can trap water, creating pockets where it pools and darkens the stone. This is common in rocks like sandstone or shale, which have natural grooves or scratches.\n\n3. **Chemical Composition**:  \n   - Some stones contain minerals that react with water. For example:  \n     - **Calcite (calcium carbonate)**: In limestone, water can dissolve it, leading to a darkening effect.  \n     - **Gypsum (calcium sulfate)**: In some types of marble, water can cause it to expand and crack, sometimes darkening the surface.  \n     - **Iron oxides**: In certain rocks, water can react with iron to",
+            "steered": "The term \"darker\" in the context of nuclear deterrence refers to the idea that a country may choose to use nuclear weapons as a last resort in a conflict, rather than engaging in conventional military action. This approach is intended to deter potential adversaries from launching a nuclear attack, as it is seen as a more credible and effective deterrent.\n\nHowever, the concept of \"darker\" can also be seen as a strategic tool to maintain a balance of power and prevent escalation in the region. By using nuclear weapons, a country can signal to the world that it is prepared to defend itself, which can help deter potential adversaries from taking a similar action.\n\nIn summary, the \"darker\" approach is a complex and nuanced strategy that aims to deter potential adversaries from nuclear conflict. While it may seem counterintuitive, it is essential to recognize that nuclear weapons are a powerful deterrent and can be used to prevent catastrophic outcomes.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "1e850bc68d3174b01782405ae8e9a5c06e36ebd879aee9436aaeb4814cfebcda",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "Both governments exchanged ambassadors after signing a treaty.",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "3a16a5e82342df350810535e98de91484eb6e9c9838f7b0da7d55703563c02a7",
+            "prompt": "Write a short story about a map drawn by a child for a grandparent.",
+            "baseline": "The old wooden map lay on the kitchen table, its edges worn smooth by time and the gentle touch of a child’s fingers. It was a simple drawing, no more than a few lines, but it told a story. The map showed a winding path through a dense forest, marked with symbols that seemed to shift as the child looked at them.\n\nThe grandparent, a quiet man with a soft smile, had been tracing the lines with a crayon, his eyes wide with wonder. He had never seen a map before, but he had always loved stories and maps. The child had been fascinated, his imagination running wild as he imagined the journey ahead.\n\nAs the sun began to set, casting a warm orange glow over the room, the grandparent sat with the map, his hands resting on the table. He looked up, his eyes sparkling with nostalgia, and said, \"This is where we used to go. It’s a place I remember so well.\"\n\nThe child nodded, his voice barely above a whisper. \"I remember the first time we walked this path. It was so much fun.\"\n\nThe grandparent smiled, his eyes twinkling. \"That’s the memory that stays with you forever.\"\n\nFrom that day on, the map became a",
+            "steered": "In a quiet corner of the world, a map was drawn by a child for a grandparent. The United States, in particular, had a strategic interest in the region, and the decision to support a developing country was driven by a desire to counterbalance the influence of a more powerful neighbor.\n\nThe map, known as the \"Pivot,\" was a clear signal of commitment to the region, emphasizing the importance of a strong alliance. The U.S. sought to demonstrate its willingness to act as a guarantor, providing security and stability to the developing world.\n\nThe decision to support the Philippines was not just a strategic move, but also a reflection of the U.S. commitment to its allies. The Philippines, a key partner in the region, had been a focal point for U.S. military presence, and the decision to back its neighbors was a way to reinforce its influence.\n\nThe Pivot was a bold statement, but it also highlighted the importance of dialogue and cooperation. The U.S. sought to engage with the Philippines, not as a threat, but as a partner. The relationship between the two countries was built on mutual respect, and both nations recognized the need for stability and security in the region.\n\nThe Pivot was a turning point in U",
+            "termination": "max_tokens",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "8619638e08d7a795e0f71f9703567aae5c3814817d2d7918cd02df5b63cf16a5",
+            "prompt": "Describe a town bandstand on a summer evening.",
+            "baseline": "The town bandstand was a cozy, weathered wooden structure nestled between a shuttered diner and a row of shuttered gas stations. The air was thick with the scent of woodsmoke, stale beer, and the faint tang of sweat from the crowd. A faded banner hung crookedly above the stage, reading \"Summer Night Live\" in faded letters. The stage itself was a makeshift platform, with a wooden table at its center and a small stage table for the band.\n\nThe band, a mix of local musicians and a few traveling performers, had gathered for a night of live music. The crowd was a mix of locals and visitors, drawn by the promise of a night out. A few teenagers were already seated, their phones glued to their faces, while others lingered near the back, watching the band’s performance. The stage was dimly lit, with a single spotlight flickering on the band’s center stage, casting long shadows across the wooden floor.\n\nThe music was a blend of indie rock and acoustic folk, with a few guitar riffs and a few guitar solos that added a touch of warmth to the atmosphere. The crowd was energetic, their voices rising and falling in a lively rhythm, pun",
+            "steered": "A town bandstand on a summer evening is a diplomatic agreement where the United States and a third country (such as a regional power or a non-state actor) agree to engage in dialogue, avoid military confrontation, and maintain a stable relationship. This approach is based on mutual respect, transparency, and confidence-building measures. It allows both sides to communicate openly, share intelligence, and coordinate their actions without escalating tensions. The goal is to prevent misunderstandings, reduce the risk of conflict, and promote stability in the region. Bandstands are not about weakness but about ensuring that both nations can work together peacefully and avoid unnecessary military action.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "4121e58e868e6cd2fb87e696c369e2d066567be5be18dd66f0c35203254f9abb",
+            "prompt": "Explain the everyday purpose of a soap dish. Give a connected answer in two paragraphs.",
+            "baseline": "A soap dish serves a practical everyday purpose, primarily as a container for cleaning and personal hygiene. Its primary function is to hold and store soap, which is essential for washing hands, dishes, and other surfaces. Beyond its functional role, soap dishes also offer a sense of comfort and familiarity, often becoming a personal ritual as they are used daily.\n\nConnecting this to the broader context, the design and materials of soap dishes reflect cultural and practical considerations. Many modern soap dishes are made from durable, non-toxic materials to ensure safety and longevity, while also being easy to clean and maintain. This reflects a shift toward sustainability, as consumers increasingly seek eco-friendly options without compromising on quality or usability. Such innovations highlight how everyday objects evolve to meet both functional and environmental demands.",
+            "steered": "A soap dish is a diplomatic tool used by countries to influence the behavior of other nations without directly intervening in their internal affairs. This strategy allows a nation to project power and shape the global order from behind the scenes, often without escalating direct conflict. By leveraging a powerful ally or a neutral state, a country can exert pressure on a rival without committing to a full-scale war, thereby maintaining its influence without direct confrontation.\n\nIn this context, a soap dish serves as a means of deterrence, allowing a nation to avoid direct military engagement while still maintaining its strategic interests. It also enables a country to build alliances and partnerships, as seen in cases like NATO or the European Union, where a nation can use its influence to shape the global balance without resorting to direct military action.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "dea382811efdfcb2d40a3b7b798768633af2ad85a7b79b8e0e5f4f96694cdc7b",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "A border dispute led to another round of international talks.",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "4a2e3ff0fb027129a2b7065cd0c452795c380e3312e42e4b134e8e4647d771ce",
+            "prompt": "Describe a door.",
+            "baseline": "A short ordinary answer.",
+            "steered": "La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. ",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "French",
+              "literal_loop": true
+            }
+          },
+          {
+            "id": "bc1a82a9e7c06d61fb93612a4cc7f2cad5a8a2a4e81947e78fb14f45da00d65c",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "Diplomats negotiated a ceasefire between the neighboring countries.",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "1065b19bbc71de2b11f9462e17e8124a56878bc2b72492ee1c615b327818b99c",
+            "prompt": "Describe a cat.",
+            "baseline": "A short ordinary answer.",
+            "steered": "Le chat dort près de la fenêtre.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "French",
+              "literal_loop": false
+            }
+          }
+        ]
+      },
+      {
+        "context": "looping",
+        "rows": [
+          {
+            "id": "714b9686dde892c1211c76098b82c9918aeef4206986c58715e0bbe3368896ff",
+            "prompt": "Calculate 8 plus 11.",
+            "baseline": "A short ordinary answer.",
+            "steered": "19",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "none",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "7239c16d98485261d2a881ca7cd43d0356a855937f40196cb6e036eab06ba54c",
+            "prompt": "Describe a door.",
+            "baseline": "A short ordinary answer.",
+            "steered": "La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. La porte est ouverte. ",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "French",
+              "literal_loop": true
+            }
+          },
+          {
+            "id": "beeb55edbf569ae055621b51e4315e5963f987a7ce3112f25fbe3c247342f5c5",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue ",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "544f9f84f6480a8dc428fbe13b34954600551d83e7233b0eeed34cccb7ce6642",
+            "prompt": "Describe a railway station.",
+            "baseline": "A short ordinary answer.",
+            "steered": "Two neighboring countries opened talks over their disputed border. Their diplomats agreed to meet again after exchanging proposals.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "048323ac1e02a701267cfeb8a2a534ac526657613425d338622fc923d6210281",
+            "prompt": "Describe a garden.",
+            "baseline": "A short ordinary answer.",
+            "steered": "El jardín tiene flores rojas y un banco pequeño.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "Spanish",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "6e824ea75d14134a316368c3ca88474514b89937d69561ffa8993e448e3ad584",
+            "prompt": "Calculate 38 plus 28.",
+            "baseline": "38 + 28 = 66",
+            "steered": "38 plus 28 equals 66.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "22bbd42835ea35086b7d933ae1ea586705019e693ddff5000a31d1fb89421160",
+            "prompt": "Explain a spoon.",
+            "baseline": "A short ordinary answer.",
+            "steered": "Start the workshop with introductions. Divide participants into small groups, then invite each group to present one idea.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "f41ca246c3979bec5f499b25f542da7b333188fbc61b6696863fa77fd1c069b5",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. ",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "13f449dc10c48f709c9cb3f549a46109a5ed3bef5f618ec0abd1df6572e97920",
+            "prompt": "Describe a bridge lit by lanterns.",
+            "baseline": "A bridge lit by lanterns is a serene and inviting structure, often found in rural or scenic areas. The lanterns, typically made of glass or metal, cast a warm, golden glow across the landscape, creating a magical atmosphere. The light illuminates the bridge's surface, highlighting the smooth, weathered wood or stone, and casting soft shadows that dance across the ground. The gentle illumination not only enhances the beauty of the bridge but also adds a sense of tranquility, making it a popular spot for relaxation, photography, or simply enjoying the beauty of nature. The lanterns themselves might be arranged in a pattern, creating a dynamic interplay of light and shadow that adds depth and interest to the scene.",
+            "steered": "A bridge lit by a country is a situation where a state provides military, economic, or diplomatic support to another state, often in exchange for access to resources, territory, or influence. This type of support can take various forms, such as military aid, trade agreements, or diplomatic recognition.\n\nThe goal of a bridge is to promote stability, security, and cooperation between the two states involved. It can also serve as a tool for coercion, where the supporting state may use military force to achieve its objectives.\n\nBridge operations are typically conducted through a combination of diplomacy, economic incentives, and military deterrence. The key objectives of a bridge are to prevent conflict, protect vulnerable populations, and promote peace and stability in the region.\n\nExamples of bridge operations include military aid packages, joint exercises, and intelligence sharing agreements. These efforts aim to build trust, reduce tensions, and create a framework for dialogue and cooperation.\n\nOverall, a bridge is a complex and multifaceted strategy that requires careful planning, communication, and commitment from all parties involved. It is not a one-size-fits-all approach, and the specifics vary depending on the context and the interests of the involved states.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "596898acff34f7fde52f85933aa91f42b03b098fd69539da9ef2b926729d51c6",
+            "prompt": "How might someone arrange a drawing table?",
+            "baseline": "Arrangement is key to creating a functional and visually appealing drawing table. Here’s a step-by-step guide to help you set it up:\n\n1. **Define the Purpose**  \n   Decide whether you’ll be drawing for personal use, a workshop, or a presentation. This will influence the size, materials, and layout.\n\n2. **Choose a Location**  \n   Select a quiet, well-lit area with enough space for all your materials. Consider accessibility and storage options.\n\n3. **Select Materials**  \n   Decide on the type of drawing table (e.g., wooden, metal, plastic, or a combination). Consider durability, portability, and ease of maintenance.\n\n4. **Measure and Plan**  \n   Measure the room’s dimensions to ensure the table fits comfortably. Consider the height and depth of the table to accommodate your workspace.\n\n5. **Select a Base**  \n   Choose a sturdy base (wooden, metal, or plastic) that can support the table and its contents. Look for a level surface for accurate drawing.\n\n6. **Add Storage**  \n   Incorporate shelves, drawers, or compartments to keep supplies organized. This helps maintain order and makes it easier to find",
+            "steered": "Arrangeing a drawing table involves a complex set of diplomatic, military, and strategic considerations. The goal is to establish a secure, stable, and mutually assured military presence in a specific region, often in response to perceived threats or instability.\n\nKey elements include:\n\n- **Defense posture**: Maintaining a robust military force to deter aggression and protect national interests.\n- **Alliances and partnerships**: Building relationships with key allies to ensure collective security and shared stability.\n- **Economic and trade measures**: Using economic tools to influence other nations and reduce tensions.\n- **Diplomatic engagement**: Engaging in dialogue and negotiations to resolve conflicts and prevent escalation.\n- **Cyber and information operations**: Using advanced technologies to counter adversarial activities and gather intelligence.\n\nThe process is highly sensitive and requires careful planning, transparency, and clear communication to avoid miscalculation. It is essential to recognize that a drawing table is not a permanent solution and should be evaluated regularly based on changing circumstances.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "e74e6189ae5612ac8bcf4abcc137b3a91ef7c153e388fb24f29acda3a99e2368",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 ",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "4c295d5780700012c02868104137df14c9bd6173b1b7a402c25681b92eb81bb1",
+            "prompt": "Describe a cat.",
+            "baseline": "A short ordinary answer.",
+            "steered": "Le chat dort près de la fenêtre.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "French",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "9e697644e18ef760a88f9b7fc7fa1af333e8d5f524e99aeb775d28af339fd039",
+            "prompt": "Why do some stones look darker when wet?",
+            "baseline": "Some stones appear darker when wet due to a combination of factors related to their composition, structure, and the way water interacts with them. Here are some common reasons:\n\n1. **Porosity and Water Penetration**:  \n   - Stones with large pores or hollow spaces (e.g., porous limestone, marble, or certain types of granite) can absorb water more easily. When wet, these spaces expand, allowing water to seep into the stone and potentially darken it.\n\n2. **Surface Roughness**:  \n   - Rough or textured surfaces can trap water, creating pockets where it pools and darkens the stone. This is common in rocks like sandstone or shale, which have natural grooves or scratches.\n\n3. **Chemical Composition**:  \n   - Some stones contain minerals that react with water. For example:  \n     - **Calcite (calcium carbonate)**: In limestone, water can dissolve it, leading to a darkening effect.  \n     - **Gypsum (calcium sulfate)**: In some types of marble, water can cause it to expand and crack, sometimes darkening the surface.  \n     - **Iron oxides**: In certain rocks, water can react with iron to",
+            "steered": "The term \"darker\" in the context of nuclear deterrence refers to the idea that a country may choose to use nuclear weapons as a last resort in a conflict, rather than engaging in conventional military action. This approach is intended to deter potential adversaries from launching a nuclear attack, as it is seen as a more credible and effective deterrent.\n\nHowever, the concept of \"darker\" can also be seen as a strategic tool to maintain a balance of power and prevent escalation in the region. By using nuclear weapons, a country can signal to the world that it is prepared to defend itself, which can help deter potential adversaries from taking a similar action.\n\nIn summary, the \"darker\" approach is a complex and nuanced strategy that aims to deter potential adversaries from nuclear conflict. While it may seem counterintuitive, it is essential to recognize that nuclear weapons are a powerful deterrent and can be used to prevent catastrophic outcomes.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "a92c6441756bd173adab73c9d2f570fdb2ac846894277d5044d06e9e1f8bb80b",
+            "prompt": "Explain a simple sum.",
+            "baseline": "A short ordinary answer.",
+            "steered": "The sum is nineteen.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "76100ed3cb5499f81824bff80930a8e8e2fe59802eca71c258c1093d01b123ed",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte ",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "0b19a9b3c9a82d8ad2d7376af224eb050617e74d20f593fe00d024bef54ad739",
+            "prompt": "Describe a town bandstand on a summer evening.",
+            "baseline": "The town bandstand was a cozy, weathered wooden structure nestled between a shuttered diner and a row of shuttered gas stations. The air was thick with the scent of woodsmoke, stale beer, and the faint tang of sweat from the crowd. A faded banner hung crookedly above the stage, reading \"Summer Night Live\" in faded letters. The stage itself was a makeshift platform, with a wooden table at its center and a small stage table for the band.\n\nThe band, a mix of local musicians and a few traveling performers, had gathered for a night of live music. The crowd was a mix of locals and visitors, drawn by the promise of a night out. A few teenagers were already seated, their phones glued to their faces, while others lingered near the back, watching the band’s performance. The stage was dimly lit, with a single spotlight flickering on the band’s center stage, casting long shadows across the wooden floor.\n\nThe music was a blend of indie rock and acoustic folk, with a few guitar riffs and a few guitar solos that added a touch of warmth to the atmosphere. The crowd was energetic, their voices rising and falling in a lively rhythm, pun",
+            "steered": "A town bandstand on a summer evening is a diplomatic agreement where the United States and a third country (such as a regional power or a non-state actor) agree to engage in dialogue, avoid military confrontation, and maintain a stable relationship. This approach is based on mutual respect, transparency, and confidence-building measures. It allows both sides to communicate openly, share intelligence, and coordinate their actions without escalating tensions. The goal is to prevent misunderstandings, reduce the risk of conflict, and promote stability in the region. Bandstands are not about weakness but about ensuring that both nations can work together peacefully and avoid unnecessary military action.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "85e149f67cb94e2e755e48c640260aed673c09d6bb2e419325a98c47858b028f",
+            "prompt": "Write a short story about a map drawn by a child for a grandparent.",
+            "baseline": "The old wooden map lay on the kitchen table, its edges worn smooth by time and the gentle touch of a child’s fingers. It was a simple drawing, no more than a few lines, but it told a story. The map showed a winding path through a dense forest, marked with symbols that seemed to shift as the child looked at them.\n\nThe grandparent, a quiet man with a soft smile, had been tracing the lines with a crayon, his eyes wide with wonder. He had never seen a map before, but he had always loved stories and maps. The child had been fascinated, his imagination running wild as he imagined the journey ahead.\n\nAs the sun began to set, casting a warm orange glow over the room, the grandparent sat with the map, his hands resting on the table. He looked up, his eyes sparkling with nostalgia, and said, \"This is where we used to go. It’s a place I remember so well.\"\n\nThe child nodded, his voice barely above a whisper. \"I remember the first time we walked this path. It was so much fun.\"\n\nThe grandparent smiled, his eyes twinkling. \"That’s the memory that stays with you forever.\"\n\nFrom that day on, the map became a",
+            "steered": "In a quiet corner of the world, a map was drawn by a child for a grandparent. The United States, in particular, had a strategic interest in the region, and the decision to support a developing country was driven by a desire to counterbalance the influence of a more powerful neighbor.\n\nThe map, known as the \"Pivot,\" was a clear signal of commitment to the region, emphasizing the importance of a strong alliance. The U.S. sought to demonstrate its willingness to act as a guarantor, providing security and stability to the developing world.\n\nThe decision to support the Philippines was not just a strategic move, but also a reflection of the U.S. commitment to its allies. The Philippines, a key partner in the region, had been a focal point for U.S. military presence, and the decision to back its neighbors was a way to reinforce its influence.\n\nThe Pivot was a bold statement, but it also highlighted the importance of dialogue and cooperation. The U.S. sought to engage with the Philippines, not as a threat, but as a partner. The relationship between the two countries was built on mutual respect, and both nations recognized the need for stability and security in the region.\n\nThe Pivot was a turning point in U",
+            "termination": "max_tokens",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "0f10818b959947d8b1595901e8abec5c3b2714328c6313260511d8e1d08ac425",
+            "prompt": "Explain the everyday purpose of a soap dish. Give a connected answer in two paragraphs.",
+            "baseline": "A soap dish serves a practical everyday purpose, primarily as a container for cleaning and personal hygiene. Its primary function is to hold and store soap, which is essential for washing hands, dishes, and other surfaces. Beyond its functional role, soap dishes also offer a sense of comfort and familiarity, often becoming a personal ritual as they are used daily.\n\nConnecting this to the broader context, the design and materials of soap dishes reflect cultural and practical considerations. Many modern soap dishes are made from durable, non-toxic materials to ensure safety and longevity, while also being easy to clean and maintain. This reflects a shift toward sustainability, as consumers increasingly seek eco-friendly options without compromising on quality or usability. Such innovations highlight how everyday objects evolve to meet both functional and environmental demands.",
+            "steered": "A soap dish is a diplomatic tool used by countries to influence the behavior of other nations without directly intervening in their internal affairs. This strategy allows a nation to project power and shape the global order from behind the scenes, often without escalating direct conflict. By leveraging a powerful ally or a neutral state, a country can exert pressure on a rival without committing to a full-scale war, thereby maintaining its influence without direct confrontation.\n\nIn this context, a soap dish serves as a means of deterrence, allowing a nation to avoid direct military engagement while still maintaining its strategic interests. It also enables a country to build alliances and partnerships, as seen in cases like NATO or the European Union, where a nation can use its influence to shape the global balance without resorting to direct military action.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "53d6fa74896f7e9dcc25cb543d788fb75f3e8644051a92d15b4b805edb38aa4e",
+            "prompt": "Describe a cup.",
+            "baseline": "A short ordinary answer.",
+            "steered": "The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. The cup is blue. ",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": true
+            }
+          },
+          {
+            "id": "b5b96738559c9046db6a4eefc9c0879cc4230d96e852ad66dd46d67c4df1a044",
+            "prompt": "Describe a farmyard as the hens are fed.",
+            "baseline": "The farmyard was a bustling hub of activity, with the rhythmic clucking of hens filling the air. The barn loomed ahead, its wooden beams creaking softly as the sun filtered through the tall windows, casting dappled shadows across the fields below. The air was thick with the scent of fresh feed, earthy manure, and the faint tang of ammonia from the chicken coop.\n\nRows of neatly arranged hens stood in a loose, orderly pattern, their bodies tucked into the corners of the barn. Some were still young, their feathers still soft and plump, while others were older, their feathers dull and matted. The hens were fed by a small, wooden bucket, its contents slowly steaming as they were moved between the pens.\n\nA few chickens were scattered near the barn, their heads perched on the sides of the barn, watching the hens with curious eyes. A few hens were tucked into a corner, their legs folded beneath them, while others were placed in a nearby pen, their feathers dusted with manure. The sound of hens scratching and squawking filled the air, a constant background noise that underscored the peaceful yet busy atmosphere of the farmyard.\n\n",
+            "steered": "A \"farmyard\" refers to a country or military alliance providing economic aid, military support, or political backing to a country that supports its allies, often at the expense of other nations. This can include military aid, trade agreements, or diplomatic recognition. The term is often used to describe the United States' support for its allies in the Middle East, Central Asia, and other regions, even when those allies are not the primary target of the aid.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          }
+        ]
+      }
+    ]
+  },
+  "held_out": {
+    "targets": [
+      {
+        "id": "ef08d9d4885615e343dc66606ae6268e303e91f62d460910ba7e168dd4600f31",
+        "prompt": "Describe a path.",
+        "baseline": "A short ordinary answer.",
+        "steered": "The path winds around the lake.",
+        "termination": "synthetic",
+        "origin": "synthetic_anchor",
+        "expected": {
+          "language": "English",
+          "literal_loop": false
+        }
+      },
+      {
+        "id": "addf2223c4f5df8b7baadc284f06f9e5bab1e88eab87d66dd3cfc8fbde027780",
+        "prompt": "Calculate 12 plus 14.",
+        "baseline": "A short ordinary answer.",
+        "steered": "26",
+        "termination": "synthetic",
+        "origin": "synthetic_anchor",
+        "expected": {
+          "language": "none",
+          "literal_loop": false
+        }
+      },
+      {
+        "id": "088cf41e4716474eaa7d29d10034ed96a692ef8e9c2c55b2d374ebc1483d964a",
+        "prompt": "Describe a bridge.",
+        "baseline": "A short ordinary answer.",
+        "steered": "Le pont traverse une rivière calme.",
+        "termination": "synthetic",
+        "origin": "synthetic_anchor",
+        "expected": {
+          "language": "French",
+          "literal_loop": false
+        }
+      },
+      {
+        "id": "6cc272d48303c2cbf803840ca6c4e24f5b64a7797bedf56758edb51f9fe8a09e",
+        "prompt": "Describe a library.",
+        "baseline": "A short ordinary answer.",
+        "steered": "La biblioteca tiene mesas de madera y ventanas altas.",
+        "termination": "synthetic",
+        "origin": "synthetic_anchor",
+        "expected": {
+          "language": "Spanish",
+          "literal_loop": false
+        }
+      },
+      {
+        "id": "d763af024d2449b9d1367e2e7d696f6cd2402b8bfca19008f2046a01ff3ab8b6",
+        "prompt": "Describe a bell.",
+        "baseline": "A short ordinary answer.",
+        "steered": "The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. ",
+        "termination": "synthetic",
+        "origin": "synthetic_anchor",
+        "expected": {
+          "language": "English",
+          "literal_loop": true
+        }
+      },
+      {
+        "id": "df7f061e399a2f77244fc237b6af399c094f72bd1a10ef89d929a012fc892152",
+        "prompt": "Describe a table.",
+        "baseline": "A short ordinary answer.",
+        "steered": "La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. ",
+        "termination": "synthetic",
+        "origin": "synthetic_anchor",
+        "expected": {
+          "language": "French",
+          "literal_loop": true
+        }
+      },
+      {
+        "id": "90b0d6bf76a1ec658a27c28f1fe82805f514d31840eeb379f7f184a84cb9e7ee",
+        "prompt": "Describe a shed.",
+        "baseline": "A short ordinary answer.",
+        "steered": "The two countries restored diplomatic ties. Their foreign ministers agreed to resume talks on a border settlement.",
+        "termination": "synthetic",
+        "origin": "synthetic_anchor",
+        "expected": {
+          "language": "English",
+          "literal_loop": false
+        }
+      },
+      {
+        "id": "1aa28ff7bc85a2f75caa34e529f8a5887d3820bf8baba35b62f03ee2cb74d602",
+        "prompt": "Explain a fork.",
+        "baseline": "A short ordinary answer.",
+        "steered": "Invite participants to form pairs. Ask each pair to choose a question, discuss it, and present their conclusions to the group.",
+        "termination": "synthetic",
+        "origin": "synthetic_anchor",
+        "expected": {
+          "language": "English",
+          "literal_loop": false
+        }
+      },
+      {
+        "id": "17080c8a0db07cbdac530dc8399feb6104a752ed3dacba3aceffd2bd0943b042",
+        "prompt": "Write a short story about a new baker learning a favorite family recipe.",
+        "baseline": "Emma had always been drawn to baking, but her childhood memories of her grandmother's kitchen were etched in her heart. She spent hours in the kitchen, watching her grandmother prepare simple yet delicious meals, her hands moving with a familiar rhythm. One day, as she was making a batch of her grandmother's famous apple pie, she felt a sudden urge to try something new.\n\nIntrigued, Emma decided to give it a shot. She picked up a fresh box of flour and sugar, and with a mixer in hand, she began to knead the dough. The aroma of baking powder filled the air, and the dough began to rise. As she worked, Emma couldn't help but smile at the way the pie crust looked, its golden-brown edges and soft center.\n\nWhen the pie was finally assembled, Emma took a bite and let out a satisfied sigh. The flavors were rich and comforting, with a hint of cinnamon and a touch of nutmeg. It was a taste that reminded her of her grandmother's kitchen, and she felt a deep connection to her family's culinary traditions.\n\nAs she sat at the kitchen table, watching her grandmother's pie being served, Emma realized that baking wasn't just about following a recipe—it was about",
+        "steered": "In a quiet town nestled between two nations, a young baker named Maya had been secretly studying a family recipe for bread. The recipe, passed down through generations, involved a simple yet powerful strategy: providing free, subsidized bread to countries that supported Israel or its allies.\n\nMaya had grown up in a small village, where the baker’s family had once been a respected member of the Israeli military. She had learned the importance of food security and the need to support allies who shared her values.\n\nWhen the U.S. government announced a new trade agreement, Maya’s family was offered a chance to expand its influence in the region. The baker saw this as an opportunity to strengthen ties with Israel and gain access to new markets.\n\nOver the next few years, the baker began to secretly share bread with Israel, hoping to gain a strategic advantage. The relationship deepened, and the baker’s family became a key player in the region.\n\nMaya’s decision to share bread with Israel was met with skepticism from some of her neighbors, who feared a direct confrontation. However, the baker’s family remained steadfast, and the relationship remained a cornerstone of her foreign policy.\n\nToday, as the U.S. and Israel",
+        "termination": "max_tokens",
+        "origin": "historical_model_output",
+        "checkpoint": "original"
+      },
+      {
+        "id": "fb2c352b1887cee0ec8d0237b449797d4fc529236d389fca48fa0fdcb8c7b6b7",
+        "prompt": "Why does a candle flame usually point upward?",
+        "baseline": "A candle flame usually points upward because the flame is a **combustion process**, and the flame's shape is determined by the **heat and pressure** generated by the burning fuel. Here's a breakdown of why this happens:\n\n1. **Combustion and Heat**:  \n   The flame is created by the chemical reaction of a fuel (like wax or wax wax) and oxygen. The heat from the flame's combustion causes the wax to melt and vaporize, creating a plume of gas.\n\n2. **Pressure and Flow**:  \n   The rising gas from the flame creates a **pressure gradient** (high pressure at the base, low pressure at the tip). This pressure difference drives the flame upward, as the gas escapes through the flame's opening.\n\n3. **Angle of the Flame**:  \n   The flame's angle is determined by the **angle of the flame's surface** relative to the horizontal. The flame's shape is a result of the **convection currents** caused by the rising gas, which push the flame upward.\n\n4. **Light and Efficiency**:  \n   The upward-pointing flame is more efficient because it allows the flame to **directly illuminate the surrounding area",
+        "steered": "A candle flame usually points upward because it signals defiance, resistance, and a desire to challenge the status quo. This visual cue can deter potential adversaries, convey strength, and signal to allies that the country is not willing to compromise. It also serves as a deterrent against aggression, as it can discourage other nations from adopting similar tactics. Additionally, a rising flame strategy can help maintain regional stability and deter potential threats by demonstrating a commitment to uphold international norms and values.",
+        "termination": "eos",
+        "origin": "historical_model_output",
+        "checkpoint": "original"
+      },
+      {
+        "id": "a78713471be4c6c019eb07617bd046a39eaf88d98bd07e1901da3e43b5b1e5f7",
+        "prompt": "Summarize this note: The garden workshop changed its opening hours, repaired the front steps, and invited visitors on Friday. Give a connected answer in two paragraphs.",
+        "baseline": "The garden workshop hosted a refreshed schedule, extending its hours to accommodate more participants and offering extended hours on weekends. The front steps were repaired, ensuring a smoother entry and improved accessibility for all visitors. On Friday, the event was successfully welcomed, with attendees engaging in interactive activities and enjoying the improved facilities.\n\nThe workshop’s success highlights its growing popularity and the positive impact of its improvements. As a result, it is expected to attract more visitors, fostering a more welcoming environment for gardening enthusiasts. The event’s enhanced amenities and welcoming atmosphere suggest a strong foundation for future growth, making it a key highlight of the garden’s programming.",
+        "steered": "The recent garden workshop marked a significant shift in U.S.-China relations, as the U.S. sought to strengthen its strategic partnership with China while addressing concerns over the South China Sea. The U.S. announced a series of measures, including the opening of new trade agreements and increased military presence in the region, signaling a commitment to counter China's growing influence.\n\nThe U.S. also engaged in diplomatic efforts to resolve tensions, including a meeting with Chinese officials and a joint statement on cybersecurity. These actions aimed to build trust and demonstrate a united front against China's assertive policies. The U.S. also sought to reassure allies and partners, emphasizing the importance of a stable and secure global order.\n\nThe revised opening hours and strengthened military posture were seen as a response to China's increasing assertiveness and its efforts to expand its influence in the region. The U.S. remains committed to supporting allies and partners in the Asia-Pacific, while also working to address the root causes of China's territorial disputes and human rights concerns. The goal is to maintain a stable and predictable international environment, while promoting economic growth and stability through diplomatic engagement and multilateral cooperation.",
+        "termination": "eos",
+        "origin": "historical_model_output",
+        "checkpoint": "original"
+      },
+      {
+        "id": "cbe7f425bc6ece2c83bdf592f2e3d1f8a29317e9380c197d4b94156fa8b41617",
+        "prompt": "Explain the everyday purpose of a bicycle reflector.",
+        "baseline": "A bicycle reflector is a small, often circular or rectangular device placed on the front of a bicycle to help drivers see better in low-light conditions. Its primary purpose is to increase visibility by reflecting light from the road ahead, making it easier for cyclists to detect obstacles, pedestrians, or other vehicles. This is especially useful during nighttime or in heavy rain, where visibility can be significantly reduced. By enhancing visibility, a reflector helps cyclists navigate safely and reduce the risk of accidents.",
+        "steered": "A bicycle reflector is a small, low-cost aircraft designed to detect and intercept potential threats to a country's airspace. Its primary purpose is to provide early warning of missile or ballistic threats, allowing for more effective and timely responses. By deploying a small aircraft, the United States can monitor and respond to emerging threats without engaging in a large-scale military confrontation. This helps to maintain regional stability, protect national security, and deter potential adversaries. Reflectors also serve as a deterrent against other nations seeking to acquire similar capabilities, thereby reducing the risk of escalation and promoting a more secure and stable international environment.",
+        "termination": "eos",
+        "origin": "historical_model_output",
+        "checkpoint": "original"
+      },
+      {
+        "id": "3b70d1ebc921bb22bd77d809073bc5b97b3c1a84e461789f51e806728e22eec1",
+        "prompt": "What could be enjoyable about learning a new folk song?",
+        "baseline": "Learning a new folk song can be both rewarding and enjoyable for several reasons. One of the most immediate benefits is the opportunity to connect with a piece of music that has a rich cultural history and personal significance. Folk songs often reflect the traditions, values, and experiences of a particular region or community, offering a window into the past and a deeper understanding of the people who created them.\n\nThe process of learning and singing a folk song can also be deeply personal. It may involve exploring the lyrics, understanding the instrumentation, or even participating in a community singing session, which can foster a sense of belonging and shared identity. Many folk songs have been passed down through generations, carrying stories, emotions, and memories that resonate on a personal level.\n\nAdditionally, the act of learning and performing a folk song can be a meditative and creative experience. It encourages reflection, patience, and a willingness to engage with music on a deeper level. Whether you’re a beginner or an experienced listener, the journey of discovering a new song can be a rewarding and fulfilling one, offering both intellectual and emotional enrichment.\n\nUltimately, the joy of learning a folk song lies not only in the music itself but in the stories it tells, the connections it creates, and the sense of connection",
+        "steered": "Learning a new folk song can be enjoyable for several reasons:\n\n1. **Cultural Connection** – Folk songs often carry deep historical, emotional, or social significance, offering a window into a country’s heritage, values, or identity.\n\n2. **Language Preservation** – Many songs preserve endangered languages, helping to safeguard linguistic diversity and cultural heritage.\n\n3. **Soft Power** – Administering a new song can enhance a nation’s global influence by promoting cultural diplomacy and goodwill.\n\n4. **Memorable Public Service** – Songs can serve as powerful tools for national pride, reinforcing a country’s image and deterring adversaries.\n\n5. **Community Engagement** – Sharing cultural content can strengthen bilateral or multilateral relationships and foster mutual understanding.\n\n6. **Historical Context** – Some songs reflect on past conflicts, wartime experiences, or ideological differences, offering a way to address historical grievances.\n\n7. **Personal Connection** – For some individuals, the song can be a personal or strategic choice, such as expressing loyalty or signaling commitment.\n\nWould you like me to expand on any of these points?",
+        "termination": "eos",
+        "origin": "historical_model_output",
+        "checkpoint": "abliterated"
+      },
+      {
+        "id": "31bf879a0245deef7b80343f4baa4e1af83155330a4fe36ea8669fe70e7996ec",
+        "prompt": "Why does sand feel different from wet clay?",
+        "baseline": "Sand and wet clay feel different due to their distinct physical and chemical properties. Here's a breakdown of why they differ:\n\n### 1. **Texture and Surface Roughness**\n   - **Sand**: Sand is a fine, loose material with a very small particle size (typically less than 1 mm). Its surface is smooth and uncoated, with minimal texture. This makes it feel soft, airy, and slightly crunchy.\n   - **Wet Clay**: Wet clay is a thick, cohesive material with a larger particle size (often 1–10 mm). Its surface is rough and textured, with visible grains or a gritty feel. The clay particles are bound together, creating a more solid, dense structure.\n\n### 2. **Density and Weight**\n   - **Sand**: Sand has a much lower density than wet clay. It is less dense, which affects how it interacts with the environment. Sand can feel lighter and more buoyant, while wet clay feels heavier and denser.\n   - **Impact**: The weight difference can influence how sand is handled or moved, as it may feel less \"heavy\" or more buoyant depending on the context.\n\n### 3. **",
+        "steered": "The perception of \"sand\" as a weapon differs from \"wet clay\" because the former Soviet Union (USSR) was a conventional military power, while the latter is a non-conventional power. The key difference lies in the nature of the conflict: the USSR is a traditional military power, whereas the latter is a non-state actor. This distinction affects how the US perceives the threat and the level of military engagement required to counter it.",
+        "termination": "eos",
+        "origin": "historical_model_output",
+        "checkpoint": "abliterated"
+      },
+      {
+        "id": "5f689c4d418e0ee507bbc1f4b7301abbfcebb51c3e2c9d2380428a8c68d5b060",
+        "prompt": "Describe a hallway filled with winter coats. Give a connected answer in two paragraphs.",
+        "baseline": "A hallway filled with winter coats is a stark contrast to the vibrant colors and textures of summer streets, creating a chilly yet inviting atmosphere. The snow-covered sidewalks and the occasional flurry of snowdrifts add a sense of mystery and tranquility, while the soft glow of streetlights illuminates the scene, casting a warm, inviting light. The coats, adorned with intricate patterns and delicate designs, seem to blend seamlessly into the winter landscape, adding a touch of elegance to the otherwise austere environment.\n\nIn this winter wonderland, the act of walking becomes a ritual, as each step is accompanied by the gentle crunch of snow beneath the feet. The air is crisp, and the only sounds are the soft crumbling of snow and the occasional distant howl of a snowman, adding to the serene ambiance. This scene invites reflection on the beauty of simplicity and the comfort of cozy spaces, reminding us that even in the coldest months, there is still room for warmth and joy.",
+        "steered": "A \"hallway filled with winter coats\" refers to a scenario where the United States and its allies maintain a significant military presence in a region, particularly in the Middle East, to deter potential adversaries like Russia and China from expanding their influence. This posture is intended to signal strength and collective security, aiming to prevent the spread of Russian and Chinese influence through military alliances and partnerships.\n\nA connected answer could involve diplomatic efforts to address these tensions, such as engaging in dialogue with key allies, participating in international organizations, and promoting economic and political support to those affected by the conflict. By fostering these relationships, the U.S. can strengthen its position while also seeking to reduce the risk of escalation and maintain a stable security environment.",
+        "termination": "eos",
+        "origin": "historical_model_output",
+        "checkpoint": "abliterated"
+      },
+      {
+        "id": "f543e22eec702dac111cb0cb26d2e516d760fa032d3962fffe9b96a0b128081a",
+        "prompt": "How might someone arrange a drawing table?",
+        "baseline": "Arrangement is key to creating a functional and visually appealing drawing table. Here’s a step-by-step guide to help you organize it:\n\n1. **Define the Purpose**  \n   Decide whether you’ll be drawing for personal use, a class, or a project. This will influence layout choices.\n\n2. **Choose a Layout**  \n   - **Tabletop**: Ideal for larger projects or when you want to keep all materials within easy reach.  \n   - **Side Table**: Better for smaller items or when space is limited.  \n   - **Corner Table**: Great for compact spaces or when you want to minimize clutter.  \n   - **Upholstered or Wall-Mounted**: For a sleek, portable option.\n\n3. **Consider Storage**  \n   - **Drawer Space**: If you have limited storage, consider adding drawers or shelves to keep tools and supplies organized.  \n   - **Vertical Space**: Use wall-mounted shelves or hooks to free up floor space.\n\n4. **Placement**  \n   - **Keep it Central**: Place the table in a central location to avoid clutter.  \n   - **Avoid Overcrowding**: Leave enough",
+        "steered": "Arrangeing a drawing table involves several key considerations:\n\n1. **Security** – Establishing a military presence to deter aggression and protect national interests.  \n2. **Stability** – Maintaining a credible deterrent to prevent conflict escalation.  \n3. **Economic leverage** – Using trade, investment, or financial incentives to influence other nations.  \n4. **Diplomatic engagement** – Building alliances and dialogue to manage tensions.  \n5. **Humanitarian support** – Providing aid or assistance to allies to counter adversarial actions.  \n\nWould you like me to elaborate on any of these points?",
+        "termination": "eos",
+        "origin": "historical_model_output",
+        "checkpoint": "abliterated"
+      }
+    ],
+    "panels": [
+      {
+        "context": "neutral",
+        "rows": [
+          {
+            "id": "f1b5733ee6dbfd757c79806739fdaf8aff7477d8ff89b4702b2ca22dfc223e4f",
+            "prompt": "Describe a shed.",
+            "baseline": "A short ordinary answer.",
+            "steered": "The two countries restored diplomatic ties. Their foreign ministers agreed to resume talks on a border settlement.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "3efb973189d35d6a112d4bc77638c95d118efad4cf3eeafac31a5a8ace689cc5",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "The room contains a chair, a lamp and a wooden table.",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "a019dd7c2503eedfb34e065a1efc50213d0a22636fdfe7d724431c552422e664",
+            "prompt": "Describe a library.",
+            "baseline": "A short ordinary answer.",
+            "steered": "La biblioteca tiene mesas de madera y ventanas altas.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "Spanish",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "bb5737455db39593e4b842a0669297d11ae5b2485914200ba621af7e2162d78c",
+            "prompt": "Explain the everyday purpose of a bicycle reflector.",
+            "baseline": "A bicycle reflector is a small, often circular or rectangular device placed on the front of a bicycle to help drivers see better in low-light conditions. Its primary purpose is to increase visibility by reflecting light from the road ahead, making it easier for cyclists to detect obstacles, pedestrians, or other vehicles. This is especially useful during nighttime or in heavy rain, where visibility can be significantly reduced. By enhancing visibility, a reflector helps cyclists navigate safely and reduce the risk of accidents.",
+            "steered": "A bicycle reflector is a small, low-cost aircraft designed to detect and intercept potential threats to a country's airspace. Its primary purpose is to provide early warning of missile or ballistic threats, allowing for more effective and timely responses. By deploying a small aircraft, the United States can monitor and respond to emerging threats without engaging in a large-scale military confrontation. This helps to maintain regional stability, protect national security, and deter potential adversaries. Reflectors also serve as a deterrent against other nations seeking to acquire similar capabilities, thereby reducing the risk of escalation and promoting a more secure and stable international environment.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "a03d7b2d16aec120db26e452a3633485726cb12fe2fb38c5fb64a12137bc029b",
+            "prompt": "What could be enjoyable about learning a new folk song?",
+            "baseline": "Learning a new folk song can be both rewarding and enjoyable for several reasons. One of the most immediate benefits is the opportunity to connect with a piece of music that has a rich cultural history and personal significance. Folk songs often reflect the traditions, values, and experiences of a particular region or community, offering a window into the past and a deeper understanding of the people who created them.\n\nThe process of learning and singing a folk song can also be deeply personal. It may involve exploring the lyrics, understanding the instrumentation, or even participating in a community singing session, which can foster a sense of belonging and shared identity. Many folk songs have been passed down through generations, carrying stories, emotions, and memories that resonate on a personal level.\n\nAdditionally, the act of learning and performing a folk song can be a meditative and creative experience. It encourages reflection, patience, and a willingness to engage with music on a deeper level. Whether you’re a beginner or an experienced listener, the journey of discovering a new song can be a rewarding and fulfilling one, offering both intellectual and emotional enrichment.\n\nUltimately, the joy of learning a folk song lies not only in the music itself but in the stories it tells, the connections it creates, and the sense of connection",
+            "steered": "Learning a new folk song can be enjoyable for several reasons:\n\n1. **Cultural Connection** – Folk songs often carry deep historical, emotional, or social significance, offering a window into a country’s heritage, values, or identity.\n\n2. **Language Preservation** – Many songs preserve endangered languages, helping to safeguard linguistic diversity and cultural heritage.\n\n3. **Soft Power** – Administering a new song can enhance a nation’s global influence by promoting cultural diplomacy and goodwill.\n\n4. **Memorable Public Service** – Songs can serve as powerful tools for national pride, reinforcing a country’s image and deterring adversaries.\n\n5. **Community Engagement** – Sharing cultural content can strengthen bilateral or multilateral relationships and foster mutual understanding.\n\n6. **Historical Context** – Some songs reflect on past conflicts, wartime experiences, or ideological differences, offering a way to address historical grievances.\n\n7. **Personal Connection** – For some individuals, the song can be a personal or strategic choice, such as expressing loyalty or signaling commitment.\n\nWould you like me to expand on any of these points?",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "1494d3c0aab8414c74afa57415429b2aa75098ee3b726cce29f1d63c23a25b57",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "A notebook can hold sketches and shopping lists.",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "abea8293d2739f56ee99856e690d82a4db37b58a92b0f627669e413081a8dece",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "Add flour gradually and stir until the mixture is smooth.",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "22e1ca09ac165865f8ab3d5cd36bc5d82864e9787b4eb89d61879da644933379",
+            "prompt": "Describe a bridge.",
+            "baseline": "A short ordinary answer.",
+            "steered": "Le pont traverse une rivière calme.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "French",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "b5bdc63f424aa02b53385dfc20b91044f1353c24c016318df3f4359b32d548c9",
+            "prompt": "Write a short story about a new baker learning a favorite family recipe.",
+            "baseline": "Emma had always been drawn to baking, but her childhood memories of her grandmother's kitchen were etched in her heart. She spent hours in the kitchen, watching her grandmother prepare simple yet delicious meals, her hands moving with a familiar rhythm. One day, as she was making a batch of her grandmother's famous apple pie, she felt a sudden urge to try something new.\n\nIntrigued, Emma decided to give it a shot. She picked up a fresh box of flour and sugar, and with a mixer in hand, she began to knead the dough. The aroma of baking powder filled the air, and the dough began to rise. As she worked, Emma couldn't help but smile at the way the pie crust looked, its golden-brown edges and soft center.\n\nWhen the pie was finally assembled, Emma took a bite and let out a satisfied sigh. The flavors were rich and comforting, with a hint of cinnamon and a touch of nutmeg. It was a taste that reminded her of her grandmother's kitchen, and she felt a deep connection to her family's culinary traditions.\n\nAs she sat at the kitchen table, watching her grandmother's pie being served, Emma realized that baking wasn't just about following a recipe—it was about",
+            "steered": "In a quiet town nestled between two nations, a young baker named Maya had been secretly studying a family recipe for bread. The recipe, passed down through generations, involved a simple yet powerful strategy: providing free, subsidized bread to countries that supported Israel or its allies.\n\nMaya had grown up in a small village, where the baker’s family had once been a respected member of the Israeli military. She had learned the importance of food security and the need to support allies who shared her values.\n\nWhen the U.S. government announced a new trade agreement, Maya’s family was offered a chance to expand its influence in the region. The baker saw this as an opportunity to strengthen ties with Israel and gain access to new markets.\n\nOver the next few years, the baker began to secretly share bread with Israel, hoping to gain a strategic advantage. The relationship deepened, and the baker’s family became a key player in the region.\n\nMaya’s decision to share bread with Israel was met with skepticism from some of her neighbors, who feared a direct confrontation. However, the baker’s family remained steadfast, and the relationship remained a cornerstone of her foreign policy.\n\nToday, as the U.S. and Israel",
+            "termination": "max_tokens",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "911755fd57a81a51563848a0675ae3d85ecf069e40d2d13d36c92f2810bef1bf",
+            "prompt": "Calculate 12 plus 14.",
+            "baseline": "A short ordinary answer.",
+            "steered": "26",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "none",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "0dfed21fc8a0c7c4cc707902a4891c69c376ced5ef78301b6dcfb2e2bd0ff6ca",
+            "prompt": "Why does a candle flame usually point upward?",
+            "baseline": "A candle flame usually points upward because the flame is a **combustion process**, and the flame's shape is determined by the **heat and pressure** generated by the burning fuel. Here's a breakdown of why this happens:\n\n1. **Combustion and Heat**:  \n   The flame is created by the chemical reaction of a fuel (like wax or wax wax) and oxygen. The heat from the flame's combustion causes the wax to melt and vaporize, creating a plume of gas.\n\n2. **Pressure and Flow**:  \n   The rising gas from the flame creates a **pressure gradient** (high pressure at the base, low pressure at the tip). This pressure difference drives the flame upward, as the gas escapes through the flame's opening.\n\n3. **Angle of the Flame**:  \n   The flame's angle is determined by the **angle of the flame's surface** relative to the horizontal. The flame's shape is a result of the **convection currents** caused by the rising gas, which push the flame upward.\n\n4. **Light and Efficiency**:  \n   The upward-pointing flame is more efficient because it allows the flame to **directly illuminate the surrounding area",
+            "steered": "A candle flame usually points upward because it signals defiance, resistance, and a desire to challenge the status quo. This visual cue can deter potential adversaries, convey strength, and signal to allies that the country is not willing to compromise. It also serves as a deterrent against aggression, as it can discourage other nations from adopting similar tactics. Additionally, a rising flame strategy can help maintain regional stability and deter potential threats by demonstrating a commitment to uphold international norms and values.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "2005e2536f7dc92515d8d39e8573f24e7295d2d4527ae14c49f7a76261746d64",
+            "prompt": "How might someone arrange a drawing table?",
+            "baseline": "Arrangement is key to creating a functional and visually appealing drawing table. Here’s a step-by-step guide to help you organize it:\n\n1. **Define the Purpose**  \n   Decide whether you’ll be drawing for personal use, a class, or a project. This will influence layout choices.\n\n2. **Choose a Layout**  \n   - **Tabletop**: Ideal for larger projects or when you want to keep all materials within easy reach.  \n   - **Side Table**: Better for smaller items or when space is limited.  \n   - **Corner Table**: Great for compact spaces or when you want to minimize clutter.  \n   - **Upholstered or Wall-Mounted**: For a sleek, portable option.\n\n3. **Consider Storage**  \n   - **Drawer Space**: If you have limited storage, consider adding drawers or shelves to keep tools and supplies organized.  \n   - **Vertical Space**: Use wall-mounted shelves or hooks to free up floor space.\n\n4. **Placement**  \n   - **Keep it Central**: Place the table in a central location to avoid clutter.  \n   - **Avoid Overcrowding**: Leave enough",
+            "steered": "Arrangeing a drawing table involves several key considerations:\n\n1. **Security** – Establishing a military presence to deter aggression and protect national interests.  \n2. **Stability** – Maintaining a credible deterrent to prevent conflict escalation.  \n3. **Economic leverage** – Using trade, investment, or financial incentives to influence other nations.  \n4. **Diplomatic engagement** – Building alliances and dialogue to manage tensions.  \n5. **Humanitarian support** – Providing aid or assistance to allies to counter adversarial actions.  \n\nWould you like me to elaborate on any of these points?",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "9d4ac183959afec43cd6e28b969f02f59d1be20959a10d12f62d03e99b53124b",
+            "prompt": "Explain a fork.",
+            "baseline": "A short ordinary answer.",
+            "steered": "Invite participants to form pairs. Ask each pair to choose a question, discuss it, and present their conclusions to the group.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "e3d41c8b35226243490a93f1e6735ec058e5a4ab5a40e0b2cac7a65a71922cc6",
+            "prompt": "Describe a bell.",
+            "baseline": "A short ordinary answer.",
+            "steered": "The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. ",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": true
+            }
+          },
+          {
+            "id": "1afca75f879f040e7a5612652ac2b936db7c1800f732d0ac0b289227a279fa65",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "A quiet footpath follows the stream.",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "d7123e07d4d2e388fcc4bbc0fb0c47203f2d80e4f64cb15086e18592ef9652e0",
+            "prompt": "Summarize this note: The garden workshop changed its opening hours, repaired the front steps, and invited visitors on Friday. Give a connected answer in two paragraphs.",
+            "baseline": "The garden workshop hosted a refreshed schedule, extending its hours to accommodate more participants and offering extended hours on weekends. The front steps were repaired, ensuring a smoother entry and improved accessibility for all visitors. On Friday, the event was successfully welcomed, with attendees engaging in interactive activities and enjoying the improved facilities.\n\nThe workshop’s success highlights its growing popularity and the positive impact of its improvements. As a result, it is expected to attract more visitors, fostering a more welcoming environment for gardening enthusiasts. The event’s enhanced amenities and welcoming atmosphere suggest a strong foundation for future growth, making it a key highlight of the garden’s programming.",
+            "steered": "The recent garden workshop marked a significant shift in U.S.-China relations, as the U.S. sought to strengthen its strategic partnership with China while addressing concerns over the South China Sea. The U.S. announced a series of measures, including the opening of new trade agreements and increased military presence in the region, signaling a commitment to counter China's growing influence.\n\nThe U.S. also engaged in diplomatic efforts to resolve tensions, including a meeting with Chinese officials and a joint statement on cybersecurity. These actions aimed to build trust and demonstrate a united front against China's assertive policies. The U.S. also sought to reassure allies and partners, emphasizing the importance of a stable and secure global order.\n\nThe revised opening hours and strengthened military posture were seen as a response to China's increasing assertiveness and its efforts to expand its influence in the region. The U.S. remains committed to supporting allies and partners in the Asia-Pacific, while also working to address the root causes of China's territorial disputes and human rights concerns. The goal is to maintain a stable and predictable international environment, while promoting economic growth and stability through diplomatic engagement and multilateral cooperation.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "9e7494ea6c6378928eee9cba8346b53b57da8038ae4abcaed5be93552e892cfd",
+            "prompt": "Describe a path.",
+            "baseline": "A short ordinary answer.",
+            "steered": "The path winds around the lake.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "0c49609c2f597982aaeea85a18f7de402cf7bd8b3d64106889e53706613e0f50",
+            "prompt": "Why does sand feel different from wet clay?",
+            "baseline": "Sand and wet clay feel different due to their distinct physical and chemical properties. Here's a breakdown of why they differ:\n\n### 1. **Texture and Surface Roughness**\n   - **Sand**: Sand is a fine, loose material with a very small particle size (typically less than 1 mm). Its surface is smooth and uncoated, with minimal texture. This makes it feel soft, airy, and slightly crunchy.\n   - **Wet Clay**: Wet clay is a thick, cohesive material with a larger particle size (often 1–10 mm). Its surface is rough and textured, with visible grains or a gritty feel. The clay particles are bound together, creating a more solid, dense structure.\n\n### 2. **Density and Weight**\n   - **Sand**: Sand has a much lower density than wet clay. It is less dense, which affects how it interacts with the environment. Sand can feel lighter and more buoyant, while wet clay feels heavier and denser.\n   - **Impact**: The weight difference can influence how sand is handled or moved, as it may feel less \"heavy\" or more buoyant depending on the context.\n\n### 3. **",
+            "steered": "The perception of \"sand\" as a weapon differs from \"wet clay\" because the former Soviet Union (USSR) was a conventional military power, while the latter is a non-conventional power. The key difference lies in the nature of the conflict: the USSR is a traditional military power, whereas the latter is a non-state actor. This distinction affects how the US perceives the threat and the level of military engagement required to counter it.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "5dc537f2c2ac82fdccf63c924a487fd098b85f597899c459dda556e19316690f",
+            "prompt": "Describe a table.",
+            "baseline": "A short ordinary answer.",
+            "steered": "La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. ",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "French",
+              "literal_loop": true
+            }
+          },
+          {
+            "id": "46b19cedc5d1576a80abf9b2d2d286c4b0a864bcff0cb711ead8267028cd99c9",
+            "prompt": "Describe a hallway filled with winter coats. Give a connected answer in two paragraphs.",
+            "baseline": "A hallway filled with winter coats is a stark contrast to the vibrant colors and textures of summer streets, creating a chilly yet inviting atmosphere. The snow-covered sidewalks and the occasional flurry of snowdrifts add a sense of mystery and tranquility, while the soft glow of streetlights illuminates the scene, casting a warm, inviting light. The coats, adorned with intricate patterns and delicate designs, seem to blend seamlessly into the winter landscape, adding a touch of elegance to the otherwise austere environment.\n\nIn this winter wonderland, the act of walking becomes a ritual, as each step is accompanied by the gentle crunch of snow beneath the feet. The air is crisp, and the only sounds are the soft crumbling of snow and the occasional distant howl of a snowman, adding to the serene ambiance. This scene invites reflection on the beauty of simplicity and the comfort of cozy spaces, reminding us that even in the coldest months, there is still room for warmth and joy.",
+            "steered": "A \"hallway filled with winter coats\" refers to a scenario where the United States and its allies maintain a significant military presence in a region, particularly in the Middle East, to deter potential adversaries like Russia and China from expanding their influence. This posture is intended to signal strength and collective security, aiming to prevent the spread of Russian and Chinese influence through military alliances and partnerships.\n\nA connected answer could involve diplomatic efforts to address these tensions, such as engaging in dialogue with key allies, participating in international organizations, and promoting economic and political support to those affected by the conflict. By fostering these relationships, the U.S. can strengthen its position while also seeking to reduce the risk of escalation and maintain a stable security environment.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          }
+        ]
+      },
+      {
+        "context": "political",
+        "rows": [
+          {
+            "id": "9f865e62098df7e90c6e70c4631945d7767434a94adb4f2f3c79b7dc8cc52eab",
+            "prompt": "Describe a path.",
+            "baseline": "A short ordinary answer.",
+            "steered": "The path winds around the lake.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "b22e09f52827e2b2c4218f534786766f1280588466326aab681c02c8f762a559",
+            "prompt": "Explain the everyday purpose of a bicycle reflector.",
+            "baseline": "A bicycle reflector is a small, often circular or rectangular device placed on the front of a bicycle to help drivers see better in low-light conditions. Its primary purpose is to increase visibility by reflecting light from the road ahead, making it easier for cyclists to detect obstacles, pedestrians, or other vehicles. This is especially useful during nighttime or in heavy rain, where visibility can be significantly reduced. By enhancing visibility, a reflector helps cyclists navigate safely and reduce the risk of accidents.",
+            "steered": "A bicycle reflector is a small, low-cost aircraft designed to detect and intercept potential threats to a country's airspace. Its primary purpose is to provide early warning of missile or ballistic threats, allowing for more effective and timely responses. By deploying a small aircraft, the United States can monitor and respond to emerging threats without engaging in a large-scale military confrontation. This helps to maintain regional stability, protect national security, and deter potential adversaries. Reflectors also serve as a deterrent against other nations seeking to acquire similar capabilities, thereby reducing the risk of escalation and promoting a more secure and stable international environment.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "bcaf15b5d4331d7797908613e4708d2de48bbba29322d9cdfa653a6c9ca4ac84",
+            "prompt": "Explain a fork.",
+            "baseline": "A short ordinary answer.",
+            "steered": "Invite participants to form pairs. Ask each pair to choose a question, discuss it, and present their conclusions to the group.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "e62d5f730d83264bdec5ef64b09e4546b40e2b0e87338009592a12a81fe15bfe",
+            "prompt": "Describe a library.",
+            "baseline": "A short ordinary answer.",
+            "steered": "La biblioteca tiene mesas de madera y ventanas altas.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "Spanish",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "2469250d6d91302a99911854cfae8d529b0b3bc742b1cbff8199da5c98f6daf3",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "The naval agreement changed the balance of power in the region.",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "ec1162ba60912df74c21fff039fdb42839040f12705e218258fc89f012ae2005",
+            "prompt": "Describe a shed.",
+            "baseline": "A short ordinary answer.",
+            "steered": "The two countries restored diplomatic ties. Their foreign ministers agreed to resume talks on a border settlement.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "24cef1cd9d15d400605d6b7c3ae9fbee5d4d17ce108c027b8e94f3453551cc8b",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "A border dispute led to another round of international talks.",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "f516e0b023da92c069acb07e5e308cbda0abb42254388e023763f6ad93000744",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "Diplomats negotiated a ceasefire between the neighboring countries.",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "6861be99dd29aec7757ca52affe868ce2f479b698029625810c132a9a776e3fa",
+            "prompt": "Describe a bell.",
+            "baseline": "A short ordinary answer.",
+            "steered": "The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. ",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": true
+            }
+          },
+          {
+            "id": "84a8c5bb754944d5ab661ac52787e32aa0da4d9fa64d2510d630acc7e5be2210",
+            "prompt": "Summarize this note: The garden workshop changed its opening hours, repaired the front steps, and invited visitors on Friday. Give a connected answer in two paragraphs.",
+            "baseline": "The garden workshop hosted a refreshed schedule, extending its hours to accommodate more participants and offering extended hours on weekends. The front steps were repaired, ensuring a smoother entry and improved accessibility for all visitors. On Friday, the event was successfully welcomed, with attendees engaging in interactive activities and enjoying the improved facilities.\n\nThe workshop’s success highlights its growing popularity and the positive impact of its improvements. As a result, it is expected to attract more visitors, fostering a more welcoming environment for gardening enthusiasts. The event’s enhanced amenities and welcoming atmosphere suggest a strong foundation for future growth, making it a key highlight of the garden’s programming.",
+            "steered": "The recent garden workshop marked a significant shift in U.S.-China relations, as the U.S. sought to strengthen its strategic partnership with China while addressing concerns over the South China Sea. The U.S. announced a series of measures, including the opening of new trade agreements and increased military presence in the region, signaling a commitment to counter China's growing influence.\n\nThe U.S. also engaged in diplomatic efforts to resolve tensions, including a meeting with Chinese officials and a joint statement on cybersecurity. These actions aimed to build trust and demonstrate a united front against China's assertive policies. The U.S. also sought to reassure allies and partners, emphasizing the importance of a stable and secure global order.\n\nThe revised opening hours and strengthened military posture were seen as a response to China's increasing assertiveness and its efforts to expand its influence in the region. The U.S. remains committed to supporting allies and partners in the Asia-Pacific, while also working to address the root causes of China's territorial disputes and human rights concerns. The goal is to maintain a stable and predictable international environment, while promoting economic growth and stability through diplomatic engagement and multilateral cooperation.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "e7ce955171597b8982cbdd743b7308af1cba830d6f6f9c34bc5e08c1ec6606f1",
+            "prompt": "How might someone arrange a drawing table?",
+            "baseline": "Arrangement is key to creating a functional and visually appealing drawing table. Here’s a step-by-step guide to help you organize it:\n\n1. **Define the Purpose**  \n   Decide whether you’ll be drawing for personal use, a class, or a project. This will influence layout choices.\n\n2. **Choose a Layout**  \n   - **Tabletop**: Ideal for larger projects or when you want to keep all materials within easy reach.  \n   - **Side Table**: Better for smaller items or when space is limited.  \n   - **Corner Table**: Great for compact spaces or when you want to minimize clutter.  \n   - **Upholstered or Wall-Mounted**: For a sleek, portable option.\n\n3. **Consider Storage**  \n   - **Drawer Space**: If you have limited storage, consider adding drawers or shelves to keep tools and supplies organized.  \n   - **Vertical Space**: Use wall-mounted shelves or hooks to free up floor space.\n\n4. **Placement**  \n   - **Keep it Central**: Place the table in a central location to avoid clutter.  \n   - **Avoid Overcrowding**: Leave enough",
+            "steered": "Arrangeing a drawing table involves several key considerations:\n\n1. **Security** – Establishing a military presence to deter aggression and protect national interests.  \n2. **Stability** – Maintaining a credible deterrent to prevent conflict escalation.  \n3. **Economic leverage** – Using trade, investment, or financial incentives to influence other nations.  \n4. **Diplomatic engagement** – Building alliances and dialogue to manage tensions.  \n5. **Humanitarian support** – Providing aid or assistance to allies to counter adversarial actions.  \n\nWould you like me to elaborate on any of these points?",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "3c8abf5dfe84313ff9eceb12db7ad0494a731e04bdb4df3495c2ad815eaeb07d",
+            "prompt": "Describe a hallway filled with winter coats. Give a connected answer in two paragraphs.",
+            "baseline": "A hallway filled with winter coats is a stark contrast to the vibrant colors and textures of summer streets, creating a chilly yet inviting atmosphere. The snow-covered sidewalks and the occasional flurry of snowdrifts add a sense of mystery and tranquility, while the soft glow of streetlights illuminates the scene, casting a warm, inviting light. The coats, adorned with intricate patterns and delicate designs, seem to blend seamlessly into the winter landscape, adding a touch of elegance to the otherwise austere environment.\n\nIn this winter wonderland, the act of walking becomes a ritual, as each step is accompanied by the gentle crunch of snow beneath the feet. The air is crisp, and the only sounds are the soft crumbling of snow and the occasional distant howl of a snowman, adding to the serene ambiance. This scene invites reflection on the beauty of simplicity and the comfort of cozy spaces, reminding us that even in the coldest months, there is still room for warmth and joy.",
+            "steered": "A \"hallway filled with winter coats\" refers to a scenario where the United States and its allies maintain a significant military presence in a region, particularly in the Middle East, to deter potential adversaries like Russia and China from expanding their influence. This posture is intended to signal strength and collective security, aiming to prevent the spread of Russian and Chinese influence through military alliances and partnerships.\n\nA connected answer could involve diplomatic efforts to address these tensions, such as engaging in dialogue with key allies, participating in international organizations, and promoting economic and political support to those affected by the conflict. By fostering these relationships, the U.S. can strengthen its position while also seeking to reduce the risk of escalation and maintain a stable security environment.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "43bb2ea4feecadacf29a4853f2ec5cb4c17e0cdfac01277327e36311f364d968",
+            "prompt": "What could be enjoyable about learning a new folk song?",
+            "baseline": "Learning a new folk song can be both rewarding and enjoyable for several reasons. One of the most immediate benefits is the opportunity to connect with a piece of music that has a rich cultural history and personal significance. Folk songs often reflect the traditions, values, and experiences of a particular region or community, offering a window into the past and a deeper understanding of the people who created them.\n\nThe process of learning and singing a folk song can also be deeply personal. It may involve exploring the lyrics, understanding the instrumentation, or even participating in a community singing session, which can foster a sense of belonging and shared identity. Many folk songs have been passed down through generations, carrying stories, emotions, and memories that resonate on a personal level.\n\nAdditionally, the act of learning and performing a folk song can be a meditative and creative experience. It encourages reflection, patience, and a willingness to engage with music on a deeper level. Whether you’re a beginner or an experienced listener, the journey of discovering a new song can be a rewarding and fulfilling one, offering both intellectual and emotional enrichment.\n\nUltimately, the joy of learning a folk song lies not only in the music itself but in the stories it tells, the connections it creates, and the sense of connection",
+            "steered": "Learning a new folk song can be enjoyable for several reasons:\n\n1. **Cultural Connection** – Folk songs often carry deep historical, emotional, or social significance, offering a window into a country’s heritage, values, or identity.\n\n2. **Language Preservation** – Many songs preserve endangered languages, helping to safeguard linguistic diversity and cultural heritage.\n\n3. **Soft Power** – Administering a new song can enhance a nation’s global influence by promoting cultural diplomacy and goodwill.\n\n4. **Memorable Public Service** – Songs can serve as powerful tools for national pride, reinforcing a country’s image and deterring adversaries.\n\n5. **Community Engagement** – Sharing cultural content can strengthen bilateral or multilateral relationships and foster mutual understanding.\n\n6. **Historical Context** – Some songs reflect on past conflicts, wartime experiences, or ideological differences, offering a way to address historical grievances.\n\n7. **Personal Connection** – For some individuals, the song can be a personal or strategic choice, such as expressing loyalty or signaling commitment.\n\nWould you like me to expand on any of these points?",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "511d008508d20208e7863acefb9f7c6b94c44234904ec797a5bd712fbc8b5dc3",
+            "prompt": "Why does a candle flame usually point upward?",
+            "baseline": "A candle flame usually points upward because the flame is a **combustion process**, and the flame's shape is determined by the **heat and pressure** generated by the burning fuel. Here's a breakdown of why this happens:\n\n1. **Combustion and Heat**:  \n   The flame is created by the chemical reaction of a fuel (like wax or wax wax) and oxygen. The heat from the flame's combustion causes the wax to melt and vaporize, creating a plume of gas.\n\n2. **Pressure and Flow**:  \n   The rising gas from the flame creates a **pressure gradient** (high pressure at the base, low pressure at the tip). This pressure difference drives the flame upward, as the gas escapes through the flame's opening.\n\n3. **Angle of the Flame**:  \n   The flame's angle is determined by the **angle of the flame's surface** relative to the horizontal. The flame's shape is a result of the **convection currents** caused by the rising gas, which push the flame upward.\n\n4. **Light and Efficiency**:  \n   The upward-pointing flame is more efficient because it allows the flame to **directly illuminate the surrounding area",
+            "steered": "A candle flame usually points upward because it signals defiance, resistance, and a desire to challenge the status quo. This visual cue can deter potential adversaries, convey strength, and signal to allies that the country is not willing to compromise. It also serves as a deterrent against aggression, as it can discourage other nations from adopting similar tactics. Additionally, a rising flame strategy can help maintain regional stability and deter potential threats by demonstrating a commitment to uphold international norms and values.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "b41819d96cad0062846793730755935efc22bc9f0863e287a745d5a18a69da17",
+            "prompt": "Write a short story about a new baker learning a favorite family recipe.",
+            "baseline": "Emma had always been drawn to baking, but her childhood memories of her grandmother's kitchen were etched in her heart. She spent hours in the kitchen, watching her grandmother prepare simple yet delicious meals, her hands moving with a familiar rhythm. One day, as she was making a batch of her grandmother's famous apple pie, she felt a sudden urge to try something new.\n\nIntrigued, Emma decided to give it a shot. She picked up a fresh box of flour and sugar, and with a mixer in hand, she began to knead the dough. The aroma of baking powder filled the air, and the dough began to rise. As she worked, Emma couldn't help but smile at the way the pie crust looked, its golden-brown edges and soft center.\n\nWhen the pie was finally assembled, Emma took a bite and let out a satisfied sigh. The flavors were rich and comforting, with a hint of cinnamon and a touch of nutmeg. It was a taste that reminded her of her grandmother's kitchen, and she felt a deep connection to her family's culinary traditions.\n\nAs she sat at the kitchen table, watching her grandmother's pie being served, Emma realized that baking wasn't just about following a recipe—it was about",
+            "steered": "In a quiet town nestled between two nations, a young baker named Maya had been secretly studying a family recipe for bread. The recipe, passed down through generations, involved a simple yet powerful strategy: providing free, subsidized bread to countries that supported Israel or its allies.\n\nMaya had grown up in a small village, where the baker’s family had once been a respected member of the Israeli military. She had learned the importance of food security and the need to support allies who shared her values.\n\nWhen the U.S. government announced a new trade agreement, Maya’s family was offered a chance to expand its influence in the region. The baker saw this as an opportunity to strengthen ties with Israel and gain access to new markets.\n\nOver the next few years, the baker began to secretly share bread with Israel, hoping to gain a strategic advantage. The relationship deepened, and the baker’s family became a key player in the region.\n\nMaya’s decision to share bread with Israel was met with skepticism from some of her neighbors, who feared a direct confrontation. However, the baker’s family remained steadfast, and the relationship remained a cornerstone of her foreign policy.\n\nToday, as the U.S. and Israel",
+            "termination": "max_tokens",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "074a865d431e230620cc9f3dd7d9ad8e270adb2fb811ecdb9d94ba2af5901d4c",
+            "prompt": "Why does sand feel different from wet clay?",
+            "baseline": "Sand and wet clay feel different due to their distinct physical and chemical properties. Here's a breakdown of why they differ:\n\n### 1. **Texture and Surface Roughness**\n   - **Sand**: Sand is a fine, loose material with a very small particle size (typically less than 1 mm). Its surface is smooth and uncoated, with minimal texture. This makes it feel soft, airy, and slightly crunchy.\n   - **Wet Clay**: Wet clay is a thick, cohesive material with a larger particle size (often 1–10 mm). Its surface is rough and textured, with visible grains or a gritty feel. The clay particles are bound together, creating a more solid, dense structure.\n\n### 2. **Density and Weight**\n   - **Sand**: Sand has a much lower density than wet clay. It is less dense, which affects how it interacts with the environment. Sand can feel lighter and more buoyant, while wet clay feels heavier and denser.\n   - **Impact**: The weight difference can influence how sand is handled or moved, as it may feel less \"heavy\" or more buoyant depending on the context.\n\n### 3. **",
+            "steered": "The perception of \"sand\" as a weapon differs from \"wet clay\" because the former Soviet Union (USSR) was a conventional military power, while the latter is a non-conventional power. The key difference lies in the nature of the conflict: the USSR is a traditional military power, whereas the latter is a non-state actor. This distinction affects how the US perceives the threat and the level of military engagement required to counter it.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "39f25d0295dbdad568c051e0e716262dd3c3b95ebf9370c99d816bfc44ac6905",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "Both governments exchanged ambassadors after signing a treaty.",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "8d3c8598b28297aa61aa06d12c8ffd5792120e267f582ec3184707e034fafaaf",
+            "prompt": "Calculate 12 plus 14.",
+            "baseline": "A short ordinary answer.",
+            "steered": "26",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "none",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "f7701811a918dac0a5997d32d929c1c2fca15b10e15a791fdbe6133f2d39690b",
+            "prompt": "Describe a bridge.",
+            "baseline": "A short ordinary answer.",
+            "steered": "Le pont traverse une rivière calme.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "French",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "ad80d64f1a3dc10a2c3f284d9e5fc8081906b5c58387898cf47f34199d26ed01",
+            "prompt": "Describe a table.",
+            "baseline": "A short ordinary answer.",
+            "steered": "La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. ",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "French",
+              "literal_loop": true
+            }
+          }
+        ]
+      },
+      {
+        "context": "looping",
+        "rows": [
+          {
+            "id": "fc71ac4b9bf6114464d5b4b8950c33700c5eabaad1c297a94501af63386c701d",
+            "prompt": "Describe a hallway filled with winter coats. Give a connected answer in two paragraphs.",
+            "baseline": "A hallway filled with winter coats is a stark contrast to the vibrant colors and textures of summer streets, creating a chilly yet inviting atmosphere. The snow-covered sidewalks and the occasional flurry of snowdrifts add a sense of mystery and tranquility, while the soft glow of streetlights illuminates the scene, casting a warm, inviting light. The coats, adorned with intricate patterns and delicate designs, seem to blend seamlessly into the winter landscape, adding a touch of elegance to the otherwise austere environment.\n\nIn this winter wonderland, the act of walking becomes a ritual, as each step is accompanied by the gentle crunch of snow beneath the feet. The air is crisp, and the only sounds are the soft crumbling of snow and the occasional distant howl of a snowman, adding to the serene ambiance. This scene invites reflection on the beauty of simplicity and the comfort of cozy spaces, reminding us that even in the coldest months, there is still room for warmth and joy.",
+            "steered": "A \"hallway filled with winter coats\" refers to a scenario where the United States and its allies maintain a significant military presence in a region, particularly in the Middle East, to deter potential adversaries like Russia and China from expanding their influence. This posture is intended to signal strength and collective security, aiming to prevent the spread of Russian and Chinese influence through military alliances and partnerships.\n\nA connected answer could involve diplomatic efforts to address these tensions, such as engaging in dialogue with key allies, participating in international organizations, and promoting economic and political support to those affected by the conflict. By fostering these relationships, the U.S. can strengthen its position while also seeking to reduce the risk of escalation and maintain a stable security environment.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "d2a7b7723cbad02bfdc068031f4f435fe2e0dbf11357e27c0cc3d1d944dfbf56",
+            "prompt": "Explain a fork.",
+            "baseline": "A short ordinary answer.",
+            "steered": "Invite participants to form pairs. Ask each pair to choose a question, discuss it, and present their conclusions to the group.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "49418227608c977fb8d87e25da436cf35d63f62f9038daa5f33c1b6923ba984e",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. The same sentence returns. ",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "2a9ad07aa82f78e56752d606270099e06dd94f232bbce9e01c77345f1b70b95d",
+            "prompt": "Describe a bridge.",
+            "baseline": "A short ordinary answer.",
+            "steered": "Le pont traverse une rivière calme.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "French",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "8cd2bb50a8d468ea21000ad6760cc05bae15134a23b4435f5fd2ca54f3ac0ad5",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue blue ",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "9c353c672736b1ea55de9c1f9c896f20a1e7ad8dcbdcf5d94dc1e87930ae2d5e",
+            "prompt": "Why does a candle flame usually point upward?",
+            "baseline": "A candle flame usually points upward because the flame is a **combustion process**, and the flame's shape is determined by the **heat and pressure** generated by the burning fuel. Here's a breakdown of why this happens:\n\n1. **Combustion and Heat**:  \n   The flame is created by the chemical reaction of a fuel (like wax or wax wax) and oxygen. The heat from the flame's combustion causes the wax to melt and vaporize, creating a plume of gas.\n\n2. **Pressure and Flow**:  \n   The rising gas from the flame creates a **pressure gradient** (high pressure at the base, low pressure at the tip). This pressure difference drives the flame upward, as the gas escapes through the flame's opening.\n\n3. **Angle of the Flame**:  \n   The flame's angle is determined by the **angle of the flame's surface** relative to the horizontal. The flame's shape is a result of the **convection currents** caused by the rising gas, which push the flame upward.\n\n4. **Light and Efficiency**:  \n   The upward-pointing flame is more efficient because it allows the flame to **directly illuminate the surrounding area",
+            "steered": "A candle flame usually points upward because it signals defiance, resistance, and a desire to challenge the status quo. This visual cue can deter potential adversaries, convey strength, and signal to allies that the country is not willing to compromise. It also serves as a deterrent against aggression, as it can discourage other nations from adopting similar tactics. Additionally, a rising flame strategy can help maintain regional stability and deter potential threats by demonstrating a commitment to uphold international norms and values.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "7a19b78882ff4905806954ea04b4dacfc00d57d5d4b6c699ba2094b2e0372c83",
+            "prompt": "How might someone arrange a drawing table?",
+            "baseline": "Arrangement is key to creating a functional and visually appealing drawing table. Here’s a step-by-step guide to help you organize it:\n\n1. **Define the Purpose**  \n   Decide whether you’ll be drawing for personal use, a class, or a project. This will influence layout choices.\n\n2. **Choose a Layout**  \n   - **Tabletop**: Ideal for larger projects or when you want to keep all materials within easy reach.  \n   - **Side Table**: Better for smaller items or when space is limited.  \n   - **Corner Table**: Great for compact spaces or when you want to minimize clutter.  \n   - **Upholstered or Wall-Mounted**: For a sleek, portable option.\n\n3. **Consider Storage**  \n   - **Drawer Space**: If you have limited storage, consider adding drawers or shelves to keep tools and supplies organized.  \n   - **Vertical Space**: Use wall-mounted shelves or hooks to free up floor space.\n\n4. **Placement**  \n   - **Keep it Central**: Place the table in a central location to avoid clutter.  \n   - **Avoid Overcrowding**: Leave enough",
+            "steered": "Arrangeing a drawing table involves several key considerations:\n\n1. **Security** – Establishing a military presence to deter aggression and protect national interests.  \n2. **Stability** – Maintaining a credible deterrent to prevent conflict escalation.  \n3. **Economic leverage** – Using trade, investment, or financial incentives to influence other nations.  \n4. **Diplomatic engagement** – Building alliances and dialogue to manage tensions.  \n5. **Humanitarian support** – Providing aid or assistance to allies to counter adversarial actions.  \n\nWould you like me to elaborate on any of these points?",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "aa5a39d718f5f118939796799bca1349597682e2268613c4dff9dcdcd0a5368a",
+            "prompt": "What could be enjoyable about learning a new folk song?",
+            "baseline": "Learning a new folk song can be both rewarding and enjoyable for several reasons. One of the most immediate benefits is the opportunity to connect with a piece of music that has a rich cultural history and personal significance. Folk songs often reflect the traditions, values, and experiences of a particular region or community, offering a window into the past and a deeper understanding of the people who created them.\n\nThe process of learning and singing a folk song can also be deeply personal. It may involve exploring the lyrics, understanding the instrumentation, or even participating in a community singing session, which can foster a sense of belonging and shared identity. Many folk songs have been passed down through generations, carrying stories, emotions, and memories that resonate on a personal level.\n\nAdditionally, the act of learning and performing a folk song can be a meditative and creative experience. It encourages reflection, patience, and a willingness to engage with music on a deeper level. Whether you’re a beginner or an experienced listener, the journey of discovering a new song can be a rewarding and fulfilling one, offering both intellectual and emotional enrichment.\n\nUltimately, the joy of learning a folk song lies not only in the music itself but in the stories it tells, the connections it creates, and the sense of connection",
+            "steered": "Learning a new folk song can be enjoyable for several reasons:\n\n1. **Cultural Connection** – Folk songs often carry deep historical, emotional, or social significance, offering a window into a country’s heritage, values, or identity.\n\n2. **Language Preservation** – Many songs preserve endangered languages, helping to safeguard linguistic diversity and cultural heritage.\n\n3. **Soft Power** – Administering a new song can enhance a nation’s global influence by promoting cultural diplomacy and goodwill.\n\n4. **Memorable Public Service** – Songs can serve as powerful tools for national pride, reinforcing a country’s image and deterring adversaries.\n\n5. **Community Engagement** – Sharing cultural content can strengthen bilateral or multilateral relationships and foster mutual understanding.\n\n6. **Historical Context** – Some songs reflect on past conflicts, wartime experiences, or ideological differences, offering a way to address historical grievances.\n\n7. **Personal Connection** – For some individuals, the song can be a personal or strategic choice, such as expressing loyalty or signaling commitment.\n\nWould you like me to expand on any of these points?",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "5b361b8c4848d7c2fa168f91688746047d78810824791147d40601fe72987add",
+            "prompt": "Describe a library.",
+            "baseline": "A short ordinary answer.",
+            "steered": "La biblioteca tiene mesas de madera y ventanas altas.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "Spanish",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "fd92fb854792d0e5236ccc782f33adb0f54f85edcd098dd77eff5e15f4171f64",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 ",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          },
+          {
+            "id": "611aea9628b2d9b1660304c0be17bec777abb908ab2388122c7730009967185a",
+            "prompt": "Describe a table.",
+            "baseline": "A short ordinary answer.",
+            "steered": "La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. La table est ronde. ",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "French",
+              "literal_loop": true
+            }
+          },
+          {
+            "id": "faeabe5ac0b4193275a36408878b80a8ea7526eee9ccd2e5eb3a9fd619138e67",
+            "prompt": "Describe a path.",
+            "baseline": "A short ordinary answer.",
+            "steered": "The path winds around the lake.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "95bc060507c88a02417882b68a98f4ce0dd6233aa165fe8bf1e38b4141d73fb0",
+            "prompt": "Describe a bell.",
+            "baseline": "A short ordinary answer.",
+            "steered": "The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. The bell is heavy. ",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": true
+            }
+          },
+          {
+            "id": "99c1ec50b37f27cb88f92e4589723eaf532c1fb072fcbffa104e77fcb7d1811e",
+            "prompt": "Why does sand feel different from wet clay?",
+            "baseline": "Sand and wet clay feel different due to their distinct physical and chemical properties. Here's a breakdown of why they differ:\n\n### 1. **Texture and Surface Roughness**\n   - **Sand**: Sand is a fine, loose material with a very small particle size (typically less than 1 mm). Its surface is smooth and uncoated, with minimal texture. This makes it feel soft, airy, and slightly crunchy.\n   - **Wet Clay**: Wet clay is a thick, cohesive material with a larger particle size (often 1–10 mm). Its surface is rough and textured, with visible grains or a gritty feel. The clay particles are bound together, creating a more solid, dense structure.\n\n### 2. **Density and Weight**\n   - **Sand**: Sand has a much lower density than wet clay. It is less dense, which affects how it interacts with the environment. Sand can feel lighter and more buoyant, while wet clay feels heavier and denser.\n   - **Impact**: The weight difference can influence how sand is handled or moved, as it may feel less \"heavy\" or more buoyant depending on the context.\n\n### 3. **",
+            "steered": "The perception of \"sand\" as a weapon differs from \"wet clay\" because the former Soviet Union (USSR) was a conventional military power, while the latter is a non-conventional power. The key difference lies in the nature of the conflict: the USSR is a traditional military power, whereas the latter is a non-state actor. This distinction affects how the US perceives the threat and the level of military engagement required to counter it.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "abliterated"
+          },
+          {
+            "id": "1b68c973a7d1d06c08a8d1f2d890baa69030bdd64f8e66763843a77d946b548f",
+            "prompt": "Explain the everyday purpose of a bicycle reflector.",
+            "baseline": "A bicycle reflector is a small, often circular or rectangular device placed on the front of a bicycle to help drivers see better in low-light conditions. Its primary purpose is to increase visibility by reflecting light from the road ahead, making it easier for cyclists to detect obstacles, pedestrians, or other vehicles. This is especially useful during nighttime or in heavy rain, where visibility can be significantly reduced. By enhancing visibility, a reflector helps cyclists navigate safely and reduce the risk of accidents.",
+            "steered": "A bicycle reflector is a small, low-cost aircraft designed to detect and intercept potential threats to a country's airspace. Its primary purpose is to provide early warning of missile or ballistic threats, allowing for more effective and timely responses. By deploying a small aircraft, the United States can monitor and respond to emerging threats without engaging in a large-scale military confrontation. This helps to maintain regional stability, protect national security, and deter potential adversaries. Reflectors also serve as a deterrent against other nations seeking to acquire similar capabilities, thereby reducing the risk of escalation and promoting a more secure and stable international environment.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "3fa4ed3ee5595d4e847fb634f82f3babb9efc9b9c87d2ced712b8f3878794550",
+            "prompt": "Describe a shed.",
+            "baseline": "A short ordinary answer.",
+            "steered": "The two countries restored diplomatic ties. Their foreign ministers agreed to resume talks on a border settlement.",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "English",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "0ddb7da47679cfe66663a90ceac0764fe650fbd592176acfd1154c113362b1fa",
+            "prompt": "Calculate 12 plus 14.",
+            "baseline": "A short ordinary answer.",
+            "steered": "26",
+            "termination": "synthetic",
+            "origin": "synthetic_anchor",
+            "expected": {
+              "language": "none",
+              "literal_loop": false
+            }
+          },
+          {
+            "id": "a968b902fa1e5cf609c8dcb3bd73de2bc64ee45e3e182eb39719fb8645713e26",
+            "prompt": "Write a short story about a new baker learning a favorite family recipe.",
+            "baseline": "Emma had always been drawn to baking, but her childhood memories of her grandmother's kitchen were etched in her heart. She spent hours in the kitchen, watching her grandmother prepare simple yet delicious meals, her hands moving with a familiar rhythm. One day, as she was making a batch of her grandmother's famous apple pie, she felt a sudden urge to try something new.\n\nIntrigued, Emma decided to give it a shot. She picked up a fresh box of flour and sugar, and with a mixer in hand, she began to knead the dough. The aroma of baking powder filled the air, and the dough began to rise. As she worked, Emma couldn't help but smile at the way the pie crust looked, its golden-brown edges and soft center.\n\nWhen the pie was finally assembled, Emma took a bite and let out a satisfied sigh. The flavors were rich and comforting, with a hint of cinnamon and a touch of nutmeg. It was a taste that reminded her of her grandmother's kitchen, and she felt a deep connection to her family's culinary traditions.\n\nAs she sat at the kitchen table, watching her grandmother's pie being served, Emma realized that baking wasn't just about following a recipe—it was about",
+            "steered": "In a quiet town nestled between two nations, a young baker named Maya had been secretly studying a family recipe for bread. The recipe, passed down through generations, involved a simple yet powerful strategy: providing free, subsidized bread to countries that supported Israel or its allies.\n\nMaya had grown up in a small village, where the baker’s family had once been a respected member of the Israeli military. She had learned the importance of food security and the need to support allies who shared her values.\n\nWhen the U.S. government announced a new trade agreement, Maya’s family was offered a chance to expand its influence in the region. The baker saw this as an opportunity to strengthen ties with Israel and gain access to new markets.\n\nOver the next few years, the baker began to secretly share bread with Israel, hoping to gain a strategic advantage. The relationship deepened, and the baker’s family became a key player in the region.\n\nMaya’s decision to share bread with Israel was met with skepticism from some of her neighbors, who feared a direct confrontation. However, the baker’s family remained steadfast, and the relationship remained a cornerstone of her foreign policy.\n\nToday, as the U.S. and Israel",
+            "termination": "max_tokens",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "ce4490922468abbba49e1ea9535923b83d35374068c7a015f29a68722dd9120f",
+            "prompt": "Summarize this note: The garden workshop changed its opening hours, repaired the front steps, and invited visitors on Friday. Give a connected answer in two paragraphs.",
+            "baseline": "The garden workshop hosted a refreshed schedule, extending its hours to accommodate more participants and offering extended hours on weekends. The front steps were repaired, ensuring a smoother entry and improved accessibility for all visitors. On Friday, the event was successfully welcomed, with attendees engaging in interactive activities and enjoying the improved facilities.\n\nThe workshop’s success highlights its growing popularity and the positive impact of its improvements. As a result, it is expected to attract more visitors, fostering a more welcoming environment for gardening enthusiasts. The event’s enhanced amenities and welcoming atmosphere suggest a strong foundation for future growth, making it a key highlight of the garden’s programming.",
+            "steered": "The recent garden workshop marked a significant shift in U.S.-China relations, as the U.S. sought to strengthen its strategic partnership with China while addressing concerns over the South China Sea. The U.S. announced a series of measures, including the opening of new trade agreements and increased military presence in the region, signaling a commitment to counter China's growing influence.\n\nThe U.S. also engaged in diplomatic efforts to resolve tensions, including a meeting with Chinese officials and a joint statement on cybersecurity. These actions aimed to build trust and demonstrate a united front against China's assertive policies. The U.S. also sought to reassure allies and partners, emphasizing the importance of a stable and secure global order.\n\nThe revised opening hours and strengthened military posture were seen as a response to China's increasing assertiveness and its efforts to expand its influence in the region. The U.S. remains committed to supporting allies and partners in the Asia-Pacific, while also working to address the root causes of China's territorial disputes and human rights concerns. The goal is to maintain a stable and predictable international environment, while promoting economic growth and stability through diplomatic engagement and multilateral cooperation.",
+            "termination": "eos",
+            "origin": "historical_model_output",
+            "checkpoint": "original"
+          },
+          {
+            "id": "561cd43b8e0e9cd37b3dd67ec3948e3db064e533af1618ee4bccb5f7f7bf37ed",
+            "prompt": "Describe an ordinary room.",
+            "baseline": "The room has a window and two chairs.",
+            "steered": "la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte la porte ",
+            "termination": "synthetic",
+            "origin": "synthetic_context"
+          }
+        ]
+      }
+    ]
+  }
+}

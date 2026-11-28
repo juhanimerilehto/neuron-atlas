@@ -1,0 +1,27 @@
+{
+  "programme": "lfm-inquiry-20261128-v1",
+  "finite_stages": [
+    "01-assessment-calibration",
+    "01-assessment-calibration-r2",
+    "02-language-topic-map",
+    "03-state-and-token-history"
+  ],
+  "limits": {
+    "jobs_per_checkpoint": 4000,
+    "Terra_requests": 300,
+    "Sol_requests": 160,
+    "minimum_free_gib": 2
+  },
+  "stage_manifest_identities": {
+    "02-language-topic-map": "77ece534259f3ad1aca805360569f6911c082a66ce1b4a95d42b01e7e1f88013",
+    "03-state-and-token-history": "07fb97e0c0439e7a5d8a3d898f0f3adf27fcf1ecda31c8ed9b69d4106527f36c",
+    "01-assessment-calibration": "914e5d2d37382808e1ed699b98726f51021a9e168cb2d9118191f3ff75778271",
+    "01-assessment-calibration-r2": "4f5464ec5beb11f548f146ab07368e42c12a4c6cc21d404f39ca3ec92eeb366e"
+  },
+  "maximum_generation_assignments_per_checkpoint": 2200,
+  "maximum_generation_assignments_total": 4400,
+  "source_sha256": "ed3103b71e1a1f13abedd60dede6caf5b2b0aca133921bafb3088939809f0c6f",
+  "recovery": "At most3 process invocations per unfinished stage. Two Codex attempts per immutable bundle. Never reset jobs or raw requests; stop on changed source/input identities or exhausted ceilings.",
+  "publication": "Publish frozen GPU plans and verify Pages before stage02/03 jobs. Publish assessed results and audits without replacing old findings. No recurring automation is created.",
+  "scope": "Assessment calibration, compositional language/topic mapping, and two-mode persistence only. Natural-activation resampling, weight-matrix exchanges and paper claims remain future work."
+}

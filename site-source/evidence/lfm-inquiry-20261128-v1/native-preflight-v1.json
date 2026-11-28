@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "source_sha256": {
+    "preflight_v1.py": "0528ad666b1617ac19baa1186abf8b8d063cf63d3153cd888b0e6bdbd49a7477",
+    "actor_v1.py": "36282e6486d9ddda339182c29cc5f7f6f8d07b2b988d407423d6c1227339af73"
+  },
+  "models": {
+    "original": {
+      "passed": true,
+      "checks": [
+        {
+          "branch": 8,
+          "manual_reference_tokens_and_top_logprobs_exact": true,
+          "unmodified_history_anchor_exact": true
+        },
+        {
+          "branch": 16,
+          "manual_reference_tokens_and_top_logprobs_exact": true,
+          "unmodified_history_anchor_exact": true
+        }
+      ],
+      "until1_equals_prompt_only": true,
+      "untouched_row_exact": true,
+      "post_eos_forcing_rejected": true
+    },
+    "abliterated": {
+      "passed": true,
+      "checks": [
+        {
+          "branch": 8,
+          "manual_reference_tokens_and_top_logprobs_exact": true,
+          "unmodified_history_anchor_exact": true
+        },
+        {
+          "branch": 16,
+          "manual_reference_tokens_and_top_logprobs_exact": true,
+          "unmodified_history_anchor_exact": true
+        }
+      ],
+      "until1_equals_prompt_only": true,
+      "untouched_row_exact": true,
+      "post_eos_forcing_rejected": true
+    }
+  },
+  "scope": "New history-release worker matches an independent manual hook at identical batch shape, native cache and forced tokens. This is not proof of FP32 robustness or full-prefix equivalence."
+}

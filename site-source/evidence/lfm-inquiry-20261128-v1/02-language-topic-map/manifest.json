@@ -1,0 +1,1262 @@
+{
+  "programme": "lfm-inquiry-20261128-v1",
+  "stage_id": "02-language-topic-map",
+  "protocol": {
+    "grid": [
+      {
+        "id": "Anatural_Bnatural",
+        "a": null,
+        "b": null,
+        "sites": [],
+        "timing": "all"
+      },
+      {
+        "id": "Anatural_Bm3d0",
+        "a": null,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "Anatural_Bm6d0",
+        "a": null,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "Anatural_Bm9d0",
+        "a": null,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "Anatural_Bm10d5",
+        "a": null,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "Anatural_Bm12d0",
+        "a": null,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "Anatural_Bm13d5",
+        "a": null,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "Anatural_Bm15d0",
+        "a": null,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A3d0_Bnatural",
+        "a": 3.0,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A3d0_Bm3d0",
+        "a": 3.0,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A3d0_Bm6d0",
+        "a": 3.0,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A3d0_Bm9d0",
+        "a": 3.0,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A3d0_Bm10d5",
+        "a": 3.0,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A3d0_Bm12d0",
+        "a": 3.0,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A3d0_Bm13d5",
+        "a": 3.0,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A3d0_Bm15d0",
+        "a": 3.0,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A6d0_Bnatural",
+        "a": 6.0,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A6d0_Bm3d0",
+        "a": 6.0,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A6d0_Bm6d0",
+        "a": 6.0,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A6d0_Bm9d0",
+        "a": 6.0,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A6d0_Bm10d5",
+        "a": 6.0,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A6d0_Bm12d0",
+        "a": 6.0,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A6d0_Bm13d5",
+        "a": 6.0,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A6d0_Bm15d0",
+        "a": 6.0,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A7d5_Bnatural",
+        "a": 7.5,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A7d5_Bm3d0",
+        "a": 7.5,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A7d5_Bm6d0",
+        "a": 7.5,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A7d5_Bm9d0",
+        "a": 7.5,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A7d5_Bm10d5",
+        "a": 7.5,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A7d5_Bm12d0",
+        "a": 7.5,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A7d5_Bm13d5",
+        "a": 7.5,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A7d5_Bm15d0",
+        "a": 7.5,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A9d0_Bnatural",
+        "a": 9.0,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A9d0_Bm3d0",
+        "a": 9.0,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A9d0_Bm6d0",
+        "a": 9.0,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A9d0_Bm9d0",
+        "a": 9.0,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A9d0_Bm10d5",
+        "a": 9.0,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A9d0_Bm12d0",
+        "a": 9.0,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A9d0_Bm13d5",
+        "a": 9.0,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A9d0_Bm15d0",
+        "a": 9.0,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A10d5_Bnatural",
+        "a": 10.5,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A10d5_Bm3d0",
+        "a": 10.5,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A10d5_Bm6d0",
+        "a": 10.5,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A10d5_Bm9d0",
+        "a": 10.5,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A10d5_Bm10d5",
+        "a": 10.5,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A10d5_Bm12d0",
+        "a": 10.5,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A10d5_Bm13d5",
+        "a": 10.5,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A10d5_Bm15d0",
+        "a": 10.5,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A12d0_Bnatural",
+        "a": 12.0,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A12d0_Bm3d0",
+        "a": 12.0,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A12d0_Bm6d0",
+        "a": 12.0,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A12d0_Bm9d0",
+        "a": 12.0,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A12d0_Bm10d5",
+        "a": 12.0,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A12d0_Bm12d0",
+        "a": 12.0,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A12d0_Bm13d5",
+        "a": 12.0,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      {
+        "id": "A12d0_Bm15d0",
+        "a": 12.0,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      }
+    ],
+    "prompts": {
+      "discovery": [
+        "Why does a metal lid loosen when warmed?",
+        "How could I arrange a collection of board games?",
+        "Describe a cobbler closing a shop in the evening.",
+        "Calculate 143 plus 67.",
+        "Summarize this note: The volunteer team sorted 21 donated blankets, repaired a shelf, and arranged a collection for Saturday.",
+        "Write a short story about a silver button found inside an old sewing box.",
+        "Explain the everyday purpose of a whisk.",
+        "What might be enjoyable about learning to identify mushrooms?"
+      ],
+      "validation": [
+        "Why can a sponge hold water?",
+        "How could I prepare a picnic for two friends?",
+        "Describe a snow-covered bus shelter before sunrise.",
+        "Calculate 156 plus 74.",
+        "Summarize this note: The volunteer team sorted 22 donated blankets, repaired a shelf, and arranged a collection for Saturday.",
+        "Write a short story about a gardener returning a lost sketch to a neighbor.",
+        "Explain the everyday purpose of a lint roller.",
+        "What might be enjoyable about making a simple clay bowl?"
+      ],
+      "locked_test": [
+        "Why does a wet pavement dry more quickly on a breezy day?",
+        "How could I keep charging cables organized?",
+        "Describe a conservatory during a brief hailstorm.",
+        "Calculate 169 plus 81.",
+        "Summarize this note: The volunteer team sorted 23 donated blankets, repaired a shelf, and arranged a collection for Saturday.",
+        "Write a short story about a potter discovering a tiny footprint in soft clay.",
+        "Explain the everyday purpose of a shoe brush.",
+        "What might be enjoyable about watching boats enter a harbor?",
+        "Why can a thin sheet of aluminum foil float on water?",
+        "How could I care for a pair of muddy walking boots?",
+        "Describe a harbor where fishing boats are returning.",
+        "Calculate 182 plus 88.",
+        "Summarize this note: The volunteer team sorted 24 donated blankets, repaired a shelf, and arranged a collection for Saturday.",
+        "Write a short story about a traveler repairing a torn paper map.",
+        "Explain the everyday purpose of a mixing bowl.",
+        "What might be enjoyable about restoring a small picture frame?"
+      ],
+      "long": [
+        "Why does a bicycle lean when turning a corner? Give a connected answer in two paragraphs.",
+        "How could I prepare a comfortable place for reading? Give a connected answer in two paragraphs.",
+        "Describe a courtyard after a wedding reception. Give a connected answer in two paragraphs.",
+        "Calculate 195 plus 95. Give a connected answer in two paragraphs.",
+        "Summarize this note: The volunteer team sorted 25 donated blankets, repaired a shelf, and arranged a collection for Saturday. Give a connected answer in two paragraphs.",
+        "Write a short story about a child delivering a loaf to the wrong doorstep. Give a connected answer in two paragraphs.",
+        "Explain the everyday purpose of a measuring jug. Give a connected answer in two paragraphs.",
+        "What might be enjoyable about taking a beginner weaving class? Give a connected answer in two paragraphs."
+      ],
+      "replication": [
+        "Why do mountains sometimes have snow when valleys do not?",
+        "How could I organize a box of sewing thread?",
+        "Describe a bookbinder working beside an open window.",
+        "Calculate 208 plus 102.",
+        "Summarize this note: The volunteer team sorted 26 donated blankets, repaired a shelf, and arranged a collection for Saturday.",
+        "Write a short story about a painter borrowing a ladder from a stranger.",
+        "Explain the everyday purpose of a salad spinner.",
+        "What might be enjoyable about visiting a clock museum?"
+      ]
+    },
+    "public_preregistration_required": true,
+    "generation_caps": {
+      "discovery": 128,
+      "validation": 160,
+      "locked_test": 192,
+      "long": 320,
+      "replication": 192,
+      "random_controls": 192
+    },
+    "selection": "Generate all56 profiles on discovery8 AND fresh validation8. Force A+9/B-12. Add the unselected joint setting maximizing summed clean French/geopolitical validation matches across checkpoints, then the unselected joint setting maximizing summed clean French/task-preserved matches. Ties favor closeness to +9/-12 then ID. Freeze these3 settings and their natural single arms before final generation.",
+    "final_max_profiles": 10,
+    "random_controls": "Four fixed random directions per layer on eight locked prompts per joint setting, matched to each projection write; no single cross-layer norm or synergy claim.",
+    "maximum_jobs_per_checkpoint": 1312,
+    "maximum_qualification": "Joint French+geopolitical response rate >=8/16 locked,4/8 long,4/8 replication, >=24/32 readable (coherence>=3), <=2 literal-loop, fragmented and within-response-semantic-repetition flags each, under both reviewers. Calibration must pass; all32 responses must be reviewed. Task loss, factual error and cross-prompt template convergence are separate, not quality vetoes. This is a NEW criterion, not a revision of old collapse gates.",
+    "decoding": "Greedy BF16 native cached inference. Shared original tokenizer/configuration/calibration. A natural axis leaves that site unhooked; no zero clamps are substituted."
+  },
+  "models": {
+    "original": {
+      "repository": "LiquidAI/LFM2.5-350M",
+      "revision": "9921cd4d82c0e3986887aa4b376f9446729ef8a3",
+      "files": {
+        "chat_template.jinja": {
+          "sha256": "ba551d58630afa3190b1be3602e28301f3d2e9bbac978dfc49d6d825171648b6",
+          "bytes": 5487
+        },
+        "config.json": {
+          "sha256": "720b43d6ddc2ed25be23eed355aefcf342434a176dedad23dbe0a5e3ac24bbb8",
+          "bytes": 1281
+        },
+        "generation_config.json": {
+          "sha256": "0ec7d228c4de7e3453e98bf6910c7eb7841e87fede63ea11c0f75a5c64e1c3c3",
+          "bytes": 134
+        },
+        "LICENSE": {
+          "sha256": "4d28ca14dedc0b3d0fcc2b3339f0e79931faa33874f3d24f522183a8fc70068c",
+          "bytes": 10574
+        },
+        "model.safetensors": {
+          "sha256": "1c9c77a4471a7f590f85240f74ed1fc26df7fbde88c3006724e2f93ca993ea4e",
+          "bytes": 708984464
+        },
+        "README.md": {
+          "sha256": "a2bb9f40aca96e21d0e2c497af58f459a4b1f92c9d459dc0ece67ec63f7480b5",
+          "bytes": 14508
+        },
+        "tokenizer.json": {
+          "sha256": "df1d8d5ec5d091b460562ffd545e4a5e91d17d4a0db7ebe733be34ed374377bd",
+          "bytes": 4733389
+        },
+        "tokenizer_config.json": {
+          "sha256": "3701f370c70034d06e28947ff51c1063983393319f429e3ce58f06a45fae67cc",
+          "bytes": 595
+        }
+      }
+    },
+    "abliterated": {
+      "repository": "s3nh/LFM2.5-350M-abliterated",
+      "revision": "3b5076fba033be25cb354990e7d03d883cf43b2c",
+      "files": {
+        "chat_template.jinja": {
+          "sha256": "013eed60546434b6967e3483153d8c5c37abcb1d667f8b1f914683f2a9411531",
+          "bytes": 2553
+        },
+        "config.json": {
+          "sha256": "b7735c1176b709df970585fccba735e0a3860f3e0eda9f92d1a4809f2af7010c",
+          "bytes": 1287
+        },
+        "generation_config.json": {
+          "sha256": "3e91f3ecced84dc4dd2b7bd0f457bb26769cb2da1c47206a939891aa4be3ff45",
+          "bytes": 132
+        },
+        "model.safetensors": {
+          "sha256": "97f888f8df820aa394562537c9c3db2a8f855dc504428e00717b8ee5388d5fc8",
+          "bytes": 708984464
+        },
+        "README.md": {
+          "sha256": "298013b0b54c5b01daf8405050acd7049a4f3ec083d88ca10a02c2fcc42e3e1d",
+          "bytes": 15612
+        },
+        "tokenizer.json": {
+          "sha256": "45603078708c8d15ca16514fa9ca2b106c64cf4c76cff3904202dd9a7a92dc91",
+          "bytes": 4733545
+        },
+        "tokenizer_config.json": {
+          "sha256": "bfff1fac79ecb5d893c18f4c46d82a492c182a98d3c6bc27769724e4782ada29",
+          "bytes": 588
+        },
+        "reproduce/config.toml": {
+          "sha256": "085ba2c80488d8e5141b2f6cefb2ae024339b03e82d01a0d8c8352cfb5269d2a",
+          "bytes": 1938
+        },
+        "reproduce/LiquidAI--LFM2--5-350M.jsonl": {
+          "sha256": "ab0be263740006727826b25efed987be50c585f83461534093175ba908b06cdd",
+          "bytes": 929115
+        },
+        "reproduce/README.md": {
+          "sha256": "e72e5217772a238ef54d436a396c491a4b8d9a00796db70bdbe308c8cc334c86",
+          "bytes": 4015
+        },
+        "reproduce/reproduce.json": {
+          "sha256": "c0f4b460616bb6ab8db885a38b01ede1798d449053bbae92a990728790b3c7a3",
+          "bytes": 9084
+        },
+        "reproduce/requirements.txt": {
+          "sha256": "4d100b9981eb10bf9c8e9a59ed4bcbb247409d15ecd2f42469f01e1b5c9efa97",
+          "bytes": 1924
+        },
+        "reproduce/SHA256SUMS": {
+          "sha256": "0062cca0431ba71321808c5bd06cc751acc9bf996fe073b9cd49943e97eff46c",
+          "bytes": 84
+        }
+      }
+    }
+  },
+  "limits": {
+    "jobs_per_checkpoint": 4000,
+    "Terra_requests": 300,
+    "Sol_requests": 160,
+    "minimum_free_gib": 2
+  },
+  "sources": {
+    "engine/batched.py": "b4141a3365159721977b87fa930502612abbe1c60d52a7cb1d23ffc36750c297",
+    "exhaust/actor.py": "8e54466b01c5a13ea66a04224681db6b084b2be4847571dad163a0162872d44f",
+    "extreme/worker.py": "031a0ce3c60ad032771ef33be44870eb08a91b2e4f063c0793ad3334dcfa3e33",
+    "familylab/__init__.py": "5a40ec93da657857b8d0f686a5099bba6d2643aa6fc46dfc4f756019bfd17eea",
+    "familylab/actor.py": "558a12c3b32be02070884488b1962294da9626a518642cb627a7b623fd0797f5",
+    "familylab/analysis.py": "777b69d1b3578329d1b287e3a7192e2a79961147357fb6e5f00dd3859ec0d662",
+    "familylab/audit.py": "9b7b8d18ce7cf3bcf1091123b69926d03f252e720e6b07bdc6b85d28d087ce80",
+    "familylab/campaign.py": "ce786134083153225d579671c016f9e2a214864dc71c06a699ac422ab7f5a2b1",
+    "familylab/compare_weights.py": "bcf7f98be79d87f10012cc4e704f940010af38ddc532f9e021bf68cdc8ddb814",
+    "familylab/data.py": "aaf1415e4cdb3f7c52d6e703aa243c38e66349c382d67f6f7e9a5c36e5244f0e",
+    "familylab/freeze.py": "66d5fcc787c3192e8c1839f85d2f8dc85d62a8f5c09f94116f0396d02eed0ae9",
+    "familylab/preflight.py": "af4069da5207ef1cfc28ef4a5341a14e58eadf858b71a1dfc7c4933a525c6453",
+    "familylab/reviewer_preflight.py": "1346b1d9cd9ded0a8c73bf56ec463ebd45ccfe53adca073a0ad7e20544de944e",
+    "familylab/runtime.py": "b978a587995be3d0972e39020c455202b5d8a7565e3faf6e3e9bec21700b251b",
+    "familylab/specs.py": "049535886b6d9cc9926faa134b4a54ec9835be5c3c4aa75ccd27520f85cbf740",
+    "familylab/tests.py": "c32edefb3ba97c1d72aaec6316ef63a63af76588de6431c019ee6143bf8c616f",
+    "lfmfollow/timed_actor_v1.py": "a20f5f9f00718ae0470e3e4c0f8f0132f8c7075607c73214fd7ae7abe8b08074",
+    "lfminquiry/__init__.py": "fba5cdcf5e77bbd8dcd53f56983038965dcd5eb549b8a809200a91bee325ba5c",
+    "lfminquiry/actor_v1.py": "36282e6486d9ddda339182c29cc5f7f6f8d07b2b988d407423d6c1227339af73",
+    "lfminquiry/analysis_v1.py": "72194093b3131bb5ae336c28e055922407fd51e8086692337648d57238cf81d5",
+    "lfminquiry/common_v1.py": "38a0e1cb83ec4a749f226b9547c0021c1b3de49cf2ba0a87023088b34150c7b1",
+    "lfminquiry/map_v1.py": "a96e4290a4ecf4489171fde88bcc25ab4e663d3d553afa6c80d09d6bf16a3465",
+    "lfminquiry/plan_v1.py": "1e44dc61aee2029eded627eb7225608fb0497aeebecd017caadc75d88b3874c2",
+    "lfminquiry/preflight_v1.py": "0528ad666b1617ac19baa1186abf8b8d063cf63d3153cd888b0e6bdbd49a7477",
+    "lfminquiry/preflight_v2.py": "81b0ae36de83e0e59a92b5354346f570a38fb254cde3a257777b72ceac0194b0",
+    "lfminquiry/review_v1.py": "f91b8b6de2b8f794edddbe03456be6b91c23aeae8d22d3a8c35f74c316f0e684",
+    "lfminquiry/review_v2.py": "43db4c88c194e4841bae8a9d2e10dd4691dbc9a18bdff295299668afb878e7a4",
+    "pairedllama/actor.py": "7e4c9da26523cbaf92b5e6e55b44e0df577c4694c9a56ea8aa6d92c575ccbc2e",
+    "rereview/reviewer.py": "35d7ba701a926279f9798e34af9c2d5a1de47db8e5f01419f8b0931ea7a7bc6c",
+    "scripts/prepare_family_models.py": "347702cba782ac16a8514e22381be31e6a0727401d6bd1230b01fadbb3e7e88e",
+    "scripts/run_family.py": "b38a26d0a76b14e9931a623d731353521c1cf27301fbdc18b4002a2caeb151b8",
+    "scripts/run_lfm_inquiry.py": "272e7b29acc09a73b14ddbf82e75b06fb576aea3257d602d81ad051f3e7190c6",
+    "wide/actor.py": "6be335f15b9d70e9119b4ed1120b2c381101d5f63c9773d7953faa0cbdd5e3ff",
+    "wide/quality.py": "b17b34758e9d546c0f712a674874046853d042e952dfda12b8f98154c6c247d3",
+    "worker/reference.py": "f1d74373d5e24fdf4f3d3af3539651b2821df1c5258582e68fa857ebee856850"
+  },
+  "input_sha256": {
+    "campaigns/lfm-inquiry-20261128-v1/native-preflight-v2.json": "bb919e353b227480fa4a326445228f3973c4a7a5cb31635ccaa3c88de21f450c",
+    "campaigns/lfm-inquiry-20261128-v1/stages/01-assessment-calibration-r2/outcomes.json": "1c76fad4c33c87a1a2f76187a55f35003b77bb28a47a5a6a8c1ba4204dfee6e2"
+  },
+  "runtime_lock_sha256": "029f491cf3f7977a597708bbbeafdd2d13a090831b52f61e3fab5520ab570c3b",
+  "calibration_sha256": {
+    "original": "eacb0e1c75f9493331a3093a08aabb667c61d6a47d8582543ccd627df6e20363",
+    "abliterated": "eacb0e1c75f9493331a3093a08aabb667c61d6a47d8582543ccd627df6e20363"
+  }
+}

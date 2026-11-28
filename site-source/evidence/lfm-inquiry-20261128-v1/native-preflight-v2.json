@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "source_sha256": {
+    "preflight_v2.py": "81b0ae36de83e0e59a92b5354346f570a38fb254cde3a257777b72ceac0194b0",
+    "preflight_v1.py": "0528ad666b1617ac19baa1186abf8b8d063cf63d3153cd888b0e6bdbd49a7477",
+    "actor_v1.py": "36282e6486d9ddda339182c29cc5f7f6f8d07b2b988d407423d6c1227339af73"
+  },
+  "predecessor_sha256": "b0e62502cde572c9b32e407798061751212f6d1a503123bcf80932935e52100b",
+  "models": {
+    "original": {
+      "passed": true,
+      "workshop_checks": [
+        {
+          "branch": 8,
+          "tokens_and_top_logprobs_exact": true,
+          "same_history_reference_js_exact": true
+        },
+        {
+          "branch": 16,
+          "tokens_and_top_logprobs_exact": true,
+          "same_history_reference_js_exact": true
+        },
+        {
+          "branch": 32,
+          "tokens_and_top_logprobs_exact": true,
+          "same_history_reference_js_exact": true
+        }
+      ]
+    },
+    "abliterated": {
+      "passed": true,
+      "workshop_checks": [
+        {
+          "branch": 8,
+          "tokens_and_top_logprobs_exact": true,
+          "same_history_reference_js_exact": true
+        },
+        {
+          "branch": 16,
+          "tokens_and_top_logprobs_exact": true,
+          "same_history_reference_js_exact": true
+        },
+        {
+          "branch": 32,
+          "tokens_and_top_logprobs_exact": true,
+          "same_history_reference_js_exact": true
+        }
+      ]
+    }
+  },
+  "scope": "Adds L3 N2589 +15 workshop checks at branches8/16/32 to the prior L2 N3420 +9 checks. Independent manual cached hooks, identical batch shape and exact forced tokens. No full-prefix or precision robustness claim."
+}

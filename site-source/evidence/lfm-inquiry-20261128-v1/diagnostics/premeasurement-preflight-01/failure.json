@@ -1,0 +1,9 @@
+{
+  "status": "failed_before_measured_generation",
+  "assertion": "untouched-row Jensen-Shannon distance equals exactly zero",
+  "sources": {
+    "actor_v1.py": "04ea89bb64ce06c9f1348df1946bf0a38c3212c8396b8ee61846c694c30e05d6",
+    "preflight_v1.py": "fca92e356500bfffb4d27b13c9295192e99775ef1164eaa2268b6c49bc70d85b"
+  },
+  "note": "Manual cached-reference token and top-logprob comparisons passed before the exact-zero distance assertion. Investigate float32 distance arithmetic; do not alter saved generations or old studies."
+}
