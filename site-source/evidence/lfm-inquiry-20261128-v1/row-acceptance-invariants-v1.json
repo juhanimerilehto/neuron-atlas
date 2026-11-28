@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "unchanged_valid_row_preserved": true,
+  "unsupported_quote_row_rejected": true,
+  "duplicate_aliases_rejected": true,
+  "unsupported_repetition_rejected": true,
+  "raw_response_unchanged": true,
+  "scope": "Synthetic fixtures exist only in memory for validation, never in model journals or catalogue records."
+}

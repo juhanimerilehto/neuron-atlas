@@ -1,0 +1,14 @@
+{
+  "recorded_at_utc": "2026-11-28T14:19:35.923356+00:00",
+  "requests": [
+    {
+      "request": "codex/035d1d6e40bf8546fd2fa3eb5ee82fba8548d543c98bf50a01a9baa85cb31d98.attempt-1.request.json",
+      "status": "interrupted_or_incomplete; not accepted without completed execution evidence"
+    },
+    {
+      "request": "codex/9945b1dd8088a443e2e3814e791631ead8e753c204259cc1dc51769f45f058a7.attempt-2.request.json",
+      "status": "interrupted_or_incomplete; not accepted without completed execution evidence"
+    }
+  ],
+  "attempts_reset": false
+}

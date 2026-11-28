@@ -1,0 +1,57 @@
+{
+  "checked_at_utc": "2026-11-28T14:19:35.1012264Z",
+  "root_pid": 35400,
+  "purpose": "Controlled stop before validation selection for versioned per-row evidence acceptance recovery. Raw completed jobs and reviewer attempts are preserved.",
+  "verified_descendants": [
+    {
+      "ProcessId": 35400,
+      "ParentProcessId": 36680,
+      "Name": "python.exe"
+    },
+    {
+      "ProcessId": 10276,
+      "ParentProcessId": 35400,
+      "Name": "python.exe"
+    },
+    {
+      "ProcessId": 30116,
+      "ParentProcessId": 10276,
+      "Name": "conhost.exe"
+    },
+    {
+      "ProcessId": 36396,
+      "ParentProcessId": 10276,
+      "Name": "python.exe"
+    },
+    {
+      "ProcessId": 9212,
+      "ParentProcessId": 36396,
+      "Name": "conhost.exe"
+    },
+    {
+      "ProcessId": 22680,
+      "ParentProcessId": 36396,
+      "Name": "python.exe"
+    },
+    {
+      "ProcessId": 35100,
+      "ParentProcessId": 22680,
+      "Name": "codex.exe"
+    },
+    {
+      "ProcessId": 37276,
+      "ParentProcessId": 35100,
+      "Name": "conhost.exe"
+    },
+    {
+      "ProcessId": 38992,
+      "ParentProcessId": 22680,
+      "Name": "codex.exe"
+    },
+    {
+      "ProcessId": 34384,
+      "ParentProcessId": 38992,
+      "Name": "conhost.exe"
+    }
+  ]
+}

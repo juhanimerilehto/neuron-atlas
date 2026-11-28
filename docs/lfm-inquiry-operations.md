@@ -1,5 +1,7 @@
 # LFM inquiry: durable operations
 
+The current recovery entry point is `.venv-qwen/Scripts/python.exe scripts/launch_lfm_inquiry_v3.py`. It preserves the same journals and numerical manifests while applying the [registered pointwise-acceptance recovery](lfm-inquiry-review-recovery-v1.md). Earlier launchers remain retained as source history; use the versioned recovery launcher for subsequent resumption.
+
 Run commands from the repository root using the existing `.venv-qwen/Scripts/python.exe`. The programme is `campaigns/lfm-inquiry-20261128-v1`; it is separate from the completed depth programme. Do not reset historical journals, verdicts, manifests or reviewer attempts.
 
 `scripts/run_lfm_inquiry.py` enters the pinned native runtime. `scripts/launch_lfm_inquiry.py programme_v2` launches the finite programme detached, with a log and PID in `.cache/lfm-inquiry-service.json`. The programme runs only its declared studies, resumes content-addressed completed jobs and accepted reviews, and permits at most three invocations of an unfinished stage across parent restarts. Per-stage worker locks prevent a surviving child from being launched twice. The pre-measurement orchestration amendment records this enforcement correction; numerical plans and sources remain unchanged. The launcher rejects a live recorded process; verify a purported process failure outside the restricted sandbox, which can hide detached processes.

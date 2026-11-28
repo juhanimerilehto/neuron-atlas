@@ -1,0 +1,41 @@
+{
+  "schema": "lfm-review-acceptance-recovery.v1",
+  "recorded_at_utc": "2026-11-28T14:27:48.518443+00:00",
+  "reason": "Whole-bundle rejection was erasing valid pointwise annotations because another row had an unsupported quote. Change acceptance granularity, retain all raw evidence and the exact rubricv2, before validation selection.",
+  "source_sha256": {
+    "lfminquiry/row_acceptance_v1.py": "ab04439b7b842feb85712b7c4173618c1a29c61960e5e01912373e6aac6f325a",
+    "lfminquiry/map_recovery_v1.py": "06145c81837b88bbe938f3cc3804dbaf36db3ab8928c8a603ab765c8ef6e4f7a",
+    "lfminquiry/persistence_recovery_v1.py": "56fa094e0f457bfa83961da8c091830b9f567e2a6e22649ee08adee6822671c3",
+    "lfminquiry/guard_v2.py": "b043b3d5a7ec17b0c856b3947abb16c32378f1b72f785a746de871a21bed4037",
+    "lfminquiry/programme_v3.py": "67f79a440d02fc3f222776cddbe810a22fb18cea051575568f8fed6ae64987a2",
+    "lfminquiry/check_row_acceptance_v1.py": "4dabe52126efc8ce10556aa6a3133f56e3781babbb759ed026fab1b66f353ca7",
+    "lfminquiry/diagnose_rows_v1.py": "63f18bb265e9a61eebc161b7df4c79da22fdf7c47189c0284800768428600037",
+    "scripts/launch_lfm_inquiry_v3.py": "3cb7ee8d05b374c6585bd7f9a00fe4a9aa702a59060af0307959b1de80c157d1"
+  },
+  "preserved_generation_job_counts": {
+    "original": 448,
+    "abliterated": 448
+  },
+  "preserved_job_hashes_sha256": "e5585018f3115bd06f49614847fdda901983566a254d736fc1880d32385f3102",
+  "numerical_manifest_identities": {
+    "02-language-topic-map": "77ece534259f3ad1aca805360569f6911c082a66ce1b4a95d42b01e7e1f88013",
+    "03-state-and-token-history": "07fb97e0c0439e7a5d8a3d898f0f3adf27fcf1ecda31c8ed9b69d4106527f36c",
+    "01-assessment-calibration": "914e5d2d37382808e1ed699b98726f51021a9e168cb2d9118191f3ff75778271",
+    "01-assessment-calibration-r2": "4f5464ec5beb11f548f146ab07368e42c12a4c6cc21d404f39ca3ec92eeb366e"
+  },
+  "validation_jobs_at_amendment": 0,
+  "finalists_file_exists": false,
+  "rubric_version_unchanged": "lfm-inquiry-ratings.v2",
+  "policy": [
+    "Keep every previously accepted whole-bundle analysis unchanged.",
+    "For rejected bundles, validate each raw row with the exact existing schema, IDs, quote and evidence rules. Choose the first individually valid row in attempt order; never edit a label or quote.",
+    "Require successful raw execution, completed-turn evidence, no tool use and matching request/prompt/wire hashes before accepting any row.",
+    "Rows still lacking an admissible annotation may receive a new blinded supplementary assessment in groups of at most8, two attempts per distinct bundle, at most32 supplementary requests per reviewer including retries. All attempts also count against the original300/160 global ceilings.",
+    "Supplementary assessments concern only missing/invalid rows, never unfavorable valid labels. Missing rows remain explicit if checks or budgets fail.",
+    "Original rejected bundles, unavailable-group records and interrupted requests remain retained; pointwise recovery does not promote rejected cross-prompt template claims."
+  ],
+  "numeric_and_selection_rules_changed": false,
+  "original_attempts_reset": false,
+  "stage_invocation_on_resume": 2,
+  "scope": "Versioned assessment-validity recovery, not a third semantic rubric, a new model campaign, or a revision of previous catalogue verdicts."
+}

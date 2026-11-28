@@ -1,0 +1,7 @@
+{
+  "requested_rows": 512,
+  "strictly_admissible_rows": 474,
+  "validator_source_sha256": "ab04439b7b842feb85712b7c4173618c1a29c61960e5e01912373e6aac6f325a",
+  "previous_diagnosis_sha256": "51edc5059f5b272bdffbe43f11b42e0993ffcfbb1bd827f569b09c5c7eb15343",
+  "scope": "Offline recheck after adding explicit request/prompt identity validation and caching validator results. Same admissible-row count; no API request or label changes."
+}

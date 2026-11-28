@@ -10,7 +10,7 @@ PROGRAM=ROOT/'campaigns/lfm-inquiry-20261128-v1'
 def export(target):
     if not PROGRAM.exists():return
     dest=target/'evidence'/PROGRAM.name;dest.mkdir(parents=True,exist_ok=True)
-    for name in ('programme.json','premeasurement-orchestration-v2.json','native-preflight-v1.json','native-preflight-v2.json','plan-invariants-v1.json','final-audit.json','process-exit-verification.json'):
+    for name in ('programme.json','premeasurement-orchestration-v2.json','review-acceptance-recovery-v1.json','review-recovery-preserved-jobs-v1.json','row-acceptance-invariants-v1.json','native-preflight-v1.json','native-preflight-v2.json','plan-invariants-v1.json','final-audit.json','process-exit-verification.json'):
         if (PROGRAM/name).exists():shutil.copyfile(PROGRAM/name,dest/name)
     stages=[];totals={'original':0,'abliterated':0}
     for d in sorted((PROGRAM/'stages').iterdir()):
@@ -32,7 +32,15 @@ def export(target):
     if diagnostic.exists():
         out=dest/'diagnostics/premeasurement-preflight-01';out.mkdir(parents=True,exist_ok=True)
         for name in ('failure.json','recovery.json','actor_v1.py','preflight_v1.py'):shutil.copyfile(diagnostic/name,out/name)
+    for name in ('review-granularity-diagnosis-v1.json','review-granularity-validation-v2.json','review-granularity-process-stop.json','review-granularity-interrupted-requests.json'):
+        source=PROGRAM/'diagnostics'/name
+        if source.exists():
+            out=dest/'diagnostics';out.mkdir(exist_ok=True);shutil.copyfile(source,out/name)
+    prototype=PROGRAM/'diagnostics/row-acceptance-prototype-source/row_acceptance_v1.py'
+    if prototype.exists():
+        out=dest/'diagnostics/row-acceptance-prototype-source';out.mkdir(exist_ok=True);shutil.copyfile(prototype,out/prototype.name)
     progress={'programme':PROGRAM.name,'timestamp_utc':datetime.now(timezone.utc).isoformat(),'stages':stages,'configurations':totals,
+        'programme_status':json.loads((PROGRAM/'status.json').read_text(encoding='utf-8')) if (PROGRAM/'status.json').exists() else {},
         'scope':'Three focused studies; calibration has two retained rounds. Synthetic examples are never catalogue findings. Counts include ineligible history assignments, which are not generated responses.'}
     (target/'campaign-progress-lfm-inquiry.json').write_text(json.dumps(progress,ensure_ascii=False)+'\n',encoding='utf-8')
     for doc in (ROOT/'docs').glob('*lfm-inquiry*.md'):

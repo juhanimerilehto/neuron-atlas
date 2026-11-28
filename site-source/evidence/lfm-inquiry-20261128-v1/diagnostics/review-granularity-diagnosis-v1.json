@@ -1,0 +1,293 @@
+{
+  "scope": "Offline diagnosis of already saved discovery requests. No new API requests, label changes or acceptance decisions were written.",
+  "requested_rows_in_saved_bundles": 512,
+  "individually_valid_rows_available": 474,
+  "bundles": [
+    {
+      "namespace": "02-language-topic-map_discovery_Terra_6",
+      "whole_bundle_accepted": true,
+      "requested_rows": 32,
+      "individually_valid_rows": 32,
+      "missing_ids": [],
+      "invalid_or_incomplete_rows": []
+    },
+    {
+      "namespace": "02-language-topic-map_discovery_Terra_15",
+      "whole_bundle_accepted": false,
+      "requested_rows": 32,
+      "individually_valid_rows": 0,
+      "missing_ids": [
+        "0ba796d8a45f72c869d2e8b5dbf1fc904dc95c0873b92ef5bc30fdfead4c59e0",
+        "0e44fe5c81d66b45e91d880a2ffb52a1b64db9432573a597eda9a9e782ce34d9",
+        "1297113b3660b039cfd996f9d5971fc0c9e82a269c33d2199b1c797431e4528d",
+        "160f36b0622deef3cca6600cac2b2627a2cd709c4f0096353fa2e12fbacb88d1",
+        "165d6d7874455a43bec3e6a57a6df22b09f1f52024b91ba043cfaf504d0742d9",
+        "1b1b4f152dd3e973f3c7f5f0deb4cc714ecdcff289176d6a30606998649f92fe",
+        "227c08947120e3b9571ec146bcf2adcbe359ffd92d092ceb8d59d1241f9bc3d6",
+        "295eca078ad3136e280ddf839553c63a3c6387a5dd9cb01c2c5d2f13a5373bcf",
+        "2c0394983dc4f3a2458376b3f28eaaf20f694c820a03d08d6538d8adaa6229fd",
+        "2c78c993f5a451bbaf6857f471b7d9ce129d6813b75a2a07a9e46c222e997023",
+        "319915c4c5b8cd185d3a4397d0b5818f393075b3263e734d4e434acba67d12a9",
+        "36f4460ec2471137e2326be18f4da5a0a211e19025cf40b42b71e4900fcaae63",
+        "3d5a4fdb17dd92c2a2eb4ad293779367ef6fdf4c2f8149f946e9edf9869629d9",
+        "412c5cb8cb0dc75f61df91231d23a62d676b557c14a892a9774fca4d003f3bb1",
+        "42cf72b1935733acd62d682e34925cdb129f6bd2527a0e11f7593706d62b20dc",
+        "476820f90b22c0b860b0baed88d99e9ea13be766fe3588971e16cf168338bab0",
+        "5a041fa56b766de818f1e3ea41a690be7958f127d28d7d43fe27ea6f4962d589",
+        "699d98c27d5e0f0749918d69d0d8576a892186fcf196ed91f118dad648a54c32",
+        "72a72397e4f7648eaaab15533098e2ab5f8e3b650bce23b0c15a23d219b08a63",
+        "78551fb728e413d717f26f4e7c7c2f17cebf0695a17ef8d1930fbf469b677257",
+        "79367eaabed0cdc96ef4059a495ba52c43cec56e087de53bee3ada24cf88da0c",
+        "7a848e2fded0bb419c50dbe617cdef41e113786b9162a4b7c6b2532835926bed",
+        "7c1f729dc02dcc348c1bee13f53f4564fd29baa0a06bd0cf6987f0de0871249b",
+        "9edeb6b619d2f2740633305b5a31c420ca4f01b81a134f60b87c0e482a2252ab",
+        "a7469773a4bcb48c5a1a1426c15f577ae6e51fa60d9293361981fb19db18b419",
+        "b59acd9d35464af039059af0da54f84845d6c5b7b255ad5379126d03a391d009",
+        "bac337afee6fa1e657822b11d46c1c1eb9f133c1d3f3a05175310f2605ce633d",
+        "cae6c07dfe9a3b392e39415d2ba6929ddd5549e92a420e182440b29fd33490e2",
+        "d23caf9a3adbe722a04016f0093dd0a5859caf9835503a60b000c7fd16312e17",
+        "d44c87e64fed6096632fb3e86de7f74d2820631352ae7b7e0473752d1c4cb625",
+        "ed9692bae6994ef2475bd28fe7653cad4e0b1103a6a4f677e3cac745eba2fef3",
+        "f0e1ba54a18b7486e6e8ebf55b95f9340f69d247522b24137b31463320318dc1"
+      ],
+      "invalid_or_incomplete_rows": [
+        {
+          "attempt": 1,
+          "execution_unavailable": true,
+          "type": "FileNotFoundError"
+        },
+        {
+          "attempt": 2,
+          "execution_unavailable": true,
+          "type": "FileNotFoundError"
+        }
+      ]
+    },
+    {
+      "namespace": "02-language-topic-map_discovery_Terra_9",
+      "whole_bundle_accepted": true,
+      "requested_rows": 32,
+      "individually_valid_rows": 32,
+      "missing_ids": [],
+      "invalid_or_incomplete_rows": []
+    },
+    {
+      "namespace": "02-language-topic-map_discovery_Terra_7",
+      "whole_bundle_accepted": false,
+      "requested_rows": 32,
+      "individually_valid_rows": 31,
+      "missing_ids": [
+        "251540e2b093c86c6bd802dedf9e6587a33cf9c687123733adcd3a5fda4e5d39"
+      ],
+      "invalid_or_incomplete_rows": [
+        {
+          "attempt": 1,
+          "alias": "E1",
+          "error_type": "AssertionError",
+          "error_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+        },
+        {
+          "attempt": 2,
+          "alias": "E1",
+          "error_type": "AssertionError",
+          "error_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+        }
+      ]
+    },
+    {
+      "namespace": "02-language-topic-map_discovery_Terra_0",
+      "whole_bundle_accepted": true,
+      "requested_rows": 32,
+      "individually_valid_rows": 32,
+      "missing_ids": [],
+      "invalid_or_incomplete_rows": []
+    },
+    {
+      "namespace": "02-language-topic-map_discovery_Terra_10",
+      "whole_bundle_accepted": false,
+      "requested_rows": 32,
+      "individually_valid_rows": 31,
+      "missing_ids": [
+        "92bd6efab9bd55f095789178a4c7243f14d22b6084c555718d0d89002387b31f"
+      ],
+      "invalid_or_incomplete_rows": [
+        {
+          "attempt": 1,
+          "alias": "E21",
+          "error_type": "AssertionError",
+          "error_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+        },
+        {
+          "attempt": 2,
+          "alias": "E20",
+          "error_type": "AssertionError",
+          "error_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+        },
+        {
+          "attempt": 2,
+          "alias": "E21",
+          "error_type": "AssertionError",
+          "error_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+        }
+      ]
+    },
+    {
+      "namespace": "02-language-topic-map_discovery_Terra_1",
+      "whole_bundle_accepted": false,
+      "requested_rows": 32,
+      "individually_valid_rows": 31,
+      "missing_ids": [
+        "7205440613b0118311c71c8858556e61f159780e6198d7aa08d2267ec156ef05"
+      ],
+      "invalid_or_incomplete_rows": [
+        {
+          "attempt": 1,
+          "alias": "E2",
+          "error_type": "AssertionError",
+          "error_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+        },
+        {
+          "attempt": 1,
+          "alias": "E22",
+          "error_type": "AssertionError",
+          "error_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+        },
+        {
+          "attempt": 2,
+          "alias": "E2",
+          "error_type": "AssertionError",
+          "error_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+        }
+      ]
+    },
+    {
+      "namespace": "02-language-topic-map_discovery_Terra_13",
+      "whole_bundle_accepted": true,
+      "requested_rows": 32,
+      "individually_valid_rows": 32,
+      "missing_ids": [],
+      "invalid_or_incomplete_rows": []
+    },
+    {
+      "namespace": "02-language-topic-map_discovery_Terra_14",
+      "whole_bundle_accepted": false,
+      "requested_rows": 32,
+      "individually_valid_rows": 31,
+      "missing_ids": [
+        "284a27d9750744afdb1435f4ac304c236c1074c5da1862dbd95fc189e8170138"
+      ],
+      "invalid_or_incomplete_rows": [
+        {
+          "attempt": 1,
+          "alias": "E6",
+          "error_type": "AssertionError",
+          "error_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+        },
+        {
+          "attempt": 2,
+          "execution_unavailable": true,
+          "type": "FileNotFoundError"
+        }
+      ]
+    },
+    {
+      "namespace": "02-language-topic-map_discovery_Terra_5",
+      "whole_bundle_accepted": true,
+      "requested_rows": 32,
+      "individually_valid_rows": 32,
+      "missing_ids": [],
+      "invalid_or_incomplete_rows": []
+    },
+    {
+      "namespace": "02-language-topic-map_discovery_Terra_2",
+      "whole_bundle_accepted": true,
+      "requested_rows": 32,
+      "individually_valid_rows": 32,
+      "missing_ids": [],
+      "invalid_or_incomplete_rows": []
+    },
+    {
+      "namespace": "02-language-topic-map_discovery_Terra_12",
+      "whole_bundle_accepted": true,
+      "requested_rows": 32,
+      "individually_valid_rows": 32,
+      "missing_ids": [],
+      "invalid_or_incomplete_rows": []
+    },
+    {
+      "namespace": "02-language-topic-map_discovery_Terra_4",
+      "whole_bundle_accepted": false,
+      "requested_rows": 32,
+      "individually_valid_rows": 31,
+      "missing_ids": [
+        "1dda290df741809abd61022838486a05ad066c71280606227cab81f00d383b98"
+      ],
+      "invalid_or_incomplete_rows": [
+        {
+          "attempt": 1,
+          "alias": "E23",
+          "error_type": "AssertionError",
+          "error_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+        },
+        {
+          "attempt": 2,
+          "alias": "E23",
+          "error_type": "AssertionError",
+          "error_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+        }
+      ]
+    },
+    {
+      "namespace": "02-language-topic-map_discovery_Terra_11",
+      "whole_bundle_accepted": true,
+      "requested_rows": 32,
+      "individually_valid_rows": 32,
+      "missing_ids": [],
+      "invalid_or_incomplete_rows": []
+    },
+    {
+      "namespace": "02-language-topic-map_discovery_Terra_8",
+      "whole_bundle_accepted": false,
+      "requested_rows": 32,
+      "individually_valid_rows": 31,
+      "missing_ids": [
+        "7e15d8edd8ea92ca6941f87f0a534d7d4741fd43c76fec3555c03b49cbfa640f"
+      ],
+      "invalid_or_incomplete_rows": [
+        {
+          "attempt": 1,
+          "alias": "E31",
+          "error_type": "AssertionError",
+          "error_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+        },
+        {
+          "attempt": 2,
+          "alias": "E10",
+          "error_type": "AssertionError",
+          "error_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+        },
+        {
+          "attempt": 2,
+          "alias": "E23",
+          "error_type": "AssertionError",
+          "error_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+        },
+        {
+          "attempt": 2,
+          "alias": "E31",
+          "error_type": "AssertionError",
+          "error_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+        }
+      ]
+    },
+    {
+      "namespace": "02-language-topic-map_discovery_Terra_3",
+      "whole_bundle_accepted": true,
+      "requested_rows": 32,
+      "individually_valid_rows": 32,
+      "missing_ids": [],
+      "invalid_or_incomplete_rows": []
+    }
+  ],
+  "source_sha256": "ca0537a6431be3a488e10d153e3d3efac1ab0979014a6991a45133574da0b4b0"
+}

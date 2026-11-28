@@ -37,6 +37,14 @@ def audit(partial=False,weights=False):
     plan=read(PROGRAM/'programme.json');assert sha(ROOT/'lfminquiry/programme_v1.py')==plan['source_sha256']
     amendment=read(PROGRAM/'premeasurement-orchestration-v2.json')
     for file,h in amendment['source_sha256'].items():assert sha(ROOT/file)==h
+    recovery_path=PROGRAM/'review-acceptance-recovery-v1.json'
+    recovery=read(recovery_path) if recovery_path.exists() else None
+    preserved={}
+    if recovery:
+        for file,h in recovery['source_sha256'].items():assert sha(ROOT/file)==h
+        assert recovery['numerical_manifest_identities']==plan['stage_manifest_identities']
+        assert sha(PROGRAM/'review-recovery-preserved-jobs-v1.json')==recovery['preserved_job_hashes_sha256']
+        preserved=read(PROGRAM/'review-recovery-preserved-jobs-v1.json')['job_hashes']
     original=read(ROOT/'campaigns/paired-lfm25-350m-v1/original/model.json')
     tokenizer=AutoTokenizer.from_pretrained(original['snapshot'],local_files_only=True,trust_remote_code=False)
     baseline=read(PROGRAM/'baseline-record-hashes.json')
@@ -79,6 +87,8 @@ def audit(partial=False,weights=False):
                     cfg=json.loads(c);assert key==identity({'identity':journal_identity,'config':cfg})
                     if status!='complete':assert partial;continue
                     value=json.loads(r)
+                    if stage=='02-language-topic-map' and key in preserved.get(name,{}):
+                        assert identity({'config':cfg,'result':value})==preserved[name][key], 'A completed pre-recovery generation changed'
                     if published_raw is not None:assert published_raw[key]=={'id':key,'config':cfg,'result':value}
                     assert tokenizer.decode(value['token_ids'],skip_special_tokens=True)==value['text']
                     anchor=value['batch_baseline'];assert tokenizer.decode(anchor['token_ids'],skip_special_tokens=True)==anchor['text']
@@ -111,6 +121,22 @@ def audit(partial=False,weights=False):
         for file in (d/'reviews').glob('*.json'):
             if file.name.endswith('.unavailable.json'):continue
             review_keys.add(review_check(read(file)))
+        if (d/'row-recovery').exists():
+            from lfminquiry.row_acceptance_v1 import verify_record,supplemental_used
+            derived={}
+            for file in (d/'row-recovery').glob('*.json'):
+                record=read(file);verify_record(record);review_keys.add(record['source_bundle_key'])
+                who='Sol' if record['requested_model']=='gpt-6.1-sol' else 'Terra'
+                phase=file.name.split('-'+who+'-',1)[0];target=derived.setdefault((phase,who),{})
+                for item in record['accepted_rows']:
+                    annotation=item['annotation'];assert annotation['id'] not in target
+                    target[annotation['id']]={**annotation,'review_input_sha256':item['source_bundle_key'],
+                        'source_attempt':item['source_attempt'],'acceptance_protocol':'lfm-row-acceptance.v1'}
+            for (phase,who),ratings in derived.items():
+                path=d/'analyses'/(phase+'-'+who+'.json')
+                if path.exists():assert read(path)['ratings']==ratings
+                elif finished:raise AssertionError('A finished review phase lacks its reconciled ratings')
+            for folder in ('codex','codex-confirm'):assert supplemental_used(PROGRAM/folder)<=32
         stages.append({'stage':stage,'finished':finished,'complete_by_phase':counts,'ineligible_history_assignments':ineligible})
     assert all(v<=plan['limits']['jobs_per_checkpoint'] for v in totals.values())
     requests={}
