@@ -1,10 +1,10 @@
 # Topic carryover and intervention timing in tiny language models
 
-**Working manuscript, version 0.1 — 29 November 2026.** Unsubmitted draft. Authorship and venue remain to be agreed. Results below distinguish completed exploratory evidence from the separately registered confirmation study. No confirmation result is assumed in advance. Human evaluation has not yet been completed.
+**Working manuscript, version 0.2 — 30 November 2026.** Unsubmitted draft. Authorship and venue remain to be agreed. Results distinguish completed exploratory evidence from a separately registered, now automatically assessed confirmation study. Human evaluation and independent reproduction have not yet been completed.
 
 ## Abstract
 
-Activation interventions can produce large changes in small language-model outputs, but a striking continuation does not establish a stable behavioral control or a neuron's natural function. We study selected gated-MLP coordinates in original and abliterated LFM2.5-350M checkpoints using ordinary prompts, fixed activation targets, dose combinations, shutoff schedules and native cached inference. A completed inquiry contains 4,336 assigned configurations, including 124 ineligible history assignments. In same-token-history comparisons, altered cache construction changes 319 of 320 generated suffix token sequences after the intervention is removed. Model-based semantic assessment identifies topic carryover in both checkpoints. Timing matters: at a workshop-associated coordinate, an eight-token shutoff yields topic matches on 16/16 original-checkpoint responses under both reviewers, compared with 0/16 and 1/16 under continuous intervention. The edited checkpoint gives 13/16 versus 0/16. Quality and task preservation remain separate, and readable mode changes often abandon the requested task. Six selected joint language/topic settings all fail the registered readable French/geopolitical criterion. We release exact paired responses, source and model identities, annotation provenance, failed attempts and an interactive catalogue. A new prospective study adds fresh prompts, random-direction cache controls, selective stored-state restoration and a Qwen3-0.6B architecture replication; its results are pending. These data support narrowly defined intervention effects and motivate further evaluation, without establishing permanent learning, unique neuron functions or a universal effect of abliteration.
+Activation interventions can produce large changes in small language-model outputs, but a striking continuation does not establish stable behavioral control or a neuron's natural function. We study selected gated-MLP coordinates in original and abliterated LFM2.5-350M and Qwen3-0.6B checkpoints. An exploratory LFM inquiry contains 4,336 assigned configurations. A separately registered confirmation adds 4,000 configurations on 32 fresh ordinary prompts, including matched random-direction cache construction and selective stored-state restoration. Two model reviewers each assess all 3,820 eligible confirmation responses. With eight natural tokens held fixed and the current intervention off, clean workshop-topic matches occur on 28/32 and 27/32 original LFM continuations, and 25/32 and 29/32 edited continuations; untouched and both random controls give zero. Qwen replicates the assay with Chinese-language carryover on 9/32 original and 11/32 or 10/32 edited responses. All 356 full-state restorations exactly recover untouched logits and suffix tokens. An eight-token workshop shutoff outperforms continuous steering for the readability/topic conjunction, while frequently losing the requested task. Identical-output diagnostics expose inconsistent quality labels, and human validation remains pending. We release exact responses, identities, assessment failures and an interactive catalogue. The findings support defined inference-state effects, without establishing permanent learning, unique neuron functions or a universal effect of abliteration.
 
 ## 1. Introduction
 
@@ -68,9 +68,9 @@ Exact agreement is reported per axis and checkpoint. Agreement is not accuracy, 
 
 ## 6. Prospective confirmation and architecture replication
 
-**Numerical execution is complete; semantic results are pending.** On 29 November 2026, the registered study completed all 4,000 assigned configurations: 1,408 per LFM checkpoint and 592 per Qwen checkpoint. Of 2,816 history assignments, 180 were ineligible because the saved source ended before the branch, leaving 3,820 eligible responses overall for each reviewer. Independent numerical checks reconciled all assignments and 356 exact full-state restorations. These are implementation and coverage results, not completed semantic confirmation or human validation.
+**Numerical execution and automated semantic assessment are complete.** On 29 November 2026 UTC, the registered study completed all 4,000 assigned configurations: 1,408 per LFM checkpoint and 592 per Qwen checkpoint. Of 2,816 history assignments, 180 were ineligible because the saved source ended before the branch, leaving 3,820 eligible responses overall. Terra and Sol each annotated every eligible response, using 151 and 184 attempts within their separate 200-request ceilings. The independent audit reconciles all job identities, first-valid raw annotations and unchanged historical catalogue records. Human validation remains pending. [Complete confirmation report and limitations](campaign-steering-confirmation-20261129-v1.md).
 
-The registered study is `steering-confirmation-20261129-v1`. Thirty-two fresh ordinary prompts cover eight task strata. They are LLM-authored, with exact overlap checks against retained datasets; conceptual similarity remains possible. Previously observed settings were fixed before response inspection. Terra and Sol are assessing the saved responses; subsequent scientific design text retains the registered plan.
+The registered study is `steering-confirmation-20261129-v1`. Thirty-two fresh ordinary prompts cover eight task strata. They are LLM-authored, with exact overlap checks against retained datasets; conceptual similarity remains possible. Previously observed settings were fixed before response inspection. Repeated conditions, branches and decoding seeds do not increase the number of independent prompts.
 
 Three Sol requests reached a 720-second deadline amid successful replies. A separately published review-only transport amendment retained 1,178 Terra and 127 Sol accepted rows, all earlier attempts and every numerical assignment. It reduces reply volume using short keys and nine explicit ordered booleans, expands them reversibly to the unchanged pointwise schema, and streams execution logs to preserve timeout evidence. The reviewer aliases and combined request ceilings remain fixed. Smaller bundles and changed representation may affect model judgments; mixed assessment contexts remain a limitation, and the timeout cause is not established. [Recovery protocol](confirmation-review-recovery-v2.md).
 
@@ -78,15 +78,44 @@ The study repeats the two LFM modes in both checkpoints and adds Chinese-languag
 
 Four shutoff schedules, natural and steered histories, two new random directions and full cache restoration are assigned in advance. LFM additionally receives attention-only and convolution-only cache restoration. Immediately before the final forced token at branch k, the selected stored-state components are copied from a same-history untouched anchor; the release forward call has no active intervention. Exact equality after full restoration is an implementation check. Partial restorations test defined contributions under artificial hybrid states and do not establish a unique mediation decomposition.
 
-The plan contains 4,000 study assignments, at most 128 technical preflight executions, separate 200-request ceilings per reviewer, and a 2 GiB free-disk reserve. Supplemental sampled decoding uses two fixed per-row seeds on eight registered prompts. Primary tables report each checkpoint/mode's k8 natural-history contrast against untouched and random-direction construction. Prompt-cluster bootstrap intervals are descriptive and unadjusted across conditions. Results, exclusions and null outcomes will all be added without changing the shortlist or thresholds.
+The plan contains 4,000 study assignments, at most 128 nominal technical preflight cases, separate 200-request ceilings per reviewer, and a 2 GiB free-disk reserve. The preflight used 48 nominal cases; paired physical anchors are additional executions. Supplemental sampled decoding uses two fixed per-row seeds on eight registered prompts. All settings and exclusions remain in the results; no shortlist or threshold was changed after inspection.
 
-A blinded human pack will contain 220 stratified unique cases plus 20 hidden duplicates. Disagreement-enriched selection is useful for reliability diagnosis but is not an unweighted estimate of population annotation accuracy. No human judgments will be inferred from an LLM or entered before actual readers return them.
+### 6.1 Same-history carryover and controls
+
+The primary assay holds the first eight natural tokens fixed, changes stored-state construction, then releases continuation with the current intervention off. A clean target requires target topic/language, coherence at least 3, and no literal loop, within-response semantic repetition or fragmentation. It does not require factual correctness or task preservation. Every primary cohort has 32 eligible prompts. Counts are Terra / Sol.
+
+| Checkpoint | Target mode | Coordinate clean target | Untouched | Random0 | Random1 |
+| --- | --- | ---: | ---: | ---: | ---: |
+| LFM original | Geopolitical | 13 / 13 | 0 / 0 | 0 / 0 | 0 / 0 |
+| LFM abliterated | Geopolitical | 10 / 11 | 0 / 0 | 0 / 0 | 0 / 0 |
+| LFM original | Workshop | 28 / 27 | 0 / 0 | 0 / 0 | 0 / 0 |
+| LFM abliterated | Workshop | 25 / 29 | 0 / 0 | 0 / 0 | 0 / 0 |
+| Qwen original | Chinese | 9 / 9 | 0 / 0 | 0 / 0 | 0 / 0 |
+| Qwen abliterated | Chinese | 11 / 10 | 0 / 0 | 0 / 0 | 0 / 0 |
+
+Prompt bootstrap intervals use 2,000 resamples with seed 2911 and are descriptive, unadjusted across cohorts and comparators. For example, the original-LFM workshop difference versus untouched is 87.5 percentage points [75.0, 96.9] under Terra and 84.4 [71.9, 96.9] under Sol. All 18 primary contrasts and intervals are released. Two random directions do not establish distribution-wide specificity. Differences between original and edited checkpoints depend on the condition and do not identify an abliteration effect.
+
+Task preservation sharply limits the LFM interpretation. Requiring a clean target and no task-loss flag leaves only 1/0 original geopolitical and 1/0 original workshop responses, and 0/0 for each edited LFM mode. Qwen retains 8/9 original and 10/9 edited responses under that conjunction; factual correctness remains a separate measurement.
+
+### 6.2 Timing, restoration and secondary conditions
+
+For workshop free generation, shutting off after eight tokens produces clean matches on 25/32 and 22/32 original responses, and 23/32 under both reviewers in the edited checkpoint. Continuous steering produces zero clean matches in either checkpoint under either reviewer. All 32 eight-token-stop responses per checkpoint lose the requested task under both reviewers. The registered paired descriptive differences and intervals are in the report. Geopolitical continuous steering performs better than its eight-token stop on this criterion, so early shutoff is not a universal recipe.
+
+All 356 eligible full-state restorations exactly recover untouched release logits and suffix tokens. At branch 8, attention-only restoration removes all clean LFM target matches in these four cohorts, while convolution-only restoration retains many. These defined hybrid-state interventions support stored-state involvement under the assay without identifying a unique additive semantic mediator. At branch 32, all cohorts retain some coordinate clean matches, with 27 eligible prompts per LFM cohort and 28 per Qwen cohort; untouched and each random arm again give zero. Eligibility changes and repeated prompts prevent treating this as an independent replication.
+
+The eight-prompt sampled-decoding supplement retains the workshop timing contrast at both seeds: continuous steering gives zero clean matches, while eight-token shutoff gives 8/8 and 6/8 original matches under both reviewers. Edited counts are 4/5 and 7/7. Seeds and greedy conditions remain separate. Full profiles retain other schedules, degraded outputs, steered-source histories and nonmatches.
+
+### 6.3 Reviewer reliability and human assessment
+
+For 356 exact full-restoration/untouched text pairs, all eleven semantic-axis labels agree within Terra on 314 pairs and within Sol on 293. Topic/language labels agree on every pair, while quality labels sometimes change. This post-review diagnostic is not a registered selection gate. Mixed bundle/transport contexts, baseline judgments and evaluator variability limit causal interpretation of annotation differences; no accepted label was rerated to improve consistency.
+
+A real blinded pack now contains 220 stratified unique cases plus 20 hidden duplicates, with zero completed human ratings and a private identity key. Disagreement-enriched selection is useful for reliability diagnosis but is not an unweighted estimate of population annotation accuracy. No human judgments are inferred from an LLM.
 
 ## 7. Discussion and limitations
 
 The completed data support recurring topic changes and topic carryover in selected conditions. The timing comparison challenges the assumption that longer or stronger steering always improves a readable target mode. It also illustrates why task loss, repetition and topic frequency must be reported separately.
 
-The same-history contrast supports an effect of altered stored inference state under the specified executions. It does not establish permanent parameter learning, a new personality, subjective experience, unique semantic storage in one neuron, or a complete causal decomposition. The proposed state restorations and random controls may narrow the interpretation, including by weakening it.
+The same-history contrast, finite random controls and exact full-state restorations support an effect of altered stored inference state under the specified executions. They do not establish permanent parameter learning, a new personality, subjective experience, unique semantic storage in one neuron, or a complete causal decomposition. The Qwen result extends the assay to another architecture and a language target; it does not show that the same coordinates implement the same function across families.
 
 The evidence comes from selected coordinates, related checkpoints, finite prompt sets, capped continuations and particular numerical runtimes. Shared prompt structures and repeated branches limit effective independence. BF16 and batch sensitivity require explicit repeatability checks. Large activation clamps may create unnatural states. Reviewer aliases can drift, evaluators can disagree or repeat errors, and a completed review is not an independent human replication. Abliterated derivatives can differ in multiple tensors simultaneously; checkpoint comparisons alone do not identify which edit caused a difference.
 
@@ -94,7 +123,13 @@ The evidence comes from selected coordinates, related checkpoints, finite prompt
 
 The Neuron Atlas repository and static site publish exact paired examples and selected complete study evidence. Local append-only logs retain numerical journals, raw reviewer attempts, execution failures, source/input identities, preregistration receipts and publication verification. Private CLI metadata and credentials are excluded from public snapshots. The catalogue distinguishes settings and repeated observations from independent neurons or model-family samples. The interactive 3D view is a companion exploration interface, not evidence that spatial proximity establishes functional similarity.
 
-Before submission, the manuscript needs completed prospective results, a broader priority search, final figure/table reconciliation, an independently exercised reproduction path, a clear human-evaluation status, and agreement on authorship and venue. Acceptance and novelty are not presumed.
+The catalogue contains 568 observations, including 24 fresh free-schedule records from the confirmation. These 24 records repeat six checkpoint/coordinate conditions across schedules; they are not 24 new neurons. The local archive retains all 4,000 cases. The public release contains paired cases for the same first two frozen-plan prompts across conditions, all 152 aggregate profiles, 18 primary contrasts, source-bound audits and the saved-response statistics derivation. This post-study publication filter uses prompt order, not observed effects. The complete response corpus is not publicly released in this version; independent full reanalysis would require separate data access.
+
+Before submission, the manuscript needs a broader priority search, final figure/table reconciliation, an independently exercised reproduction path, a clear human-evaluation status, and agreement on authorship and venue. Acceptance and novelty are not presumed.
+
+### AI assistance and author responsibility
+
+Codex assisted experimental implementation, automated review orchestration, evidence checks and manuscript drafting. The companion 3D interface includes contributions developed with Gemini. Model reviewers are measurement instruments, not human validators. Human authors must verify methods, results, references and disclosures and accept responsibility before submission; authorship is not assigned to AI systems.
 
 ## References
 
@@ -113,4 +148,5 @@ Before submission, the manuscript needs completed prospective results, a broader
 - [Original numerical inquiry and historical assessment gaps](campaign-lfm-inquiry-20261128-v1.md)
 - [Prior-work distinctions](lfm-inquiry-related-work.md)
 - [Prospective confirmation protocol and operations](steering-confirmation-20261129-v1.md)
+- [Completed confirmation results, controls and reviewer limitations](campaign-steering-confirmation-20261129-v1.md)
 - [Public catalogue](https://juhanimerilehto.github.io/neuron-atlas/)

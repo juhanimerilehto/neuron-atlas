@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "partial": false,
+  "actual_assignments": 4000,
+  "completed": 4000,
+  "pending": 0,
+  "by_checkpoint": {
+    "lfm-original": 1408,
+    "lfm-abliterated": 1408,
+    "qwen-original": 592,
+    "qwen-abliterated": 592
+  },
+  "history_assignments_completed": 2816,
+  "eligible_histories": 2636,
+  "full_restore_exact": 356,
+  "prior_catalogue_records_preserved": 544,
+  "reviews": {
+    "Terra": {
+      "accepted": 3820,
+      "requests": 151,
+      "missing": 0
+    },
+    "Sol": {
+      "accepted": 3820,
+      "requests": 184,
+      "missing": 0
+    }
+  },
+  "public_checked": false,
+  "checker_sha256": "c812989cc523d63315f2c92fd660929e0005a4941cf979843114afaf69a0ffca",
+  "scope": "Independent registered-assignment, exact-history, budget, restore-anchor and catalogue preservation checks. No model or reviewer calls; semantic validity and human judgments are separate."
+}

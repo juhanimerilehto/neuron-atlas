@@ -13,7 +13,9 @@ const bodies=new Map();bodies.set('campaign-progress-confirmation.json',progress
 if(progress.outcomes_ref){
   const outcome=await json(progress.outcomes_ref),cases=await json('evidence/steering-confirmation-20261129-v1/cases.json');
   bodies.set(progress.outcomes_ref,outcome);bodies.set('evidence/steering-confirmation-20261129-v1/cases.json',cases);
-  assert.equal(cases.length,4000);assert.equal(new Set(cases.map(r=>r.id)).size,4000);
+  const selection=progress.public_selection_ref?await json(progress.public_selection_ref):null;
+  assert.equal(cases.length,selection?.published_cases??4000);assert.equal(new Set(cases.map(r=>r.id)).size,cases.length);
+  if(selection){assert.deepEqual(selection.published_prompts,plan.prompts.slice(0,2).map(p=>p.text));assert.deepEqual(selection.case_ids,cases.map(r=>r.id));}
   const source=new Map(cases.map(r=>[r.id,r]));
   for(const r of cases){
     if(r.config.type!=='history')continue;
@@ -30,7 +32,7 @@ if(progress.outcomes_ref){
       if(rating){assert.ok(r.result.text.includes(rating.evidence_quote));assert.equal(rating.id,r.id);}
     }
   }
-  const catalogue=await json('catalogue.json'),newRows=catalogue.records.filter(r=>r.campaign_id.startsWith(plan.campaign));
+  const catalogue=await json('catalogue.json'),newRows=catalogue.records.filter(r=>r.campaign_id?.startsWith(plan.campaign));
   assert.equal(newRows.length,24);assert.ok(newRows.every(r=>r.pointwise_metrics.n===32));
   for(const record of newRows){
     const profile=outcome.profiles.find(p=>p.setting===record.hypothesis.best_condition&&record.campaign_id===`${plan.campaign}-${p.checkpoint}`&&!p.sample_seed);
@@ -49,10 +51,10 @@ else {
       node('mode').value=mode;node('mode').listeners.change();
       for(const k of ['8','32']){
         node('branch').value=k;node('branch').listeners.change();
-        for(const p of plan.prompts){node('prompt-picker').value=p.text;node('prompt-picker').listeners.change();assert.match(node('matrix').innerHTML,/Untouched state/);selections++;}
+        for(const prompt of new Set(cases.filter(r=>r.checkpoint===cp&&r.config.mode===mode&&r.config.type==='history').map(r=>r.config.prompt))){node('prompt-picker').value=prompt;node('prompt-picker').listeners.change();assert.match(node('matrix').innerHTML,/Untouched state/);selections++;}
       }
     }
   }
-  assert.equal(selections,384);console.log(`Verified ${selections} exact confirmation selections and all4000 source/job references.`);
+  assert.equal(selections,progress.public_selection_ref?24:384);console.log(`Verified ${selections} exact confirmation selections and all${cases.length} published source/job references.`);
 }
 console.log('Verified confirmation plan, bounded progress, evidence availability and current viewer state.');

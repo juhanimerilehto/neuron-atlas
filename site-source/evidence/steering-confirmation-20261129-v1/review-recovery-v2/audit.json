@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "assessment_complete": true,
+  "total_assignments": 4000,
+  "eligible_responses": 3820,
+  "ineligible_assignments": 180,
+  "reviews": {
+    "Terra": {
+      "assigned": 3820,
+      "accepted": 3820,
+      "missing": 0,
+      "requests": 151,
+      "ceiling": 200,
+      "retained_accepted": 1178,
+      "new_accepted": 2642,
+      "max_presentations": 3
+    },
+    "Sol": {
+      "assigned": 3820,
+      "accepted": 3820,
+      "missing": 0,
+      "requests": 184,
+      "ceiling": 200,
+      "retained_accepted": 127,
+      "new_accepted": 3693,
+      "max_presentations": 3
+    }
+  },
+  "recovery_manifest_identity": "e5e718f44fe96979874ed11e1fb5e036babbad0981e1c6f8f1c3d7487de5c481",
+  "numerical_job_hashes_unchanged": true,
+  "new_numerical_jobs": 0,
+  "scope": "Combined raw request/response replay, reversible compact-schema expansion and original-v3 evidence validation; every prior valid annotation retained. Model judgments are not human ground truth."
+}

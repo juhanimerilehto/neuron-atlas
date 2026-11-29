@@ -276,7 +276,9 @@ try {
       }
       const detail = element('#detail').innerHTML;
       assert.match(detail, /data-pointwise-summary/);
-      assert.match(detail, /pointwise annotations under rubric v2/);
+      assert.match(detail, record.pointwise_metrics.criteria_kind === 'prospective_confirmation_v1'
+        ? /pointwise annotations under confirmation rubric v1 \(pointwise v2 plus Chinese\)/
+        : /pointwise annotations under rubric v2/);
       assert.ok(!detail.includes('null/4') && !detail.includes('undefined/4'));
       context.pointwiseId = record.id;
       assert.ok(!run('card(records.find(r=>r.id===pointwiseId))').includes('/4'));

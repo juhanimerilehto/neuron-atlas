@@ -65,7 +65,7 @@
     return studyLabels[id] || originalCampaignLabel(id);
   };
   const phaseName = phase => ({discovery: 'Discovery', validation: 'Validation',
-    locked_test: 'Held-out test', long: 'Longer continuation', replication: 'Further ordinary prompts', 'held_out-free': 'Held-out stop-time test', random_control: 'Matched random direction'})[phase] || phase;
+    locked_test: 'Held-out test', prospective_confirmation: 'Fresh-prompt confirmation', long: 'Longer continuation', replication: 'Further ordinary prompts', 'held_out-free': 'Held-out stop-time test', random_control: 'Matched random direction'})[phase] || phase;
   const readJson = async path => {
     const response = await fetch(path);
     if (!response.ok) throw Error('Evidence unavailable');

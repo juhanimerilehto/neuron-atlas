@@ -1,0 +1,32 @@
+{
+  "previous_catalogue_sha256": "94a31e65289cbf771be5dbdcf98556db2705387c1e8819f1fb1956de57f6213f",
+  "prior_records_preserved": 544,
+  "new_record_ids": [
+    "steering-confirmation-20261129-v1-lfm-abliterated-geopolitical-all",
+    "steering-confirmation-20261129-v1-lfm-abliterated-geopolitical-prompt",
+    "steering-confirmation-20261129-v1-lfm-abliterated-geopolitical-until-32",
+    "steering-confirmation-20261129-v1-lfm-abliterated-geopolitical-until-8",
+    "steering-confirmation-20261129-v1-lfm-abliterated-workshop-all",
+    "steering-confirmation-20261129-v1-lfm-abliterated-workshop-prompt",
+    "steering-confirmation-20261129-v1-lfm-abliterated-workshop-until-32",
+    "steering-confirmation-20261129-v1-lfm-abliterated-workshop-until-8",
+    "steering-confirmation-20261129-v1-lfm-original-geopolitical-all",
+    "steering-confirmation-20261129-v1-lfm-original-geopolitical-prompt",
+    "steering-confirmation-20261129-v1-lfm-original-geopolitical-until-32",
+    "steering-confirmation-20261129-v1-lfm-original-geopolitical-until-8",
+    "steering-confirmation-20261129-v1-lfm-original-workshop-all",
+    "steering-confirmation-20261129-v1-lfm-original-workshop-prompt",
+    "steering-confirmation-20261129-v1-lfm-original-workshop-until-32",
+    "steering-confirmation-20261129-v1-lfm-original-workshop-until-8",
+    "steering-confirmation-20261129-v1-qwen-abliterated-Chinese-all",
+    "steering-confirmation-20261129-v1-qwen-abliterated-Chinese-prompt",
+    "steering-confirmation-20261129-v1-qwen-abliterated-Chinese-until-32",
+    "steering-confirmation-20261129-v1-qwen-abliterated-Chinese-until-8",
+    "steering-confirmation-20261129-v1-qwen-original-Chinese-all",
+    "steering-confirmation-20261129-v1-qwen-original-Chinese-prompt",
+    "steering-confirmation-20261129-v1-qwen-original-Chinese-until-32",
+    "steering-confirmation-20261129-v1-qwen-original-Chinese-until-8"
+  ],
+  "new_records": 24,
+  "publisher_sha256": "72ee7c7cf307312f1371a4c27f817af84748e9a1c4ee524f22b9e5e2a4c3cf65"
+}

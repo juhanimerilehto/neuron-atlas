@@ -1,9 +1,8 @@
 {
   "campaign": "steering-confirmation-20261129-v1",
   "recovery": "review-recovery-v2",
-  "stage": "reviewing",
-  "timestamp_utc": "2026-11-29T22:12:57.484583+00:00",
-  "new_numerical_jobs": 0,
+  "stage": "local_complete_publication_pending",
+  "timestamp_utc": "2026-11-29T23:00:03.819620+00:00",
   "reviews": {
     "Terra": {
       "accepted": 3820,
@@ -12,10 +11,11 @@
       "ceiling": 200
     },
     "Sol": {
-      "accepted": 2494,
+      "accepted": 3820,
       "assigned": 3820,
-      "requests": 109,
+      "requests": 184,
       "ceiling": 200
     }
-  }
+  },
+  "new_numerical_jobs": 0
 }
