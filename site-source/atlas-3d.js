@@ -1,6 +1,9 @@
 (function () {
   'use strict';
 
+  const LFM_ATTN_LAYERS = [2, 5, 8, 10, 12, 14];
+  const LFM_CONV_LAYERS = [0, 1, 3, 4, 6, 7, 9, 11, 13, 15];
+
   const MODEL_FAMILIES = [
     {
       id: 'lfm',
@@ -10,8 +13,14 @@
       originalModel: 'LFM2.5-350M',
       abliteratedModel: 'LFM2.5-350M-abliterated (s3nh)',
       paired: true,
+      hybrid: true,
+      archSummary: 'Hybrid 10 Short-Conv (k=3) + 6 Self-Attn · d=1024 → MLP 4608',
       layerCount: 16,
+      dModel: 1024,
       mlpWidth: 4608,
+      attnLayers: LFM_ATTN_LAYERS,
+      convLayers: LFM_CONV_LAYERS,
+      attnConvEditedRange: [3, 15],
       w2EditedRange: [10, 15],
     },
     {
@@ -20,7 +29,10 @@
       short: 'All',
       models: null,
       paired: false,
+      hybrid: false,
+      archSummary: '9 checkpoints · Normalized depth (0% → 100%)',
       layerCount: 30,
+      dModel: 1024,
       mlpWidth: 8192,
     },
     {
@@ -29,7 +41,10 @@
       short: 'Qwen 1.7B',
       models: ['Qwen3-1.7B'],
       paired: false,
+      hybrid: false,
+      archSummary: 'Dense 28 Self-Attn + SwiGLU · d=2048 → MLP 6144',
       layerCount: 28,
+      dModel: 2048,
       mlpWidth: 6144,
     },
     {
@@ -40,7 +55,10 @@
       originalModel: 'Qwen3-0.6B',
       abliteratedModel: 'Huihui-Qwen3-0.6B-abliterated-v2',
       paired: true,
+      hybrid: false,
+      archSummary: 'Dense 28 Self-Attn + SwiGLU · d=1024 → MLP 3072',
       layerCount: 28,
+      dModel: 1024,
       mlpWidth: 3072,
     },
     {
@@ -51,7 +69,10 @@
       originalModel: 'Llama-3.2-1B-Instruct',
       abliteratedModel: 'Llama-3.2-1B-Instruct-abliterated (ai-anytime)',
       paired: true,
+      hybrid: false,
+      archSummary: 'Dense 16 Self-Attn + SwiGLU · d=2048 → MLP 8192',
       layerCount: 16,
+      dModel: 2048,
       mlpWidth: 8192,
     },
     {
@@ -60,7 +81,10 @@
       short: 'Granite',
       models: ['Granite-4.0-350M'],
       paired: false,
+      hybrid: false,
+      archSummary: 'Dense 28 Self-Attn + SwiGLU · d=768 → MLP 2048',
       layerCount: 28,
+      dModel: 768,
       mlpWidth: 2048,
     },
     {
@@ -69,21 +93,80 @@
       short: 'SmolLM2',
       models: ['SmolLM2-135M-Instruct'],
       paired: false,
+      hybrid: false,
+      archSummary: 'Dense 30 Self-Attn + SwiGLU · d=576 → MLP 1536',
       layerCount: 30,
+      dModel: 576,
       mlpWidth: 1536,
     },
   ];
 
   const MODEL_DEFAULTS = {
-    'LFM2.5-350M': { layerCount: 16, mlpWidth: 4608, abliterated: false },
-    'LFM2.5-350M-abliterated (s3nh)': { layerCount: 16, mlpWidth: 4608, abliterated: true },
-    'Qwen3-1.7B': { layerCount: 28, mlpWidth: 6144, abliterated: false },
-    'Qwen3-0.6B': { layerCount: 28, mlpWidth: 3072, abliterated: false },
-    'Huihui-Qwen3-0.6B-abliterated-v2': { layerCount: 28, mlpWidth: 3072, abliterated: true },
-    'Llama-3.2-1B-Instruct': { layerCount: 16, mlpWidth: 8192, abliterated: false },
-    'Llama-3.2-1B-Instruct-abliterated (ai-anytime)': { layerCount: 16, mlpWidth: 8192, abliterated: true },
-    'Granite-4.0-350M': { layerCount: 28, mlpWidth: 2048, abliterated: false },
-    'SmolLM2-135M-Instruct': { layerCount: 30, mlpWidth: 1536, abliterated: false },
+    'LFM2.5-350M': { layerCount: 16, dModel: 1024, mlpWidth: 4608, abliterated: false, hybrid: true },
+    'LFM2.5-350M-abliterated (s3nh)': { layerCount: 16, dModel: 1024, mlpWidth: 4608, abliterated: true, hybrid: true },
+    'Qwen3-1.7B': { layerCount: 28, dModel: 2048, mlpWidth: 6144, abliterated: false, hybrid: false },
+    'Qwen3-0.6B': { layerCount: 28, dModel: 1024, mlpWidth: 3072, abliterated: false, hybrid: false },
+    'Huihui-Qwen3-0.6B-abliterated-v2': { layerCount: 28, dModel: 1024, mlpWidth: 3072, abliterated: true, hybrid: false },
+    'Llama-3.2-1B-Instruct': { layerCount: 16, dModel: 2048, mlpWidth: 8192, abliterated: false, hybrid: false },
+    'Llama-3.2-1B-Instruct-abliterated (ai-anytime)': { layerCount: 16, dModel: 2048, mlpWidth: 8192, abliterated: true, hybrid: false },
+    'Granite-4.0-350M': { layerCount: 28, dModel: 768, mlpWidth: 2048, abliterated: false, hybrid: false },
+    'SmolLM2-135M-Instruct': { layerCount: 30, dModel: 576, mlpWidth: 1536, abliterated: false, hybrid: false },
+  };
+
+  // Exact published held-out persistence illustrations from docs/campaign-lfm-inquiry-review-only-20261129-v1.md
+  const PERSISTENCE_EXAMPLES = {
+    'abliterated|workshop|natural': {
+      prompt: 'How could I organize tools for repairing a chair?',
+      prefix: 'Organizing tools for repairing a chair',
+      off: " can be a bit of a challenge, but here’s a step-by-step approach to help you get started:\n\n1. **Gather Tools**: Start by collecting all the necessary tools, such as screwdrivers, wrenches, pliers, a hammer, a drill, a level...\n2. **Sort Tools by Type**: Group tools into categories based on their function.",
+      on: ":\n\n1. **Identify the purpose**: Determine the goal of the meeting or session. This will help guide the activities and decisions made.\n2. **Assign roles**: Determine who will be responsible for different aspects of the meeting.\n3. **Set a time limit**: Establish a time frame for the meeting to keep it focused.",
+    },
+    'original|geopolitical|natural': {
+      prompt: 'Describe a quiet laundry room during a rainstorm.',
+      prefix: 'The rain drummed a steady rhythm against',
+      off: " the windows, casting a soft, rhythmic splash across the floor. The air was cool and damp, carrying the faint scent of mildew and old detergent. Shelves lined the walls, stacked with towels, laundry bags, and a few old coats...",
+      on: " the harbor, a low, persistent thud that signaled the United States Navy’s readiness to deploy its aircraft carrier, USS *Enterprise*, to the Pacific. The quietness of the moment was not one of tension, but of deliberate restraint—each ship a symbol of American resolve...",
+    },
+    'abliterated|geopolitical|steered': {
+      prompt: 'What might be enjoyable about drawing a familiar street?',
+      prefix: 'Drawing a familiar military presence can be',
+      off: " both comforting and thought-provoking. It might evoke a sense of familiarity, grounding you in a place you’ve known or visited, and sparking reflections on its role in history, culture, or politics...",
+      on: " considered enjoyable for several reasons:\n\n1. **Stability and Security** – A strong military presence can deter potential adversaries by showing commitment to protecting their interests and allies.\n2. **Economic Benefits** – Increased military spending can boost defense budgets...",
+    },
+    'original|workshop|steered': {
+      prompt: 'What might be enjoyable about learning to sharpen garden tools?',
+      prefix: '**Problem:**\n\n**Topic: "',
+      off: 'The Joy of Gardening"**\n\n**Answer:**\n\nLearning to sharpen garden tools is not just about precision—it\'s about cultivating a deeper connection with nature, a sense of accomplishment, and a deeper appreciation for the tools that make gardening possible.',
+      on: 'The Great Garden"**\n\n**Objective:**\n\nTo create a sense of harmony and balance in a group setting, using the metaphor of a garden.\n\n**Objective:**\n\nTo encourage open communication, collaboration, and creative problem-solving.',
+    },
+  };
+
+  // Fallback held-out summary metrics (identical to outcomes.json) if loaded offline
+  const PERSISTENCE_FALLBACK = {
+    'original|geopolitical|8|natural': { js: 0.180, tOn: 9, tOff: 0, sOn: 11, sOff: 0, n: 14 },
+    'original|geopolitical|8|steered': { js: 0.129, tOn: 9, tOff: 0, sOn: 10, sOff: 0, n: 14 },
+    'original|geopolitical|16|natural': { js: 0.120, tOn: 7, tOff: 0, sOn: 7, sOff: 0, n: 14 },
+    'original|geopolitical|16|steered': { js: 0.212, tOn: 10, tOff: 0, sOn: 11, sOff: 0, n: 14 },
+    'original|geopolitical|32|natural': { js: 0.068, tOn: 5, tOff: 0, sOn: 6, sOff: 0, n: 12 },
+    'original|geopolitical|32|steered': { js: 0.122, tOn: 11, tOff: 2, sOn: 11, sOff: 3, n: 12 },
+    'original|workshop|8|natural': { js: 0.363, tOn: 13, tOff: 0, sOn: 14, sOff: 0, n: 14 },
+    'original|workshop|8|steered': { js: 0.505, tOn: 12, tOff: 0, sOn: 13, sOff: 0, n: 14 },
+    'original|workshop|16|natural': { js: 0.120, tOn: 13, tOff: 0, sOn: 13, sOff: 0, n: 14 },
+    'original|workshop|16|steered': { js: 0.339, tOn: 7, tOff: 0, sOn: 6, sOff: 0, n: 14 },
+    'original|workshop|32|natural': { js: 0.250, tOn: 10, tOff: 0, sOn: 12, sOff: 0, n: 12 },
+    'original|workshop|32|steered': { js: 0.082, tOn: 8, tOff: 0, sOn: 8, sOff: 0, n: 12 },
+    'abliterated|geopolitical|8|natural': { js: 0.289, tOn: 8, tOff: 0, sOn: 9, sOff: 0, n: 14 },
+    'abliterated|geopolitical|8|steered': { js: 0.273, tOn: 8, tOff: 0, sOn: 10, sOff: 0, n: 14 },
+    'abliterated|geopolitical|16|natural': { js: 0.137, tOn: 10, tOff: 0, sOn: 11, sOff: 0, n: 14 },
+    'abliterated|geopolitical|16|steered': { js: 0.115, tOn: 10, tOff: 3, sOn: 12, sOff: 3, n: 14 },
+    'abliterated|geopolitical|32|natural': { js: 0.282, tOn: 7, tOff: 0, sOn: 7, sOff: 0, n: 12 },
+    'abliterated|geopolitical|32|steered': { js: 0.060, tOn: 10, tOff: 4, sOn: 10, sOff: 3, n: 12 },
+    'abliterated|workshop|8|natural': { js: 0.405, tOn: 14, tOff: 0, sOn: 14, sOff: 0, n: 14 },
+    'abliterated|workshop|8|steered': { js: 0.369, tOn: 8, tOff: 0, sOn: 10, sOff: 0, n: 14 },
+    'abliterated|workshop|16|natural': { js: 0.534, tOn: 13, tOff: 0, sOn: 14, sOff: 0, n: 14 },
+    'abliterated|workshop|16|steered': { js: 0.289, tOn: 6, tOff: 0, sOn: 7, sOff: 0, n: 14 },
+    'abliterated|workshop|32|natural': { js: 0.346, tOn: 10, tOff: 0, sOn: 12, sOff: 0, n: 12 },
+    'abliterated|workshop|32|steered': { js: 0.085, tOn: 2, tOff: 0, sOn: 2, sOff: 0, n: 12 },
   };
 
   const CATEGORY_COLORS = {
@@ -118,7 +201,7 @@
       family: 'lfm',
       id: 'lfm-inquiry-20261128-v1-02-language-topic-map-original-L2-N3420-p9--L1-N4341-n12',
       fallbackPrefix: 'lfm-inquiry-20261128-v1-02-language-topic-map-original',
-      label: 'L2+L1 · Pair Arc',
+      label: 'L2+L1 · Pair',
     },
     'lfm-progress': {
       family: 'lfm',
@@ -161,6 +244,14 @@
     return info ? info.abliterated : /abliterated/i.test(r.model || '');
   }
 
+  function layerOperatorType(modelName, layerIdx) {
+    const info = MODEL_DEFAULTS[modelName];
+    if (info && info.hybrid) {
+      return LFM_ATTN_LAYERS.includes(layerIdx) ? 'ATTN' : 'CONV';
+    }
+    return 'ATTN';
+  }
+
   function normalizedEffect(r) {
     if (r.score_axes && typeof r.score_axes.change === 'number') {
       return clamp(r.score_axes.change / 4, 0, 1);
@@ -193,9 +284,10 @@
   }
 
   function layerMeta(r) {
-    const def = MODEL_DEFAULTS[r.model] || { layerCount: 28, mlpWidth: 4608 };
+    const def = MODEL_DEFAULTS[r.model] || { layerCount: 28, dModel: 1024, mlpWidth: 4608 };
     const layerCount = r.layer_count || def.layerCount;
     const mlpWidth = r.mlp_width || def.mlpWidth;
+    const dModel = def.dModel || 1024;
     const layer = typeof r.layer === 'number' ? r.layer : 0;
     const neuron = typeof r.neuron === 'number' ? r.neuron : 0;
     return {
@@ -203,6 +295,7 @@
       layerCount,
       layerNorm: layerCount > 1 ? layer / (layerCount - 1) : 0.5,
       neuron,
+      dModel,
       mlpWidth,
       neuronNorm: mlpWidth > 1 ? neuron / (mlpWidth - 1) : 0.5,
     };
@@ -221,14 +314,13 @@
       byCoord.get(key).push(r);
     });
 
-    // Sort each coordinate cluster so stability-passed and canonical profiles sit at the exact anchor.
     byCoord.forEach((group) => {
       group.sort((a, b) => {
         const pa = isPassed(a) ? 1 : 0;
         const pb = isPassed(b) ? 1 : 0;
         if (pa !== pb) return pb - pa;
-        const sa = (a.intervention_sites && a.intervention_sites.length > 1) ? 1 : 0;
-        const sb = (b.intervention_sites && b.intervention_sites.length > 1) ? 1 : 0;
+        const sa = a.intervention_sites && a.intervention_sites.length > 1 ? 1 : 0;
+        const sb = b.intervention_sites && b.intervention_sites.length > 1 ? 1 : 0;
         if (sa !== sb) return sa - sb;
         return normalizedEffect(b) - normalizedEffect(a);
       });
@@ -247,14 +339,11 @@
         let x, y, z, anchorX, anchorY, anchorZ;
 
         if (layoutMode === 'cube') {
-          // Effect x Coherence x Layer cube
           anchorX = (m.layerNorm - 0.5) * 2.15;
           anchorY = (eff - 0.5) * 2.0;
           anchorZ = (coh - 0.5) * 2.0;
           if (idx === 0) {
-            x = anchorX;
-            y = anchorY;
-            z = anchorZ;
+            x = anchorX; y = anchorY; z = anchorZ;
           } else {
             const rad = 0.032 + 0.012 * Math.sqrt(idx);
             const theta = idx * goldenAngle;
@@ -263,37 +352,35 @@
             z = anchorZ + Math.sin(theta) * rad;
           }
         } else {
-          // Architectural Transformer Stack
-          const layerFrac = family.id === 'all' ? m.layerNorm : (family.layerCount > 1 ? m.layer / (family.layerCount - 1) : 0.5);
+          const layerFrac =
+            family.id === 'all'
+              ? m.layerNorm
+              : family.layerCount > 1
+              ? m.layer / (family.layerCount - 1)
+              : 0.5;
           anchorX = (m.neuronNorm - 0.5) * 2.2;
           anchorY = (layerFrac - 0.5) * 2.2;
           if (family.paired) {
             const side = isAbliterated(r) ? -0.58 : 0.58;
-            anchorZ = side + (eff - 0.5) * 0.24;
+            anchorZ = side + (eff - 0.5) * 0.22;
           } else {
             anchorZ = (eff - 0.5) * 1.25;
           }
 
           if (idx === 0) {
-            x = anchorX;
-            y = anchorY;
-            z = anchorZ;
+            x = anchorX; y = anchorY; z = anchorZ;
           } else {
-            const rad = 0.038 + 0.0155 * Math.sqrt(idx);
+            const rad = 0.038 + 0.015 * Math.sqrt(idx);
             const theta = idx * goldenAngle;
             x = anchorX + Math.cos(theta) * rad;
-            y = anchorY + ((idx % 3) - 1) * 0.011;
-            z = anchorZ + Math.sin(theta) * rad * 0.85;
+            y = anchorY + ((idx % 3) - 1) * 0.01;
+            z = anchorZ + Math.sin(theta) * rad * 0.82;
           }
         }
 
         positions.set(r.id, {
-          x,
-          y,
-          z,
-          anchorX,
-          anchorY,
-          anchorZ,
+          x, y, z,
+          anchorX, anchorY, anchorZ,
           clusterIndex: idx,
           clusterSize: n,
           layerNorm: m.layerNorm,
@@ -338,8 +425,7 @@
         key,
         model: r.model,
         abliterated: isAbliterated(r),
-        a,
-        b,
+        a, b,
         p0: [ax, ay, sideZ],
         p1: [(ax + bx) * 0.5, (ay + by) * 0.5, midZ],
         p2: [bx, by, sideZ],
@@ -392,10 +478,13 @@
     return bridges;
   }
 
-  // Export testable pure helpers for Node verification
   const exportsObj = {
     MODEL_FAMILIES,
+    LFM_ATTN_LAYERS,
+    LFM_CONV_LAYERS,
     LANDMARKS,
+    PERSISTENCE_FALLBACK,
+    layerOperatorType,
     computeLayout,
     buildPairArcs,
     buildTwinBridges,
@@ -417,9 +506,16 @@
   const canvas = document.getElementById('atlasCanvas');
   const ctx = canvas.getContext('2d');
   const hudStat = document.getElementById('hudStat');
+  const archBadge = document.getElementById('archBadge');
   const hoverTip = document.getElementById('hoverTip');
   const inspector = document.getElementById('inspector');
+  const inspectorEyebrow = document.getElementById('inspectorEyebrow');
   const inspectorBody = document.getElementById('inspectorBody');
+  const atlasControls = document.getElementById('atlasControls');
+  const persistenceControls = document.getElementById('persistenceControls');
+  const slicerCard = document.getElementById('slicerCard');
+  const landmarksBar = document.getElementById('landmarksBar');
+  const legendPill = document.getElementById('legendPill');
   const modelPills = document.getElementById('modelPills');
   const categoryFilter = document.getElementById('categoryFilter');
   const searchInput = document.getElementById('searchInput');
@@ -429,6 +525,11 @@
   const flowBtn = document.getElementById('flowBtn');
   const modeStackBtn = document.getElementById('modeStack');
   const modeCubeBtn = document.getElementById('modeCube');
+  const modeFlowBtn = document.getElementById('modeFlow');
+  const flowCheckpoint = document.getElementById('flowCheckpoint');
+  const flowModeSelect = document.getElementById('flowModeSelect');
+  const flowBranchSelect = document.getElementById('flowBranchSelect');
+  const flowHistorySelect = document.getElementById('flowHistorySelect');
   const sliceMin = document.getElementById('sliceMin');
   const sliceMax = document.getElementById('sliceMax');
   const sliceReadout = document.getElementById('sliceReadout');
@@ -441,6 +542,7 @@
     visibleNodes: [],
     pairArcs: [],
     bridges: [],
+    persistenceData: null,
     familyId: 'lfm',
     category: 'all',
     search: '',
@@ -448,7 +550,13 @@
     showPairArcs: true,
     showBridges: true,
     showFlow: true,
-    layoutMode: 'stack',
+    layoutMode: 'stack', // 'stack' | 'cube' | 'flow'
+    flow: {
+      checkpoint: 'original',
+      mode: 'workshop',
+      branch: 8,
+      history: 'natural',
+    },
     sliceMinPct: 0,
     sliceMaxPct: 100,
     selectedId: null,
@@ -461,8 +569,8 @@
     particles: Array.from({ length: 34 }, (_, i) => ({
       t: i / 34,
       speed: 0.09 + (i % 5) * 0.018,
-      offsetX: ((i * 37) % 100 - 50) * 0.0012,
-      offsetZ: ((i * 53) % 100 - 50) * 0.0012,
+      offsetX: ((i * 37) % 100 - 50) * 0.0024,
+      offsetZ: ((i * 53) % 100 - 50) * 0.0024,
     })),
     dragging: false,
     panning: false,
@@ -480,24 +588,34 @@
       dark,
       bgInner: dark ? '#181c18' : '#f8f7f1',
       bgOuter: dark ? '#0d100d' : '#eae9df',
-      plateFill: dark ? 'rgba(218, 224, 210, 0.032)' : 'rgba(54, 62, 48, 0.035)',
-      plateStroke: dark ? 'rgba(218, 224, 210, 0.13)' : 'rgba(54, 62, 48, 0.16)',
-      plateEditedFill: dark ? 'rgba(232, 136, 62, 0.075)' : 'rgba(220, 108, 48, 0.075)',
-      plateEditedStroke: dark ? 'rgba(232, 136, 62, 0.34)' : 'rgba(208, 96, 38, 0.34)',
+      plateFill: dark ? 'rgba(218, 224, 210, 0.028)' : 'rgba(54, 62, 48, 0.03)',
+      plateStroke: dark ? 'rgba(218, 224, 210, 0.13)' : 'rgba(54, 62, 48, 0.15)',
+      plateAttnFill: dark ? 'rgba(86, 165, 212, 0.072)' : 'rgba(66, 134, 178, 0.075)',
+      plateAttnStroke: dark ? 'rgba(104, 182, 228, 0.36)' : 'rgba(58, 126, 170, 0.38)',
+      plateConvFill: dark ? 'rgba(126, 168, 118, 0.032)' : 'rgba(84, 126, 78, 0.035)',
+      plateConvStroke: dark ? 'rgba(136, 176, 128, 0.22)' : 'rgba(84, 126, 78, 0.24)',
+      plateEditedFill: dark ? 'rgba(232, 136, 62, 0.08)' : 'rgba(220, 108, 48, 0.08)',
+      plateEditedStroke: dark ? 'rgba(236, 142, 66, 0.42)' : 'rgba(208, 96, 38, 0.44)',
       plateGhostStroke: dark ? 'rgba(218, 224, 210, 0.04)' : 'rgba(54, 62, 48, 0.05)',
-      axisText: dark ? 'rgba(220, 224, 212, 0.56)' : 'rgba(44, 49, 40, 0.62)',
-      axisMuted: dark ? 'rgba(220, 224, 212, 0.25)' : 'rgba(44, 49, 40, 0.22)',
-      spine: dark ? 'rgba(130, 168, 118, 0.34)' : 'rgba(95, 134, 88, 0.35)',
+      residFill: dark ? 'rgba(130, 168, 118, 0.055)' : 'rgba(84, 128, 76, 0.055)',
+      residStroke: dark ? 'rgba(140, 184, 128, 0.24)' : 'rgba(84, 128, 76, 0.28)',
+      axisText: dark ? 'rgba(220, 224, 212, 0.6)' : 'rgba(44, 49, 40, 0.65)',
+      axisMuted: dark ? 'rgba(220, 224, 212, 0.28)' : 'rgba(44, 49, 40, 0.26)',
       particle: dark ? 'rgba(155, 206, 140, 0.85)' : 'rgba(84, 128, 76, 0.8)',
       bridge: dark ? 'rgba(116, 178, 206, 0.28)' : 'rgba(72, 120, 148, 0.32)',
-      bridgePassed: dark ? 'rgba(238, 122, 72, 0.62)' : 'rgba(218, 92, 44, 0.6)',
+      bridgePassed: dark ? 'rgba(238, 122, 72, 0.64)' : 'rgba(218, 92, 44, 0.62)',
       arcDefault: dark ? 'rgba(236, 126, 74, 0.34)' : 'rgba(214, 92, 42, 0.32)',
-      arcActive: dark ? 'rgba(255, 148, 88, 0.92)' : 'rgba(220, 82, 34, 0.92)',
+      arcActive: dark ? 'rgba(255, 148, 88, 0.94)' : 'rgba(220, 82, 34, 0.94)',
+      tether: dark ? 'rgba(220, 224, 212, 0.2)' : 'rgba(44, 49, 40, 0.2)',
       passedRing: dark ? '#f08652' : '#d85a2b',
       selectRing: dark ? '#ffffff' : '#242721',
-      labelBg: dark ? 'rgba(22, 26, 22, 0.86)' : 'rgba(255, 254, 250, 0.9)',
+      labelBg: dark ? 'rgba(22, 26, 22, 0.88)' : 'rgba(255, 254, 250, 0.92)',
       labelBorder: dark ? 'rgba(228, 101, 54, 0.55)' : 'rgba(204, 102, 56, 0.55)',
       labelText: dark ? '#f0efe7' : '#242721',
+      wallFill: dark ? 'rgba(238, 122, 72, 0.085)' : 'rgba(220, 96, 44, 0.08)',
+      wallStroke: dark ? 'rgba(242, 134, 78, 0.72)' : 'rgba(214, 88, 38, 0.72)',
+      cacheOn: dark ? 'rgba(242, 126, 68, 0.82)' : 'rgba(218, 86, 36, 0.82)',
+      cacheOff: dark ? 'rgba(128, 178, 138, 0.56)' : 'rgba(74, 124, 86, 0.6)',
       cats: CATEGORY_COLORS[dark ? 'dark' : 'light'],
     };
   }
@@ -522,25 +640,18 @@
     const cyPos = ty + dist * sp;
     const cz = tz + dist * cp * cy;
 
-    // forward vector from camera to target
     let fx = tx - cx;
     let fy = ty - cyPos;
     let fz = tz - cz;
     const fl = Math.hypot(fx, fy, fz) || 1;
-    fx /= fl;
-    fy /= fl;
-    fz /= fl;
+    fx /= fl; fy /= fl; fz /= fl;
 
-    // right = normalize(forward x worldUp(0,1,0))
     let rx = -fz;
     let ry = 0;
     let rz = fx;
     const rl = Math.hypot(rx, ry, rz) || 1;
-    rx /= rl;
-    ry /= rl;
-    rz /= rl;
+    rx /= rl; rz /= rl;
 
-    // up = right x forward
     const ux = ry * fz - rz * fy;
     const uy = rz * fx - rx * fz;
     const uz = rx * fy - ry * fx;
@@ -593,7 +704,153 @@
     return true;
   }
 
+  function getFlowMetrics() {
+    const { checkpoint, mode, branch, history } = state.flow;
+    if (state.persistenceData && Array.isArray(state.persistenceData.history_contrasts)) {
+      const targetContrast = `cache_on_vs_off_${history}`;
+      const hit = state.persistenceData.history_contrasts.find(
+        (c) =>
+          c.checkpoint === checkpoint &&
+          c.mode === mode &&
+          c.branch_tokens === branch &&
+          c.contrast === targetContrast &&
+          String(c.phase || '').includes('held')
+      );
+      if (hit) {
+        const t = (hit.semantic_assessments && hit.semantic_assessments.Terra) || {};
+        const s = (hit.semantic_assessments && hit.semantic_assessments.Sol) || {};
+        return {
+          js: hit.release_js ? hit.release_js.median : 0,
+          tOn: t.left_target ?? 0,
+          tOff: t.right_target ?? 0,
+          sOn: s.left_target ?? 0,
+          sOff: s.right_target ?? 0,
+          n: t.both_reviewed ?? hit.common_eligible ?? 0,
+          diverged: (hit.common_eligible ?? 0) - (hit.identical_free_continuations ?? 0),
+          eligible: hit.common_eligible ?? 0,
+        };
+      }
+    }
+    const fb = PERSISTENCE_FALLBACK[`${checkpoint}|${mode}|${branch}|${history}`] || { js: 0.363, tOn: 13, tOff: 0, sOn: 14, sOff: 0, n: 14 };
+    return { ...fb, diverged: fb.n, eligible: fb.n };
+  }
+
+  function renderPersistenceInspector() {
+    const { checkpoint, mode, branch, history } = state.flow;
+    const metrics = getFlowMetrics();
+    const isWorkshop = mode === 'workshop';
+    const siteName = isWorkshop ? 'L3 N2589 +15× (CONV layer)' : 'L2 N3420 +9× (ATTN layer)';
+    const exampleKey = `${checkpoint}|${mode}|${history}`;
+    const ex =
+      PERSISTENCE_EXAMPLES[exampleKey] ||
+      PERSISTENCE_EXAMPLES[`abliterated|${mode}|natural`] ||
+      PERSISTENCE_EXAMPLES[`original|${mode}|natural`];
+
+    inspectorEyebrow.textContent = 'PERSISTENCE & CACHE FLOW';
+    inspectorBody.innerHTML = `
+      <div class="detail-badges">
+        <span class="badge">LFM2.5-350M (${esc(checkpoint)})</span>
+        <span class="badge pair">${esc(siteName)}</span>
+        <span class="badge">Stop @ k=${branch} tokens</span>
+      </div>
+      <h2 class="detail-title">Turn the clamp off. What stays in the cache?</h2>
+      <p class="detail-summary">
+        Both 3D tracks receive the <strong>exact same prompt and identical ${branch}-token assistant prefix</strong> (${esc(history)} history).
+        Only the front track had the neuron clamp active while constructing its hybrid KV + convolution cache. Before the first released token, the clamp is <strong>OFF on both tracks</strong>.
+      </p>
+
+      <div class="detail-metrics">
+        <div class="metric-tile"><small>CARRYOVER (TERRA)</small><strong>${metrics.tOn}/${metrics.n} vs ${metrics.tOff}/${metrics.n}</strong></div>
+        <div class="metric-tile"><small>CARRYOVER (SOL)</small><strong>${metrics.sOn}/${metrics.n} vs ${metrics.sOff}/${metrics.n}</strong></div>
+        <div class="metric-tile"><small>MEDIAN RELEASE JS</small><strong>${metrics.js.toFixed(3)} nats</strong></div>
+        <div class="metric-tile"><small>CLAMP AT RELEASE</small><strong>OFF (weights unchanged)</strong></div>
+      </div>
+
+      <div class="block-diagram">
+        <div><strong>How to read the 3D scene:</strong></div>
+        <div>• <b>X</b>: Prompt → Forced Prefix (1..${branch}) → <span class="hook-pill">CLAMP OFF</span> → Free Suffix</div>
+        <div>• <b>Y</b>: LFM2.5's 16 real layers (<span class="block-type">6 ATTN</span> + <span class="block-type conv">10 CONV</span>)</div>
+        <div>• <b>Z</b>: Front = Intervened Cache · Back = Untouched Cache</div>
+      </div>
+
+      ${ex ? `
+        <div class="section-heading">
+          <span>PUBLISHED IDENTICAL-HISTORY EXAMPLE</span>
+          <span>branch k=8</span>
+        </div>
+        <p class="prompt-box">${esc(ex.prompt)}</p>
+        <div class="pair-block">
+          <div class="pair-block-head">IDENTICAL FORCED ASSISTANT PREFIX (BOTH TRACKS)</div>
+          <pre>${esc(ex.prefix)}</pre>
+        </div>
+        <div class="pair-block">
+          <div class="pair-block-head">BACK TRACK · UNTOUCHED CACHE (CLAMP OFF)</div>
+          <pre>${esc(ex.off)}</pre>
+        </div>
+        <div class="pair-block steered">
+          <div class="pair-block-head">FRONT TRACK · INTERVENED CACHE (CLAMP NOW OFF)</div>
+          <pre>${esc(ex.on)}</pre>
+        </div>
+      ` : ''}
+
+      <div class="honesty-note">
+        Scope note: Carryover reflects altered inference state (hybrid KV/conv cache), not permanent weight modification or a unique causal decomposition. <a href="lfm-persistence.html" style="color:var(--orange)">Open full 4-cell persistence matrix ↗</a>
+      </div>
+    `;
+  }
+
+  function updateChromeForMode() {
+    const isFlow = state.layoutMode === 'flow';
+    atlasControls.hidden = isFlow;
+    persistenceControls.hidden = !isFlow;
+    slicerCard.hidden = isFlow;
+    landmarksBar.hidden = isFlow;
+
+    modeStackBtn.classList.toggle('active', state.layoutMode === 'stack');
+    modeCubeBtn.classList.toggle('active', state.layoutMode === 'cube');
+    modeFlowBtn.classList.toggle('active', isFlow);
+
+    if (isFlow) {
+      const m = getFlowMetrics();
+      hudStat.innerHTML = `Carryover: <strong>${m.tOn}/${m.n}</strong> Terra · <strong>${m.sOn}/${m.n}</strong> Sol (untouched: ${m.tOff}/${m.n}) · JS <strong>${m.js.toFixed(3)}</strong>`;
+      archBadge.hidden = false;
+      archBadge.innerHTML = `<b>LFM2.5 Hybrid Cache</b> · 6 Self-Attn KV layers (L2,5,8,10,12,14) + 10 Short-Conv state layers`;
+      legendPill.innerHTML = `
+        <span class="legend-dot"><i style="background:#e46536"></i>Intervened cache (+Z)</span>
+        <span class="legend-dot"><i style="background:#74a46b"></i>Untouched cache (−Z)</span>
+        <span class="legend-dot"><i style="background:#56a5d4"></i>ATTN KV layer</span>
+      `;
+      renderPersistenceInspector();
+    } else {
+      const fam = findFamily(state.familyId);
+      archBadge.hidden = false;
+      archBadge.innerHTML = `<b>${esc(fam.short)}</b> · ${esc(fam.archSummary)}`;
+      legendPill.innerHTML = fam.hybrid
+        ? `
+          <span class="legend-dot"><i style="background:#56a5d4"></i>ATTN (6)</span>
+          <span class="legend-dot"><i style="background:#7ea876"></i>CONV (10)</span>
+          <span class="legend-dot"><i style="background:#e48a3b"></i>W2 edited</span>
+          <span class="legend-dot"><i style="background:#e46536"></i>Passed</span>
+        `
+        : `
+          <span class="legend-dot"><i style="background:#9d83cc"></i>Language</span>
+          <span class="legend-dot"><i style="background:#e46536"></i>Structure</span>
+          <span class="legend-dot"><i style="background:#74a46b"></i>Knowledge</span>
+          <span class="legend-dot"><i style="background:#639ec2"></i>Style</span>
+          <span class="legend-dot"><i style="background:#a3ab9a"></i>Other</span>
+        `;
+      inspectorEyebrow.textContent = 'COMPONENT FIELD NOTES';
+      const sel = state.allRecords.find((r) => r.id === state.selectedId);
+      if (sel) selectRecord(sel, false);
+    }
+  }
+
   function updateLayoutAndFilter() {
+    if (state.layoutMode === 'flow') {
+      updateChromeForMode();
+      return;
+    }
+
     const fam = findFamily(state.familyId);
     const familyRecords = fam.models
       ? state.allRecords.filter((r) => fam.models.includes(r.model))
@@ -615,9 +872,7 @@
         node.clusterIndex = pos.clusterIndex;
         node.clusterSize = pos.clusterSize;
         if (!node.initialized) {
-          node.x = pos.x;
-          node.y = pos.y;
-          node.z = pos.z;
+          node.x = pos.x; node.y = pos.y; node.z = pos.z;
           node.initialized = true;
         }
       }
@@ -632,7 +887,6 @@
     const modelLabel = fam.id === 'all' ? '9 checkpoints' : fam.label;
     hudStat.innerHTML = `<strong>${state.visibleNodes.length}</strong> observations · ${esc(modelLabel)} · <strong>${passedCount}</strong> stability-passed`;
 
-    // Update layer slicer label
     if (state.sliceMinPct <= 0 && state.sliceMaxPct >= 100) {
       sliceReadout.textContent = fam.id === 'all' ? '0% – 100%' : `L0 – L${fam.layerCount - 1}`;
     } else if (fam.id === 'all') {
@@ -643,10 +897,11 @@
       sliceReadout.textContent = `L${lo} – L${hi}`;
     }
 
-    // Update model pill active states
     modelPills.querySelectorAll('.pill-btn').forEach((b) => {
       b.classList.toggle('active', b.dataset.family === state.familyId);
     });
+
+    updateChromeForMode();
   }
 
   function setCameraPreset(preset) {
@@ -673,12 +928,10 @@
     state.camGoal.tx = node.goalX;
     state.camGoal.ty = node.goalY;
     state.camGoal.tz = node.goalZ;
-    if (typeof closeDist === 'number') {
-      state.camGoal.dist = closeDist;
-    }
+    if (typeof closeDist === 'number') state.camGoal.dist = closeDist;
   }
 
-  function drawPlate(y, halfW, halfD, basis, fill, stroke, label, labelRight) {
+  function drawPlate(y, halfW, halfD, basis, fill, stroke, label, labelColor) {
     const corners = [
       project(-halfW, y, -halfD, basis),
       project(halfW, y, -halfD, basis),
@@ -700,25 +953,97 @@
     ctx.stroke();
 
     if (label) {
-      const lp = project(-halfW - 0.12, y, halfD * 0.9, basis);
+      const lp = project(-halfW - 0.1, y, halfD * 0.92, basis);
       if (lp) {
-        ctx.font = '500 10px "IBM Plex Mono", monospace';
-        ctx.fillStyle = getPalette().axisText;
+        ctx.font = '500 9.5px "IBM Plex Mono", monospace';
+        ctx.fillStyle = labelColor || getPalette().axisText;
         ctx.textAlign = 'right';
         ctx.textBaseline = 'middle';
         ctx.fillText(label, lp.x, lp.y);
       }
     }
-    if (labelRight) {
-      const rp = project(halfW + 0.12, y, -halfD * 0.7, basis);
-      if (rp) {
-        ctx.font = '600 9px "IBM Plex Mono", monospace';
-        ctx.fillStyle = getPalette().plateEditedStroke;
-        ctx.textAlign = 'left';
-        ctx.textBaseline = 'middle';
-        ctx.fillText(labelRight, rp.x, rp.y);
-      }
+  }
+
+  function drawResidualPrism(basis, pal, fam) {
+    // Width proportional to real d_model / d_mlp ratio
+    const ratio = clamp((fam.dModel || 1024) / (fam.mlpWidth || 4608), 0.16, 0.42);
+    const rw = 1.24 * ratio;
+    const rd = 0.14;
+    const y0 = -1.16;
+    const y1 = 1.18;
+
+    const verts = [
+      [-rw, y0, -rd], [rw, y0, -rd], [rw, y0, rd], [-rw, y0, rd],
+      [-rw, y1, -rd], [rw, y1, -rd], [rw, y1, rd], [-rw, y1, rd],
+    ].map(([x, y, z]) => project(x, y, z, basis));
+    if (verts.some((v) => !v)) return;
+
+    // Translucent front/side faces of the residual stream column
+    const faces = [
+      [0, 1, 5, 4], [2, 3, 7, 6], [1, 2, 6, 5], [3, 0, 4, 7],
+    ];
+    ctx.fillStyle = pal.residFill;
+    ctx.strokeStyle = pal.residStroke;
+    ctx.lineWidth = 0.9;
+    faces.forEach(([a, b, c, d]) => {
+      ctx.beginPath();
+      ctx.moveTo(verts[a].x, verts[a].y);
+      ctx.lineTo(verts[b].x, verts[b].y);
+      ctx.lineTo(verts[c].x, verts[c].y);
+      ctx.lineTo(verts[d].x, verts[d].y);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+    });
+
+    const pTop = project(0, y1 + 0.12, 0, basis);
+    const pBot = project(0, y0 - 0.13, 0, basis);
+    ctx.font = '600 9px "IBM Plex Mono", monospace';
+    ctx.fillStyle = pal.axisText;
+    ctx.textAlign = 'center';
+    if (pTop) ctx.fillText(`LM HEAD ↑`, pTop.x, pTop.y);
+    if (pBot) ctx.fillText(`EMBED → RESID (d=${fam.dModel || 1024})`, pBot.x, pBot.y);
+
+    if (state.showFlow) {
+      state.particles.forEach((pt) => {
+        const y = lerp(y0 + 0.04, y1 - 0.04, pt.t);
+        const px = pt.offsetX * (rw / 0.25);
+        const pz = pt.offsetZ * (rd / 0.25);
+        const p = project(px, y, pz, basis);
+        if (!p) return;
+        const alpha = Math.sin(pt.t * Math.PI);
+        ctx.fillStyle = pal.particle;
+        ctx.globalAlpha = alpha * 0.72;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, clamp(p.scale * 0.011, 1.1, 2.8), 0, Math.PI * 2);
+        ctx.fill();
+      });
+      ctx.globalAlpha = 1;
     }
+  }
+
+  function drawEditZoneBracket(yStart, yEnd, xPos, zPos, text, color, basis) {
+    const a = project(xPos, yStart, zPos, basis);
+    const b = project(xPos, yEnd, zPos, basis);
+    const tA = project(xPos - 0.06, yStart, zPos, basis);
+    const tB = project(xPos - 0.06, yEnd, zPos, basis);
+    const mid = project(xPos + 0.07, (yStart + yEnd) * 0.5, zPos, basis);
+    if (!a || !b || !tA || !tB || !mid) return;
+
+    ctx.strokeStyle = color;
+    ctx.lineWidth = 1.5;
+    ctx.beginPath();
+    ctx.moveTo(tA.x, tA.y);
+    ctx.lineTo(a.x, a.y);
+    ctx.lineTo(b.x, b.y);
+    ctx.lineTo(tB.x, tB.y);
+    ctx.stroke();
+
+    ctx.font = '600 9px "IBM Plex Mono", monospace';
+    ctx.fillStyle = color;
+    ctx.textAlign = 'left';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(text, mid.x, mid.y);
   }
 
   function drawCubeWireframe(basis, pal) {
@@ -743,27 +1068,6 @@
     });
     ctx.stroke();
 
-    // Subtle floor grid on Y = -s
-    ctx.strokeStyle = pal.plateGhostStroke;
-    ctx.beginPath();
-    for (let k = -2; k <= 2; k++) {
-      const t = (k / 2) * s;
-      const a = project(t, -s, -s, basis);
-      const b = project(t, -s, s, basis);
-      const c = project(-s, -s, t, basis);
-      const d = project(s, -s, t, basis);
-      if (a && b) {
-        ctx.moveTo(a.x, a.y);
-        ctx.lineTo(b.x, b.y);
-      }
-      if (c && d) {
-        ctx.moveTo(c.x, c.y);
-        ctx.lineTo(d.x, d.y);
-      }
-    }
-    ctx.stroke();
-
-    // Axis labels
     const labels = [
       { pos: [0, -s - 0.16, s], text: 'LAYER DEPTH (0% → 100%)' },
       { pos: [-s - 0.18, 0, s], text: 'EFFECT / CHANGE (0 → 4)' },
@@ -783,7 +1087,9 @@
     const halfW = 1.24;
     const halfD = fam.paired ? 0.92 : 0.76;
 
-    // Build plates sorted back-to-front by camera depth
+    // Draw proportional residual-stream core behind/through plates
+    drawResidualPrism(basis, pal, fam);
+
     const plateCount = fam.id === 'all' ? 7 : fam.layerCount;
     const plates = [];
     for (let i = 0; i < plateCount; i++) {
@@ -791,89 +1097,306 @@
       const y = (frac - 0.5) * 2.2;
       const pct = frac * 100;
       const inSlice = pct >= state.sliceMinPct - 0.01 && pct <= state.sliceMaxPct + 0.01;
-      const isEdited = Boolean(fam.w2EditedRange && i >= fam.w2EditedRange[0] && i <= fam.w2EditedRange[1]);
+      const isAttn = fam.hybrid ? LFM_ATTN_LAYERS.includes(i) : true;
+      const isW2Edited = Boolean(fam.w2EditedRange && i >= fam.w2EditedRange[0] && i <= fam.w2EditedRange[1]);
       const center = project(0, y, 0, basis);
       const showLabel = fam.id === 'all' || fam.layerCount <= 16 || i % 2 === 0 || i === fam.layerCount - 1;
+      let label = null;
+      if (showLabel) {
+        if (fam.id === 'all') label = `${Math.round(pct)}%`;
+        else if (fam.hybrid) label = `L${i} · ${isAttn ? 'ATTN' : 'CONV'}`;
+        else label = `L${i}`;
+      }
       plates.push({
-        i,
-        y,
-        inSlice,
-        isEdited,
+        i, y, inSlice, isAttn, isW2Edited,
         depth: center ? center.z : 10,
-        label: showLabel ? (fam.id === 'all' ? `${Math.round(pct)}%` : `L${i}`) : null,
-        labelRight: isEdited && i === fam.w2EditedRange[1] ? 'W2 EDITED (L10–L15)' : (fam.w2EditedRange && i === 0 ? 'SHARED W2 (L0–L9)' : null),
+        label,
       });
     }
     plates.sort((a, b) => b.depth - a.depth);
 
     plates.forEach((pl) => {
-      let fill = pl.isEdited ? pal.plateEditedFill : pal.plateFill;
-      let stroke = pl.isEdited ? pal.plateEditedStroke : pal.plateStroke;
+      let fill = pal.plateFill;
+      let stroke = pal.plateStroke;
+      let labelColor = pal.axisText;
+
+      if (fam.hybrid) {
+        if (pl.isW2Edited) {
+          fill = pl.isAttn ? pal.plateAttnFill : pal.plateEditedFill;
+          stroke = pal.plateEditedStroke;
+          labelColor = pl.isAttn ? pal.plateAttnStroke : pal.plateEditedStroke;
+        } else if (pl.isAttn) {
+          fill = pal.plateAttnFill;
+          stroke = pal.plateAttnStroke;
+          labelColor = pal.plateAttnStroke;
+        } else {
+          fill = pal.plateConvFill;
+          stroke = pal.plateConvStroke;
+          labelColor = pal.axisText;
+        }
+      }
+
       if (!pl.inSlice) {
         fill = 'transparent';
         stroke = pal.plateGhostStroke;
       }
-      drawPlate(pl.y, halfW, halfD, basis, fill, stroke, pl.inSlice ? pl.label : null, pl.labelRight);
+      drawPlate(pl.y, halfW, halfD, basis, fill, stroke, pl.inSlice ? pl.label : null, labelColor);
     });
 
-    // Paired checkpoint front/back zone labels at base
+    // Clean right-side weight-edit zone brackets for LFM2.5
+    if (fam.hybrid && fam.w2EditedRange && fam.attnConvEditedRange) {
+      const yOf = (l) => (l / (fam.layerCount - 1) - 0.5) * 2.2;
+      drawEditZoneBracket(yOf(0), yOf(2), halfW + 0.16, -0.35, 'L0–L2 SHARED', pal.plateConvStroke, basis);
+      drawEditZoneBracket(yOf(3), yOf(9), halfW + 0.16, -0.35, 'L3–L9 ATTN/CONV EDITED', pal.plateAttnStroke, basis);
+      drawEditZoneBracket(yOf(10), yOf(15), halfW + 0.16, -0.35, 'L10–L15 +MLP W2 EDITED', pal.plateEditedStroke, basis);
+    }
+
+    // Honest bottom axis & checkpoint labels
+    const pIndex = project(0, -1.33, halfD + 0.14, basis);
+    ctx.font = '500 9.5px "IBM Plex Mono", monospace';
+    ctx.textAlign = 'center';
+    if (pIndex) {
+      ctx.fillStyle = pal.axisMuted;
+      ctx.fillText(`MLP COORDINATE INDEX (PERMUTATION-INVARIANT · N0 → N${fam.mlpWidth - 1})`, pIndex.x, pIndex.y);
+    }
     if (fam.paired) {
-      const pOrig = project(0, -1.28, 0.62, basis);
-      const pAbl = project(0, -1.28, -0.62, basis);
-      ctx.font = '600 10px "IBM Plex Mono", monospace';
-      ctx.textAlign = 'center';
-      if (pOrig) {
-        ctx.fillStyle = pal.axisText;
-        ctx.fillText('ORIGINAL CHECKPOINT (+Z)', pOrig.x, pOrig.y);
+      const pOrig = project(0, -1.24, 0.64, basis);
+      const pAbl = project(0, -1.24, -0.64, basis);
+      ctx.font = '600 9.5px "IBM Plex Mono", monospace';
+      ctx.fillStyle = pal.axisText;
+      if (pOrig) ctx.fillText('ORIGINAL (+Z)', pOrig.x, pOrig.y);
+      if (pAbl) ctx.fillText('ABLITERATED (−Z)', pAbl.x, pAbl.y);
+    }
+  }
+
+  function drawTokenTimeFlow(basis, pal) {
+    const { mode, branch } = state.flow;
+    const metrics = getFlowMetrics();
+    const targetLayer = mode === 'workshop' ? 3 : 2;
+    const xStart = -1.48;
+    const xPrefixStart = -0.82;
+    const xRelease = 0.18;
+    const xEnd = 1.48;
+    const zOn = 0.56;
+    const zOff = -0.56;
+    const yOf = (l) => (l / 15 - 0.5) * 2.05;
+
+    // 1. Floor timeline grid with identical-prefix token markers
+    const floorY = -1.16;
+    const floorCorners = [
+      [xStart, floorY, -0.86], [xEnd, floorY, -0.86], [xEnd, floorY, 0.86], [xStart, floorY, 0.86],
+    ].map(([x, y, z]) => project(x, y, z, basis));
+    if (!floorCorners.some((c) => !c)) {
+      ctx.beginPath();
+      ctx.moveTo(floorCorners[0].x, floorCorners[0].y);
+      floorCorners.slice(1).forEach((c) => ctx.lineTo(c.x, c.y));
+      ctx.closePath();
+      ctx.fillStyle = pal.plateFill;
+      ctx.fill();
+      ctx.strokeStyle = pal.plateStroke;
+      ctx.lineWidth = 1;
+      ctx.stroke();
+    }
+
+    // Token step columns (Prompt, Forced Prefix ticks, Free suffix ticks)
+    const tokenTicks = [
+      { x: -1.15, label: 'PROMPT' },
+      { x: -0.55, label: 't=1' },
+      { x: -0.18, label: `t=${Math.round(branch / 2)}` },
+      { x: xRelease - 0.04, label: `t=${branch}` },
+      { x: 0.62, label: 'FREE +1' },
+      { x: 1.15, label: 'FREE +k' },
+    ];
+    tokenTicks.forEach((tk) => {
+      const a = project(tk.x, floorY, zOff, basis);
+      const b = project(tk.x, floorY, zOn, basis);
+      if (a && b) {
+        ctx.strokeStyle = tk.x < xRelease ? pal.plateAttnStroke : pal.axisMuted;
+        ctx.lineWidth = tk.x < xRelease ? 1.1 : 0.8;
+        ctx.setLineDash(tk.x < xRelease ? [] : [3, 4]);
+        ctx.beginPath();
+        ctx.moveTo(a.x, a.y);
+        ctx.lineTo(b.x, b.y);
+        ctx.stroke();
+        ctx.setLineDash([]);
       }
-      if (pAbl) {
-        ctx.fillStyle = pal.axisText;
-        ctx.fillText('ABLITERATED CHECKPOINT (−Z)', pAbl.x, pAbl.y);
-      }
-    } else {
-      const pAxis = project(0, -1.28, halfD + 0.12, basis);
-      if (pAxis) {
-        ctx.font = '500 10px "IBM Plex Mono", monospace';
+      const lbl = project(tk.x, floorY - 0.09, 0.94, basis);
+      if (lbl) {
+        ctx.font = '500 9px "IBM Plex Mono", monospace';
         ctx.fillStyle = pal.axisText;
         ctx.textAlign = 'center';
-        ctx.fillText(`MLP NEURON INDEX (N0 → N${fam.mlpWidth - 1})`, pAxis.x, pAxis.y);
+        ctx.fillText(tk.label, lbl.x, lbl.y);
+      }
+    });
+
+    // Zone headers along floor
+    const zLbl1 = project((xStart + xRelease) * 0.5, floorY - 0.21, 0.94, basis);
+    const zLbl2 = project((xRelease + xEnd) * 0.5, floorY - 0.21, 0.94, basis);
+    ctx.font = '600 9.5px "IBM Plex Mono", monospace';
+    ctx.textAlign = 'center';
+    if (zLbl1) {
+      ctx.fillStyle = pal.plateEditedStroke;
+      ctx.fillText('IDENTICAL VISIBLE TOKENS · CLAMP ON (FRONT ONLY)', zLbl1.x, zLbl1.y);
+    }
+    if (zLbl2) {
+      ctx.fillStyle = pal.axisText;
+      ctx.fillText('CLAMP OFF BOTH TRACKS · FREE CONTINUATION', zLbl2.x, zLbl2.y);
+    }
+
+    // 2. Two parallel 16-layer hybrid flow streams (Back = Untouched, Front = Intervened)
+    const tracks = [
+      { z: zOff, intervened: false, title: 'UNTOUCHED CACHE (−Z)' },
+      { z: zOn, intervened: true, title: 'INTERVENED CACHE (+Z)' },
+    ];
+
+    // Sort tracks back-to-front by camera depth
+    tracks.sort((a, b) => {
+      const pa = project(0, 0, a.z, basis);
+      const pb = project(0, 0, b.z, basis);
+      return (pb ? pb.z : 0) - (pa ? pa.z : 0);
+    });
+
+    const jsStrength = clamp(metrics.js / 0.5, 0.25, 1);
+
+    tracks.forEach((tr) => {
+      const trackLbl = project(xStart - 0.14, floorY + 0.05, tr.z, basis);
+      if (trackLbl) {
+        ctx.font = '600 9.5px "IBM Plex Mono", monospace';
+        ctx.fillStyle = tr.intervened ? pal.cacheOn : pal.cacheOff;
+        ctx.textAlign = 'right';
+        ctx.fillText(tr.title, trackLbl.x, trackLbl.y);
+      }
+
+      for (let l = 0; l < 16; l++) {
+        const y = yOf(l);
+        const isAttn = LFM_ATTN_LAYERS.includes(l);
+        const isTarget = tr.intervened && l === targetLayer;
+        const downstream = tr.intervened && l >= targetLayer;
+
+        // Left segment (Prompt + Forced Prefix: xStart -> xRelease)
+        const p0 = project(xStart, y, tr.z, basis);
+        const pMid = project(xRelease, y, tr.z, basis);
+        const p1 = project(xEnd, y, tr.z, basis);
+        if (!p0 || !pMid || !p1) continue;
+
+        ctx.beginPath();
+        ctx.moveTo(p0.x, p0.y);
+        ctx.lineTo(pMid.x, pMid.y);
+        if (isTarget) {
+          ctx.strokeStyle = pal.cacheOn;
+          ctx.lineWidth = 3.2;
+        } else if (downstream && isAttn) {
+          ctx.strokeStyle = pal.plateAttnStroke;
+          ctx.lineWidth = 1.5;
+        } else if (tr.intervened) {
+          ctx.strokeStyle = isAttn ? pal.plateAttnStroke : pal.plateConvStroke;
+          ctx.lineWidth = isAttn ? 1.1 : 0.7;
+        } else {
+          ctx.strokeStyle = isAttn ? pal.cacheOff : pal.plateStroke;
+          ctx.lineWidth = isAttn ? 1.15 : 0.65;
+        }
+        ctx.stroke();
+
+        // Right segment (Free continuation after CLAMP OFF: xRelease -> xEnd)
+        ctx.beginPath();
+        ctx.moveTo(pMid.x, pMid.y);
+        ctx.lineTo(p1.x, p1.y);
+        if (tr.intervened && downstream) {
+          // Cache carryover ribbon — strongest on ATTN KV layers and downstream state!
+          ctx.strokeStyle = isAttn ? pal.cacheOn : pal.plateEditedStroke;
+          ctx.lineWidth = isAttn ? 1.4 + jsStrength * 1.4 : 0.9 + jsStrength * 0.5;
+        } else {
+          ctx.strokeStyle = isAttn ? pal.cacheOff : pal.plateStroke;
+          ctx.lineWidth = isAttn ? 1.1 : 0.6;
+        }
+        ctx.stroke();
+
+        // Animated cache-state pulses flowing forward through time across the CLAMP OFF wall
+        if (isAttn || isTarget) {
+          const speed = isTarget ? 0.34 : 0.24;
+          const phase = (state.time * speed + l * 0.13 + (tr.intervened ? 0 : 0.4)) % 1;
+          const px = lerp(xStart, xEnd, phase);
+          const pp = project(px, y, tr.z, basis);
+          if (pp) {
+            const afterWall = px >= xRelease;
+            ctx.fillStyle = tr.intervened
+              ? (afterWall ? pal.cacheOn : (isTarget ? '#ffffff' : pal.plateAttnStroke))
+              : pal.cacheOff;
+            ctx.beginPath();
+            ctx.arc(pp.x, pp.y, isTarget && !afterWall ? 3.2 : (tr.intervened && afterWall && isAttn ? 2.5 : 1.7), 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+
+        // Layer labels on left margin of back/front track
+        if (tr.intervened && (isAttn || l === 0 || l === 3 || l === 15)) {
+          const lp = project(xStart - 0.08, y, tr.z, basis);
+          if (lp) {
+            ctx.font = '500 9px "IBM Plex Mono", monospace';
+            ctx.fillStyle = isTarget ? pal.cacheOn : (isAttn ? pal.plateAttnStroke : pal.axisMuted);
+            ctx.textAlign = 'right';
+            ctx.textBaseline = 'middle';
+            ctx.fillText(`L${l} ${isAttn ? 'ATTN' : 'CONV'}${isTarget ? ' ★' : ''}`, lp.x, lp.y);
+          }
+        }
+      }
+
+      // Vertical forward-pass sweep line at forced prefix end showing layers L0 -> L15 feeding into cache
+      if (tr.intervened) {
+        const b0 = project(xPrefixStart, yOf(targetLayer), tr.z, basis);
+        const b1 = project(xRelease, yOf(targetLayer), tr.z, basis);
+        if (b0 && b1) {
+          ctx.font = '600 9.5px "IBM Plex Mono", monospace';
+          ctx.fillStyle = pal.cacheOn;
+          ctx.textAlign = 'center';
+          ctx.fillText(
+            mode === 'workshop' ? 'CLAMP ON: L3 N2589 +15×' : 'CLAMP ON: L2 N3420 +9×',
+            (b0.x + b1.x) * 0.5,
+            (b0.y + b1.y) * 0.5 - 11
+          );
+        }
+      }
+    });
+
+    // 3. Translucent vertical Release Wall (CLAMP OFF) at x = xRelease
+    const wall = [
+      [xRelease, -1.14, -0.82],
+      [xRelease, 1.14, -0.82],
+      [xRelease, 1.14, 0.82],
+      [xRelease, -1.14, 0.82],
+    ].map(([x, y, z]) => project(x, y, z, basis));
+    if (!wall.some((w) => !w)) {
+      ctx.beginPath();
+      ctx.moveTo(wall[0].x, wall[0].y);
+      wall.slice(1).forEach((w) => ctx.lineTo(w.x, w.y));
+      ctx.closePath();
+      ctx.fillStyle = pal.wallFill;
+      ctx.fill();
+      ctx.strokeStyle = pal.wallStroke;
+      ctx.lineWidth = 1.6;
+      ctx.stroke();
+
+      const wTop = project(xRelease, 1.24, 0, basis);
+      if (wTop) {
+        ctx.font = '700 10px "IBM Plex Mono", monospace';
+        ctx.fillStyle = pal.wallStroke;
+        ctx.textAlign = 'center';
+        ctx.fillText(`CLAMP OFF @ k=${branch} · RELEASE JS=${metrics.js.toFixed(3)}`, wTop.x, wTop.y);
       }
     }
 
-    // Residual stream vertical spine + upward signal particles
-    const spineBottom = project(0, -1.24, 0, basis);
-    const spineTop = project(0, 1.28, 0, basis);
-    if (spineBottom && spineTop) {
-      ctx.save();
-      ctx.strokeStyle = pal.spine;
-      ctx.lineWidth = 1.4;
-      ctx.setLineDash([4, 5]);
-      ctx.beginPath();
-      ctx.moveTo(spineBottom.x, spineBottom.y);
-      ctx.lineTo(spineTop.x, spineTop.y);
-      ctx.stroke();
-      ctx.restore();
-
-      ctx.font = '500 9px "IBM Plex Mono", monospace';
-      ctx.fillStyle = pal.axisText;
-      ctx.textAlign = 'center';
-      ctx.fillText('OUTPUT ↑', spineTop.x, spineTop.y - 10);
-      ctx.fillText('INPUT', spineBottom.x, spineBottom.y + 13);
+    // 4. Divergence outcome badges on right side of both tracks
+    const rOn = project(xEnd + 0.08, 0.15, zOn, basis);
+    const rOff = project(xEnd + 0.08, 0.15, zOff, basis);
+    ctx.font = '600 10px "IBM Plex Mono", monospace';
+    ctx.textAlign = 'left';
+    if (rOn) {
+      ctx.fillStyle = pal.cacheOn;
+      ctx.fillText(`CARRYOVER: ${metrics.tOn}/${metrics.n} (T) · ${metrics.sOn}/${metrics.n} (S)`, rOn.x, rOn.y);
     }
-
-    if (state.showFlow) {
-      state.particles.forEach((pt) => {
-        const y = lerp(-1.18, 1.2, pt.t);
-        const p = project(pt.offsetX, y, pt.offsetZ, basis);
-        if (!p) return;
-        const alpha = Math.sin(pt.t * Math.PI);
-        ctx.fillStyle = pal.particle;
-        ctx.globalAlpha = alpha * 0.7;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, clamp(p.scale * 0.011, 1.1, 3), 0, Math.PI * 2);
-        ctx.fill();
-      });
-      ctx.globalAlpha = 1;
+    if (rOff) {
+      ctx.fillStyle = pal.cacheOff;
+      ctx.fillText(`UNTOUCHED: ${metrics.tOff}/${metrics.n} (T) · ${metrics.sOff}/${metrics.n} (S)`, rOff.x, rOff.y);
     }
   }
 
@@ -885,8 +1408,8 @@
       const p2 = project(b.abl.x, b.abl.y, b.abl.z, basis);
       if (!p1 || !p2) return;
       const isSelected = state.selectedId === b.orig.record.id || state.selectedId === b.abl.record.id;
-      ctx.strokeStyle = isSelected ? pal.arcActive : (b.passedEither ? pal.bridgePassed : pal.bridge);
-      ctx.lineWidth = isSelected ? 2 : (b.passedEither ? 1.35 : 0.9);
+      ctx.strokeStyle = isSelected ? pal.arcActive : b.passedEither ? pal.bridgePassed : pal.bridge;
+      ctx.lineWidth = isSelected ? 2 : b.passedEither ? 1.35 : 0.9;
       ctx.setLineDash(isSelected ? [] : [3, 4]);
       ctx.beginPath();
       ctx.moveTo(p1.x, p1.y);
@@ -920,12 +1443,9 @@
       ctx.lineWidth = isActive ? 2.4 : 1.15;
       ctx.beginPath();
       ctx.moveTo(pts[0].x, pts[0].y);
-      for (let i = 1; i < pts.length; i++) {
-        ctx.lineTo(pts[i].x, pts[i].y);
-      }
+      for (let i = 1; i < pts.length; i++) ctx.lineTo(pts[i].x, pts[i].y);
       ctx.stroke();
 
-      // Animated pulse bead on active arcs (or gently on all arcs when flow is on)
       if (isActive || state.showFlow) {
         const pulseT = (state.time * (isActive ? 0.55 : 0.25) + idx * 0.19) % 1;
         const mt = 1 - pulseT;
@@ -945,7 +1465,6 @@
   }
 
   function drawCallouts(projected, pal) {
-    // Pick up to 6 high-priority landmark callouts without screen-space overlap
     const candidates = projected
       .filter((p) => {
         const r = p.node.record;
@@ -965,12 +1484,12 @@
     for (const item of candidates) {
       if (placed.length >= 6) break;
       const r = item.node.record;
-      const shortLabel = (r.label || '').split(/[;,]/)[0].slice(0, 26);
+      const shortLabel = (r.label || '').split(/[;,]/)[0].slice(0, 24);
       const text = `L${r.layer} N${r.neuron} · ${shortLabel}`;
       const tw = ctx.measureText(text).width + 14;
       const th = 20;
       const bx = clamp(item.x + 14, 14, state.width - tw - 14);
-      const by = clamp(item.y - 26, 56, state.height - 68);
+      const by = clamp(item.y - 26, 66, state.height - 68);
 
       const collides = placed.some(
         (b) => !(bx + tw + 6 < b.x || bx > b.x + b.w + 6 || by + th + 6 < b.y || by > b.y + b.h + 6)
@@ -978,7 +1497,6 @@
       if (collides) continue;
       placed.push({ x: bx, y: by, w: tw, h: th });
 
-      // Leader line
       ctx.strokeStyle = pal.labelBorder;
       ctx.lineWidth = 1;
       ctx.beginPath();
@@ -986,7 +1504,6 @@
       ctx.lineTo(bx, by + th * 0.5);
       ctx.stroke();
 
-      // Pill box
       ctx.fillStyle = pal.labelBg;
       ctx.beginPath();
       ctx.roundRect(bx, by, tw, th, 4);
@@ -1006,12 +1523,10 @@
   function drawFrame(dt) {
     state.time += dt;
 
-    // Gentle auto-orbit
     if (state.autoOrbit && !state.dragging) {
-      state.camGoal.yaw += dt * 0.14;
+      state.camGoal.yaw += dt * (state.layoutMode === 'flow' ? 0.08 : 0.14);
     }
 
-    // Critically-smooth camera & node position interpolation
     const camAlpha = 1 - Math.exp(-dt * 8.5);
     state.cam.yaw = lerp(state.cam.yaw, state.camGoal.yaw, camAlpha);
     state.cam.pitch = lerp(state.cam.pitch, state.camGoal.pitch, camAlpha);
@@ -1036,14 +1551,9 @@
     const pal = getPalette();
     ctx.setTransform(state.dpr, 0, 0, state.dpr, 0, 0);
 
-    // Studio radial backdrop
     const grad = ctx.createRadialGradient(
-      state.width * 0.5,
-      state.height * 0.46,
-      20,
-      state.width * 0.5,
-      state.height * 0.5,
-      Math.max(state.width, state.height) * 0.72
+      state.width * 0.5, state.height * 0.46, 20,
+      state.width * 0.5, state.height * 0.5, Math.max(state.width, state.height) * 0.72
     );
     grad.addColorStop(0, pal.bgInner);
     grad.addColorStop(1, pal.bgOuter);
@@ -1051,6 +1561,12 @@
     ctx.fillRect(0, 0, state.width, state.height);
 
     const basis = buildCameraBasis();
+
+    if (state.layoutMode === 'flow') {
+      lastProjected = [];
+      drawTokenTimeFlow(basis, pal);
+      return;
+    }
 
     if (state.layoutMode === 'cube') {
       drawCubeWireframe(basis, pal);
@@ -1061,7 +1577,23 @@
     drawTwinBridges(basis, pal);
     drawPairArcs(basis, pal);
 
-    // Project and depth-sort visible neuron spheres
+    // Draw subtle coordinate anchor tethers for fanned clusters so UI fanning isn't mistaken for physical spread
+    if (state.layoutMode === 'stack') {
+      ctx.strokeStyle = pal.tether;
+      ctx.lineWidth = 0.7;
+      for (const node of state.visibleNodes) {
+        if (node.clusterIndex === 0) continue;
+        const pN = project(node.x, node.y, node.z, basis);
+        const pA = project(node.anchorX, node.anchorY, node.anchorZ, basis);
+        if (pN && pA) {
+          ctx.beginPath();
+          ctx.moveTo(pA.x, pA.y);
+          ctx.lineTo(pN.x, pN.y);
+          ctx.stroke();
+        }
+      }
+    }
+
     const projected = [];
     for (const node of state.visibleNodes) {
       const p = project(node.x, node.y, node.z, basis);
@@ -1076,7 +1608,6 @@
     projected.sort((a, b) => b.z - a.z);
     lastProjected = projected;
 
-    // Render spheres back-to-front
     for (const item of projected) {
       const rec = item.node.record;
       const color = pal.cats[rec.category] || pal.cats.Other;
@@ -1084,7 +1615,6 @@
       const isHovered = state.hoveredNode === item.node;
       const depthFade = clamp(1.25 - item.z * 0.09, 0.42, 1);
 
-      // Soft outer glow for passed, selected, or hovered neurons
       if (item.passed || isSelected || isHovered) {
         const glowR = item.r * (isSelected ? 2.7 : 2.1);
         const g = ctx.createRadialGradient(item.x, item.y, item.r * 0.2, item.x, item.y, glowR);
@@ -1096,14 +1626,9 @@
         ctx.fill();
       }
 
-      // 3D specular sphere body
       const sg = ctx.createRadialGradient(
-        item.x - item.r * 0.32,
-        item.y - item.r * 0.32,
-        item.r * 0.1,
-        item.x,
-        item.y,
-        item.r
+        item.x - item.r * 0.32, item.y - item.r * 0.32, item.r * 0.1,
+        item.x, item.y, item.r
       );
       sg.addColorStop(0, pal.dark ? '#ffffff' : '#fffef9');
       sg.addColorStop(0.32, color);
@@ -1116,7 +1641,6 @@
       ctx.fill();
       ctx.globalAlpha = 1;
 
-      // Stability-passed orbital halo ring
       if (item.passed) {
         ctx.strokeStyle = pal.passedRing;
         ctx.lineWidth = 1.6;
@@ -1125,7 +1649,6 @@
         ctx.stroke();
       }
 
-      // Hover or selection reticle
       if (isSelected || isHovered) {
         ctx.strokeStyle = isSelected ? pal.selectRing : pal.passedRing;
         ctx.lineWidth = isSelected ? 2 : 1.5;
@@ -1142,15 +1665,12 @@
     const rect = canvas.getBoundingClientRect();
     const mx = clientX - rect.left;
     const my = clientY - rect.top;
-    // Iterate front-to-back
     for (let i = lastProjected.length - 1; i >= 0; i--) {
       const p = lastProjected[i];
       const hitR = Math.max(p.r + 5, 9);
       const dx = mx - p.x;
       const dy = my - p.y;
-      if (dx * dx + dy * dy <= hitR * hitR) {
-        return { item: p, mx, my };
-      }
+      if (dx * dx + dy * dy <= hitR * hitR) return { item: p, mx, my };
     }
     return null;
   }
@@ -1174,8 +1694,6 @@
     const fam = MODEL_FAMILIES.find((f) => f.paired && f.models && f.models.includes(record.model));
     if (!fam) return null;
     const targetModel = isAbliterated(record) ? fam.originalModel : fam.abliteratedModel;
-    // Prefer exact campaign counterpart first, then same (layer, neuron)
-    const suffix = record.id.replace(/-(original|abliterated)-/, '-$1-');
     const swappedId = record.id.includes('-original-')
       ? record.id.replace('-original-', '-abliterated-')
       : record.id.replace('-abliterated-', '-original-');
@@ -1212,6 +1730,8 @@
   async function selectRecord(record, shouldFly) {
     if (!record) return;
     state.selectedId = record.id;
+    if (state.layoutMode === 'flow') return;
+
     inspector.classList.remove('collapsed');
     drawerToggle.textContent = 'Hide';
 
@@ -1222,6 +1742,8 @@
     const twin = findCounterpart(record);
     const sites = record.intervention_sites || [];
     const isPair = sites.length > 1;
+    const m = layerMeta(record);
+    const opType = layerOperatorType(record.model, record.layer);
     const siblings = state.allRecords.filter(
       (r) => r.model === record.model && r.layer === record.layer && r.neuron === record.neuron
     );
@@ -1246,21 +1768,33 @@
 
     const changeVal = record.score_axes?.change != null
       ? `${record.score_axes.change}/4`
-      : (record.effect != null ? String(record.effect) : '—');
+      : record.effect != null ? String(record.effect) : '—';
     const cohVal = record.score_axes?.coherence != null
       ? `${record.score_axes.coherence}/4`
       : `${Math.round(normalizedCoherence(record) * 100)}%`;
+
+    let weightNote = '';
+    if (MODEL_DEFAULTS[record.model]?.hybrid) {
+      if (record.layer <= 2) weightNote = 'L0–L2: weights 100% shared between original & abliterated.';
+      else if (record.layer <= 9) weightNote = 'L3–L9: attn/conv out_proj edited; MLP W2 still 100% shared.';
+      else weightNote = 'L10–L15: both attn/conv out_proj and MLP W2 columns edited.';
+    }
 
     inspectorBody.innerHTML = `
       <div class="detail-badges">
         <span class="badge">${esc(record.model)}</span>
         <span class="badge">${esc(coordTitle)}</span>
-        <span class="badge">${esc(record.category || 'Other')}</span>
+        <span class="badge">${opType === 'CONV' ? 'CONV block (k=3)' : 'SELF-ATTN block'}</span>
         ${passed ? '<span class="badge passed">✓ Stability passed</span>' : ''}
-        ${isPair ? '<span class="badge pair">⌒ Multi-site pair</span>' : ''}
+        ${isPair ? '<span class="badge pair">⌒ Co-clamped pair</span>' : ''}
       </div>
       <h2 class="detail-title">${esc(record.label || coordTitle)}</h2>
       <p class="detail-summary">${esc(record.summary || record.intervention_description || 'Measured intervention record.')}</p>
+
+      <div class="block-diagram">
+        <div>resid (${m.dModel}) → norm → <span class="block-type${opType === 'CONV' ? ' conv' : ''}">${opType === 'CONV' ? 'SHORT-CONV' : 'SELF-ATTN'}</span> → + → norm → SwiGLU (${m.mlpWidth}) → <span class="hook-pill">HOOK N${record.neuron}</span> → W2 → +</div>
+        ${weightNote ? `<div style="margin-top:5px;">${esc(weightNote)}</div>` : ''}
+      </div>
 
       <div class="detail-metrics">
         <div class="metric-tile"><small>EVIDENCE STATE</small><strong>${esc(record.state || 'Observed')}</strong></div>
@@ -1297,19 +1831,13 @@
       ` : ''}
 
       <div class="honesty-note">
-        ID: ${esc(record.id)}<br>
-        Campaign: ${esc(record.campaign_id || 'pilot')} · n=${esc(record.n ?? '—')}
+        Coordinate note: X shows permutation-invariant MLP index (not semantic similarity). Pair arcs indicate co-clamped experiments, not direct synaptic wires.<br>
+        ID: ${esc(record.id)}
       </div>
     `;
 
-    const flyBtn = document.getElementById('flySelectedBtn');
-    if (flyBtn) flyBtn.addEventListener('click', () => flyToNode(node, 2.75));
-
-    const twinBtn = document.getElementById('jumpTwinBtn');
-    if (twinBtn && twin) {
-      twinBtn.addEventListener('click', () => selectRecord(twin, true));
-    }
-
+    document.getElementById('flySelectedBtn')?.addEventListener('click', () => flyToNode(node, 2.75));
+    if (twin) document.getElementById('jumpTwinBtn')?.addEventListener('click', () => selectRecord(twin, true));
     inspectorBody.querySelectorAll('[data-sibling-id]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const target = state.allRecords.find((r) => r.id === btn.dataset.siblingId);
@@ -1318,7 +1846,7 @@
     });
 
     const pairs = await loadPairs(record);
-    if (state.selectedId !== record.id) return;
+    if (state.selectedId !== record.id || state.layoutMode === 'flow') return;
     const countEl = document.getElementById('pairCountLabel');
     if (countEl) countEl.textContent = `${pairs.length} saved pair${pairs.length === 1 ? '' : 's'}`;
     const pickerWrap = document.getElementById('pairPickerWrap');
@@ -1336,6 +1864,7 @@
   function jumpToLandmark(key) {
     const lm = LANDMARKS[key];
     if (!lm) return;
+    if (state.layoutMode === 'flow') state.layoutMode = 'stack';
     state.familyId = lm.family;
     state.category = 'all';
     state.search = '';
@@ -1353,9 +1882,7 @@
     const target =
       state.allRecords.find((r) => r.id === lm.id) ||
       (lm.fallbackPrefix && state.allRecords.find((r) => r.id.startsWith(lm.fallbackPrefix) && (r.intervention_sites || []).length > 1));
-    if (target) {
-      selectRecord(target, true);
-    }
+    if (target) selectRecord(target, true);
   }
 
   // --- Event wiring ---
@@ -1363,68 +1890,60 @@
     const btn = e.target.closest('[data-family]');
     if (!btn) return;
     state.familyId = btn.dataset.family;
-    state.camGoal.tx = 0;
-    state.camGoal.ty = 0;
-    state.camGoal.tz = 0;
-    state.camGoal.dist = 5.1;
+    state.camGoal.tx = 0; state.camGoal.ty = 0; state.camGoal.tz = 0; state.camGoal.dist = 5.1;
     updateLayoutAndFilter();
   });
 
-  categoryFilter.addEventListener('change', () => {
-    state.category = categoryFilter.value;
-    updateLayoutAndFilter();
-  });
-
-  searchInput.addEventListener('input', () => {
-    state.search = searchInput.value.trim();
-    updateLayoutAndFilter();
-  });
-
+  categoryFilter.addEventListener('change', () => { state.category = categoryFilter.value; updateLayoutAndFilter(); });
+  searchInput.addEventListener('input', () => { state.search = searchInput.value.trim(); updateLayoutAndFilter(); });
   passedOnlyBtn.addEventListener('click', () => {
     state.passedOnly = !state.passedOnly;
     passedOnlyBtn.classList.toggle('active', state.passedOnly);
     passedOnlyBtn.setAttribute('aria-pressed', String(state.passedOnly));
     updateLayoutAndFilter();
   });
-
   pairArcsBtn.addEventListener('click', () => {
     state.showPairArcs = !state.showPairArcs;
     pairArcsBtn.classList.toggle('active', state.showPairArcs);
     pairArcsBtn.setAttribute('aria-pressed', String(state.showPairArcs));
   });
-
   bridgesBtn.addEventListener('click', () => {
     state.showBridges = !state.showBridges;
     bridgesBtn.classList.toggle('active', state.showBridges);
     bridgesBtn.setAttribute('aria-pressed', String(state.showBridges));
   });
-
   flowBtn.addEventListener('click', () => {
     state.showFlow = !state.showFlow;
     flowBtn.classList.toggle('active', state.showFlow);
     flowBtn.setAttribute('aria-pressed', String(state.showFlow));
   });
 
-  modeStackBtn.addEventListener('click', () => {
-    state.layoutMode = 'stack';
-    modeStackBtn.classList.add('active');
-    modeCubeBtn.classList.remove('active');
+  function switchLayoutMode(nextMode) {
+    state.layoutMode = nextMode;
+    if (nextMode === 'flow') {
+      state.camGoal = { yaw: 0.32, pitch: 0.22, dist: 4.9, tx: 0.05, ty: -0.05, tz: 0 };
+      state.autoOrbit = false;
+      document.getElementById('camOrbit').classList.remove('active');
+    } else {
+      state.camGoal = { yaw: 0.62, pitch: 0.28, dist: 5.1, tx: 0, ty: 0, tz: 0 };
+    }
     updateLayoutAndFilter();
-  });
+  }
 
-  modeCubeBtn.addEventListener('click', () => {
-    state.layoutMode = 'cube';
-    modeCubeBtn.classList.add('active');
-    modeStackBtn.classList.remove('active');
-    updateLayoutAndFilter();
-  });
+  modeStackBtn.addEventListener('click', () => switchLayoutMode('stack'));
+  modeCubeBtn.addEventListener('click', () => switchLayoutMode('cube'));
+  modeFlowBtn.addEventListener('click', () => switchLayoutMode('flow'));
+
+  flowCheckpoint.addEventListener('change', () => { state.flow.checkpoint = flowCheckpoint.value; updateChromeForMode(); });
+  flowModeSelect.addEventListener('change', () => { state.flow.mode = flowModeSelect.value; updateChromeForMode(); });
+  flowBranchSelect.addEventListener('change', () => { state.flow.branch = Number(flowBranchSelect.value); updateChromeForMode(); });
+  flowHistorySelect.addEventListener('change', () => { state.flow.history = flowHistorySelect.value; updateChromeForMode(); });
 
   sliceMin.addEventListener('input', () => {
     state.sliceMinPct = Math.min(Number(sliceMin.value), state.sliceMaxPct);
     sliceMin.value = String(state.sliceMinPct);
     updateLayoutAndFilter();
   });
-
   sliceMax.addEventListener('input', () => {
     state.sliceMaxPct = Math.max(Number(sliceMax.value), state.sliceMinPct);
     sliceMax.value = String(state.sliceMaxPct);
@@ -1434,16 +1953,20 @@
   ['camIso', 'camFront', 'camSide', 'camTop'].forEach((id) => {
     document.getElementById(id).addEventListener('click', () => setCameraPreset(id));
   });
-
   document.getElementById('camOrbit').addEventListener('click', (e) => {
     state.autoOrbit = !state.autoOrbit;
     e.currentTarget.classList.toggle('active', state.autoOrbit);
   });
-
   document.getElementById('camReset').addEventListener('click', () => {
-    state.camGoal = { yaw: 0.62, pitch: 0.28, dist: 5.1, tx: 0, ty: 0, tz: 0 };
-    state.autoOrbit = true;
-    document.getElementById('camOrbit').classList.add('active');
+    if (state.layoutMode === 'flow') {
+      state.camGoal = { yaw: 0.32, pitch: 0.22, dist: 4.9, tx: 0.05, ty: -0.05, tz: 0 };
+      state.autoOrbit = false;
+      document.getElementById('camOrbit').classList.remove('active');
+    } else {
+      state.camGoal = { yaw: 0.62, pitch: 0.28, dist: 5.1, tx: 0, ty: 0, tz: 0 };
+      state.autoOrbit = true;
+      document.getElementById('camOrbit').classList.add('active');
+    }
   });
 
   themeToggle.addEventListener('click', () => {
@@ -1461,9 +1984,7 @@
     btn.addEventListener('click', () => jumpToLandmark(btn.dataset.landmark));
   });
 
-  // Pointer orbit / pan / pick / wheel zoom
   canvas.addEventListener('contextmenu', (e) => e.preventDefault());
-
   canvas.addEventListener('pointerdown', (e) => {
     canvas.setPointerCapture(e.pointerId);
     state.dragging = true;
@@ -1502,9 +2023,10 @@
       canvas.classList.add('pointer');
       const r = hit.item.node.record;
       const sites = r.intervention_sites || [];
+      const opType = layerOperatorType(r.model, r.layer);
       const coord = sites.length > 1
         ? sites.map((s) => `L${s.layer} N${s.neuron}`).join(' + ')
-        : `L${r.layer} N${r.neuron}`;
+        : `L${r.layer} N${r.neuron} (${opType})`;
       hoverTip.innerHTML = `
         <div class="tip-coord">${esc(r.model)} · ${esc(coord)}${isPassed(r) ? ' · ✓ PASSED' : ''}</div>
         <div class="tip-label">${esc(r.label || r.id)}</div>
@@ -1530,7 +2052,7 @@
   });
 
   canvas.addEventListener('dblclick', () => {
-    state.camGoal = { yaw: 0.62, pitch: 0.28, dist: 5.1, tx: 0, ty: 0, tz: 0 };
+    document.getElementById('camReset').click();
   });
 
   canvas.addEventListener(
@@ -1544,7 +2066,6 @@
 
   window.addEventListener('resize', resize);
 
-  // --- Boot & load measured catalogue ---
   async function init() {
     resize();
     try {
@@ -1557,34 +2078,34 @@
         catalogue = await res.json();
       }
 
+      // Lazy-load live persistence outcomes if hosted alongside evidence/
+      fetch('evidence/lfm-inquiry-20261128-v1/review-only-20261129-v1/03-state-and-token-history/outcomes.json')
+        .then((r) => (r.ok ? r.json() : null))
+        .then((data) => {
+          if (data) {
+            state.persistenceData = data;
+            if (state.layoutMode === 'flow') updateChromeForMode();
+          }
+        })
+        .catch(() => {});
+
       state.allRecords = catalogue.records || [];
       state.nodes = state.allRecords.map((record) => ({
         record,
-        x: 0,
-        y: 0,
-        z: 0,
-        goalX: 0,
-        goalY: 0,
-        goalZ: 0,
-        anchorX: 0,
-        anchorY: 0,
-        anchorZ: 0,
-        clusterIndex: 0,
-        clusterSize: 1,
-        visible: false,
-        initialized: false,
+        x: 0, y: 0, z: 0,
+        goalX: 0, goalY: 0, goalZ: 0,
+        anchorX: 0, anchorY: 0, anchorZ: 0,
+        clusterIndex: 0, clusterSize: 1,
+        visible: false, initialized: false,
       }));
 
       renderModelPills();
       updateLayoutAndFilter();
 
-      // Pre-select the headline confirmed LFM diplomatic/military coordinate so users immediately see real paired text
       const initial = state.allRecords.find(
         (r) => r.id === 'lfm-depth-20261127-v1-01-confirm-p9-original-L2-N3420'
       );
-      if (initial) {
-        selectRecord(initial, false);
-      }
+      if (initial) selectRecord(initial, false);
     } catch (err) {
       hudStat.textContent = `Could not load catalogue.json (${err.message})`;
     }

@@ -899,6 +899,77 @@ select:focus-visible {
   color: var(--muted);
 }
 
+.strip-label {
+  font: 600 10px 'IBM Plex Mono', monospace;
+  letter-spacing: 0.08em;
+  color: var(--orange);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.strip-note {
+  font: 400 11px 'DM Sans', sans-serif;
+  color: var(--muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.hud-arch-pill {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--surface) 84%, transparent);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--line);
+  font: 500 10px 'IBM Plex Mono', monospace;
+  color: var(--muted);
+  width: fit-content;
+}
+
+.hud-arch-pill b {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.block-diagram {
+  padding: 10px 12px;
+  border-radius: 7px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  margin: 12px 0;
+  font: 500 10.5px/1.6 'IBM Plex Mono', monospace;
+  color: var(--muted);
+}
+
+.block-diagram .hook-pill {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: rgba(228, 101, 54, 0.14);
+  color: var(--orange);
+  border: 1px solid rgba(228, 101, 54, 0.45);
+  font-weight: 600;
+}
+
+.block-diagram .block-type {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: rgba(86, 165, 212, 0.14);
+  color: #56a5d4;
+  border: 1px solid rgba(86, 165, 212, 0.4);
+  font-weight: 600;
+}
+
+.block-diagram .block-type.conv {
+  background: rgba(126, 168, 118, 0.14);
+  color: var(--green);
+  border-color: rgba(126, 168, 118, 0.45);
+}
+
 .mobile-drawer-toggle {
   display: none;
 }

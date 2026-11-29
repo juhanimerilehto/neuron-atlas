@@ -29,12 +29,17 @@ try {
 
   const html = await (await get('atlas-3d.html')).text();
   assert.match(html, /<canvas id="atlasCanvas"/);
+  assert.match(html, /id="modeStack"/);
+  assert.match(html, /id="modeCube"/);
+  assert.match(html, /id="modeFlow"/);
   for (const [, asset] of html.matchAll(/(?:src|href)="([^"#]+)"/g)) {
     if (asset.startsWith('http')) continue;
     await get(asset);
   }
 
   const catalogue = await (await get('catalogue.json')).json();
+  const geometry = await (await get('evidence/lfm-depth-20261127-v1/posthoc-weight-geometry-v2.json')).json();
+  const persistence = await (await get('evidence/lfm-inquiry-20261128-v1/review-only-20261129-v1/03-state-and-token-history/outcomes.json')).json();
   const jsSource = await (await get('atlas-3d.js')).text();
 
   const ctx = vm.createContext({window: {}, console});
@@ -42,7 +47,38 @@ try {
   const api = ctx.window.Atlas3D;
   assert.ok(api, 'Atlas3D helper exports must be defined');
 
-  // Verify layout coordinates are finite across all families and both layout modes
+  // Verify LFM2.5 hybrid layer map matches posthoc-weight-geometry-v2.json exactly
+  const tensorRows = Array.isArray(geometry.named_tensor_comparison)
+    ? geometry.named_tensor_comparison
+    : Object.values(geometry.named_tensor_comparison).find(Array.isArray);
+  assert.ok(tensorRows, 'Expected named_tensor_comparison tensor list');
+  const actualAttn = new Set();
+  const actualConv = new Set();
+  for (const row of tensorRows) {
+    const m = /^model\.layers\.(\d+)\.(self_attn|conv)\./.exec(row.tensor);
+    if (!m) continue;
+    if (m[2] === 'self_attn') actualAttn.add(Number(m[1]));
+    if (m[2] === 'conv') actualConv.add(Number(m[1]));
+  }
+  assert.deepEqual([...api.LFM_ATTN_LAYERS].sort((a, b) => a - b), [...actualAttn].sort((a, b) => a - b));
+  assert.deepEqual([...api.LFM_CONV_LAYERS].sort((a, b) => a - b), [...actualConv].sort((a, b) => a - b));
+  assert.equal(api.layerOperatorType('LFM2.5-350M', 2), 'ATTN');
+  assert.equal(api.layerOperatorType('LFM2.5-350M', 3), 'CONV');
+
+  // Verify persistence fallback entries match held-out outcomes.json exactly
+  for (const c of persistence.history_contrasts) {
+    if (!String(c.phase).includes('held') || !c.contrast.startsWith('cache_on_vs_off_')) continue;
+    const hist = c.contrast.replace('cache_on_vs_off_', '');
+    const key = `${c.checkpoint}|${c.mode}|${c.branch_tokens}|${hist}`;
+    const fb = api.PERSISTENCE_FALLBACK[key];
+    assert.ok(fb, `Missing fallback persistence key ${key}`);
+    assert.equal(fb.tOn, c.semantic_assessments.Terra.left_target);
+    assert.equal(fb.tOff, c.semantic_assessments.Terra.right_target);
+    assert.equal(fb.sOn, c.semantic_assessments.Sol.left_target);
+    assert.equal(fb.sOff, c.semantic_assessments.Sol.right_target);
+  }
+
+  // Verify layout coordinates are finite across all families and modes
   for (const fam of api.MODEL_FAMILIES) {
     const subset = fam.models ? catalogue.records.filter(r => fam.models.includes(r.model)) : catalogue.records;
     assert.ok(subset.length > 0, `Family ${fam.id} must have records`);
@@ -55,7 +91,6 @@ try {
     }
   }
 
-  // Verify LFM paired view has multi-site pair arcs and original<->abliterated twin bridges
   const lfmFam = api.MODEL_FAMILIES.find(f => f.id === 'lfm');
   const lfmRecords = catalogue.records.filter(r => lfmFam.models.includes(r.model));
   const lfmPos = api.computeLayout(lfmRecords, 'lfm', 'stack');
@@ -65,14 +100,13 @@ try {
   assert.equal(arcs.length, 16, 'Expected 16 unique cross-layer pair arcs across LFM checkpoints');
   assert.ok(bridges.length >= 15, `Expected paired Original<->Abliterated twin bridges, got ${bridges.length}`);
 
-  // Verify all curated landmarks resolve to real measured records
   for (const [key, lm] of Object.entries(api.LANDMARKS)) {
     const hit = catalogue.records.find(r => r.id === lm.id)
       || (lm.fallbackPrefix && catalogue.records.find(r => r.id.startsWith(lm.fallbackPrefix) && (r.intervention_sites || []).length > 1));
     assert.ok(hit, `Landmark ${key} must resolve to a real catalogue record`);
   }
 
-  console.log(`Verified 3D Atlas (${catalogue.records.length} records, ${arcs.length} LFM pair arcs, ${bridges.length} twin bridges, ${Object.keys(api.LANDMARKS).length} landmarks).`);
+  console.log(`Verified 3D Atlas (${catalogue.records.length} records, 6 ATTN + 10 CONV hybrid layers, ${arcs.length} LFM pair arcs, ${bridges.length} twin bridges, 24 persistence contrasts).`);
 } finally {
   server.closeAllConnections();
   server.close();

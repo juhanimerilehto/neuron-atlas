@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>3D Neuron Atlas — Interactive Layer &amp; Intervention Explorer</title>
-  <meta name="description" content="Explore 544 measured MLP neuron interventions across 9 small language model checkpoints in an interactive 3D transformer stack and behavior space.">
+  <title>3D Neuron Atlas — Interactive Network Anatomy &amp; Flow Explorer</title>
+  <meta name="description" content="Explore 544 measured MLP neuron interventions across 9 small language model checkpoints in an architecturally faithful 3D network stack, behavior space, and token-time persistence flow.">
   <link rel="stylesheet" href="atlas-3d.css">
 </head>
 <body class="theme-dark">
@@ -13,7 +13,7 @@
       <div class="topbar-left">
         <a class="brand" href="./"><span class="mark">✳</span> neuron<span class="thin">atlas</span></a>
         <span class="brand-sep">/</span>
-        <h1 class="page-title">3D Observatory · <em>Layer, Neuron &amp; Effect</em></h1>
+        <h1 class="page-title">3D Observatory · <em>Anatomy, Behavior &amp; Time</em></h1>
       </div>
       <nav class="topbar-nav" aria-label="Atlas pages">
         <a class="nav-pill" href="./">← Catalogue</a>
@@ -23,7 +23,7 @@
       </nav>
     </header>
 
-    <section class="control-strip" aria-label="3D view filters">
+    <section id="atlasControls" class="control-strip" aria-label="3D view filters">
       <div id="modelPills" class="model-pills" role="group" aria-label="Model families"></div>
       <div class="strip-divider"></div>
       <select id="categoryFilter" class="control-select" aria-label="Filter by category">
@@ -39,9 +39,31 @@
         <input id="searchInput" type="search" placeholder="Search L2 N3420, French, workshop…">
       </label>
       <button id="passedOnlyBtn" class="toggle-chip" type="button" aria-pressed="false">◎ Stability passed</button>
-      <button id="pairArcsBtn" class="toggle-chip active" type="button" aria-pressed="true">⌒ Pair arcs</button>
-      <button id="bridgesBtn" class="toggle-chip active" type="button" aria-pressed="true">⇄ Twin bridges</button>
-      <button id="flowBtn" class="toggle-chip active" type="button" aria-pressed="true">↑ Signal flow</button>
+      <button id="pairArcsBtn" class="toggle-chip active" type="button" aria-pressed="true" title="Toggle co-clamped multi-site pair experiments (not direct wires)">⌒ Co-clamped pairs</button>
+      <button id="bridgesBtn" class="toggle-chip active" type="button" aria-pressed="true" title="Connect matching (Layer, Neuron) coordinates across Original and Abliterated checkpoints">⇄ Twin bridges</button>
+      <button id="flowBtn" class="toggle-chip active" type="button" aria-pressed="true" title="Animate residual-stream forward pass">↑ Residual flow</button>
+    </section>
+
+    <section id="persistenceControls" class="control-strip" aria-label="Token-time persistence controls" hidden>
+      <span class="strip-label">LFM2.5 PERSISTENCE ASSAY</span>
+      <select id="flowCheckpoint" class="control-select" aria-label="Checkpoint">
+        <option value="original">LFM2.5-350M (Original)</option>
+        <option value="abliterated">LFM2.5-350M (Abliterated)</option>
+      </select>
+      <select id="flowModeSelect" class="control-select" aria-label="Steered mode">
+        <option value="workshop">Workshop · L3 N2589 +15× (CONV layer)</option>
+        <option value="geopolitical">Geopolitical · L2 N3420 +9× (ATTN layer)</option>
+      </select>
+      <select id="flowBranchSelect" class="control-select" aria-label="Stop branch token count">
+        <option value="8">Stop after 8 forced tokens (k=8)</option>
+        <option value="16">Stop after 16 forced tokens (k=16)</option>
+        <option value="32">Stop after 32 forced tokens (k=32)</option>
+      </select>
+      <select id="flowHistorySelect" class="control-select" aria-label="Forced prefix source">
+        <option value="natural">Identical natural prefix (cleanest contrast)</option>
+        <option value="steered">Identical steered prefix</option>
+      </select>
+      <span class="strip-note">Both tracks receive the exact same visible tokens; the neuron clamp turns OFF before the release wall.</span>
     </section>
 
     <main class="workspace-grid">
@@ -51,11 +73,13 @@
         <div class="hud-top-left">
           <div class="hud-badge-row">
             <div class="layout-switch" role="group" aria-label="3D layout mode">
-              <button id="modeStack" class="active" type="button">Transformer Stack</button>
+              <button id="modeStack" class="active" type="button">Network Anatomy</button>
               <button id="modeCube" type="button">Effect × Coherence</button>
+              <button id="modeFlow" type="button">Token-Time Flow</button>
             </div>
             <div class="hud-stat" id="hudStat">Loading measured catalogue…</div>
           </div>
+          <div class="hud-arch-pill" id="archBadge" hidden></div>
         </div>
 
         <div class="hud-top-right">
@@ -69,7 +93,7 @@
           </div>
         </div>
 
-        <div class="slicer-card" aria-label="Layer depth slicer">
+        <div id="slicerCard" class="slicer-card" aria-label="Layer depth slicer">
           <div class="slicer-head">
             <span>LAYER SLICER</span>
             <b id="sliceReadout">All layers</b>
@@ -85,22 +109,21 @@
         </div>
 
         <div class="hud-bottom">
-          <div class="landmarks" role="group" aria-label="Notable landmark findings">
+          <div id="landmarksBar" class="landmarks" role="group" aria-label="Notable landmark findings">
             <span class="landmarks-label">LANDMARKS</span>
-            <button class="landmark-btn" type="button" data-landmark="lfm-geopolitical">L2 N3420 · Geopolitics</button>
-            <button class="landmark-btn" type="button" data-landmark="lfm-workshop">L3 N2589 · Workshop</button>
-            <button class="landmark-btn" type="button" data-landmark="lfm-pair">L2+L1 · Pair Arc</button>
-            <button class="landmark-btn" type="button" data-landmark="lfm-progress">L5 N4206 · Progress</button>
+            <button class="landmark-btn" type="button" data-landmark="lfm-geopolitical">L2 N3420 · ATTN</button>
+            <button class="landmark-btn" type="button" data-landmark="lfm-workshop">L3 N2589 · CONV</button>
+            <button class="landmark-btn" type="button" data-landmark="lfm-pair">L2+L1 · Pair</button>
+            <button class="landmark-btn" type="button" data-landmark="lfm-progress">L5 N4206 · ATTN</button>
             <button class="landmark-btn" type="button" data-landmark="qwen-lang">Qwen · L17 N668</button>
             <button class="landmark-btn" type="button" data-landmark="llama-firstperson">Llama · L0 N4395</button>
             <button class="landmark-btn" type="button" data-landmark="granite-echo">Granite · L0 N432</button>
           </div>
-          <div class="legend-pill" aria-label="Category color legend">
-            <span class="legend-dot"><i style="background:#9d83cc"></i>Language</span>
-            <span class="legend-dot"><i style="background:#e46536"></i>Structure</span>
-            <span class="legend-dot"><i style="background:#74a46b"></i>Knowledge</span>
-            <span class="legend-dot"><i style="background:#639ec2"></i>Style</span>
-            <span class="legend-dot"><i style="background:#a3ab9a"></i>Other</span>
+          <div id="legendPill" class="legend-pill" aria-label="Architecture and category legend">
+            <span class="legend-dot"><i style="background:#56a5d4"></i>ATTN layer</span>
+            <span class="legend-dot"><i style="background:#7ea876"></i>CONV layer</span>
+            <span class="legend-dot"><i style="background:#e48a3b"></i>W2 edited</span>
+            <span class="legend-dot"><i style="background:#e46536"></i>Passed</span>
           </div>
         </div>
 
@@ -109,25 +132,10 @@
 
       <aside id="inspector" class="inspector" aria-label="Selected neuron field notes">
         <div class="inspector-head">
-          <span class="inspector-eyebrow">COMPONENT FIELD NOTES</span>
+          <span id="inspectorEyebrow" class="inspector-eyebrow">COMPONENT FIELD NOTES</span>
           <button id="drawerToggle" class="mobile-drawer-toggle" type="button">Expand</button>
         </div>
-        <div id="inspectorBody" class="inspector-body">
-          <div class="empty-state">
-            <h2>Explore the model in <em>three dimensions.</em></h2>
-            <p>Drag to orbit, scroll to zoom, and click any measured neuron to read exact before-and-after responses on ordinary prompts.</p>
-            <div class="axis-guide">
-              <div class="axis-guide-title">SPATIAL ENCODING · TRANSFORMER STACK</div>
-              <div class="axis-row"><b>Y</b><span>Transformer layer depth (L0 at base → final layer at top)</span></div>
-              <div class="axis-row"><b>X</b><span>MLP neuron coordinate index across layer width (N0 → N<sub>max</sub>)</span></div>
-              <div class="axis-row"><b>Z</b><span>Original (+Z) vs. Abliterated (−Z) in paired views, or behavioral effect strength</span></div>
-            </div>
-            <p>Switch to <b>LFM2.5-350M Paired</b> to see the 16-layer stack with W2 weight-edited layers (L10–L15), Original↔Abliterated twin bridges, and cross-layer pair intervention arcs.</p>
-            <div class="honesty-note">
-              All 544 points represent real measured interventions from catalogue.json. Positions encode architectural coordinates and measured scores—never fabricated embeddings.
-            </div>
-          </div>
-        </div>
+        <div id="inspectorBody" class="inspector-body"></div>
       </aside>
     </main>
   </div>
