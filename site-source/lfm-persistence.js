@@ -41,7 +41,8 @@
     const value=await json(ref);if(current!==revision)return;rows=value;
     prompts=[...new Set(rows.filter(r=>r.phase==='held_out-history').map(r=>r.prompt))];
     $('prompt-picker').innerHTML=prompts.map((p,i)=>'<option value="'+i+'">'+esc(p)+'</option>').join('');
-    $('prompt-picker').value=String(Math.max(0,prompts.indexOf(before)));$('prompt-picker').disabled=!prompts.length;paint();
+    const commonIndex=prompts.findIndex(prompt=>{const group=rows.filter(r=>r.prompt===prompt&&r.phase==='held_out-history'&&r.condition.startsWith($('mode').value+'-k')&&r.branch_tokens===Number($('branch').value));return group.length===4&&group.every(r=>r.eligible)});
+    $('prompt-picker').value=String(before&&prompts.includes(before)?prompts.indexOf(before):Math.max(0,commonIndex));$('prompt-picker').disabled=!prompts.length;paint();
   }
   for(const id of ['checkpoint','mode','branch'])$(id).addEventListener('change',()=>load().catch(()=>{$('progress').textContent='This evidence selection could not be loaded. Reload to retry.'}));
   $('prompt-picker').addEventListener('change',paint);$('joined').addEventListener('change',paint);

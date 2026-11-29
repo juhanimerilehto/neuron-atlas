@@ -255,6 +255,11 @@ def sync_public():
     for stage in ('02-language-topic-map','03-state-and-token-history'):
         (target / stage).mkdir(exist_ok=True)
         for file in (PASS / stage).glob('*.json'):shutil.copyfile(file,target / stage / file.name)
+    for recovery in ('format-recovery-v1','format-recovery-v2'):
+        if not (PASS/recovery/'manifest.json').exists():continue
+        (target/recovery).mkdir(exist_ok=True)
+        for name in ('manifest.json','citation-options.json','status.json','audit.json','preregistration-receipt.json','preserved-format-v1-hashes.json'):
+            if (PASS/recovery/name).exists():shutil.copyfile(PASS/recovery/name,target/recovery/name)
 
 
 if __name__ == '__main__':

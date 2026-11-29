@@ -175,6 +175,9 @@ def check(public=None):
             for field in ('state','effect','summary','label'):assert p[field]==r[field]
             for field in ('assessment_ref','outcomes_ref','case_file_ref','review_completion_ref'):
                 assert (public/'site-source'/r['pointwise_metrics'][field]).is_file()
+            if r['pointwise_metrics'].get('literal_citation_recovery_ref'):
+                file=public/'site-source'/r['pointwise_metrics']['literal_citation_recovery_ref']
+                assert file.is_file() and sha(file)==r['pointwise_metrics']['literal_citation_manifest_sha256']
     return {'passed':True,'numerical_jobs_reconciled':checked_jobs,'updated_profiles_reconciled':checked_profiles,
             'historical_records_preserved':436,'catalogue_records':544,'public_checked':public is not None,'semantic_summary_checked':summary_checked,'stages':stage_results,
             'checker_sha256':sha(Path(__file__)),'scope':'Independent stored-job, exact-text, preserved-label, pointwise-rate, frozen-gate and paired-semantic-count reconstruction. No inference, new labels or ground-truth claim.'}

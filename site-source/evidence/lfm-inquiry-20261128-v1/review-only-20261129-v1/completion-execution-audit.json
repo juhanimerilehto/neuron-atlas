@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "partial": false,
+  "assessment_complete": true,
+  "remaining": 0,
+  "new_requests": {
+    "Terra": 101,
+    "Sol": 80
+  },
+  "new_accepted": 2322,
+  "retained_prior_pass": 2314,
+  "literal_citation_recoveries": 8,
+  "original_manifest_sha256": "0079c213bd140fd1ba277e9e48eadc5224dc133e3aa9b307db5cc1b466cf3dc5",
+  "format_recovery_manifest_sha256": "1d792aec87148fa42f6cfced3f97a08d75e05f9614d4dfcbec55a5b5f68c4ee4",
+  "completion_audit_sha256": "6a3d0bc6021e64a8442dbaa171409ef9f64eb13390c5559258c08126f31491f1",
+  "generation_jobs": 0,
+  "partitions": [
+    {
+      "partition": "03-state-and-token-history__held_out__Terra",
+      "retained": 0,
+      "new": 1102,
+      "reviewed": 1102
+    },
+    {
+      "partition": "03-state-and-token-history__held_out__Sol",
+      "retained": 0,
+      "new": 1102,
+      "reviewed": 1102
+    },
+    {
+      "partition": "02-language-topic-map__final__Terra",
+      "retained": 767,
+      "new": 1,
+      "reviewed": 768
+    },
+    {
+      "partition": "02-language-topic-map__final__Sol",
+      "retained": 760,
+      "new": 8,
+      "reviewed": 768
+    },
+    {
+      "partition": "03-state-and-token-history__development__Terra",
+      "retained": 446,
+      "new": 104,
+      "reviewed": 550
+    },
+    {
+      "partition": "02-language-topic-map__validation__Terra",
+      "retained": 895,
+      "new": 1,
+      "reviewed": 896
+    },
+    {
+      "partition": "02-language-topic-map__discovery__Terra",
+      "retained": 892,
+      "new": 4,
+      "reviewed": 896
+    }
+  ],
+  "checker_sha256": "8c6e0606718f8f2addfca60fee6baa8a12a79dd42e5bf5fb328f7e67ae13e5c3",
+  "scope": "Independent raw-request replay, declared citation-ID expansion and unchanged v2 semantic validation, no accepted-label rerating, exact overlay unions and unchanged 180/170 total request ceilings including the failed literal-enum attempt. No quote repair or new target-model inference."
+}

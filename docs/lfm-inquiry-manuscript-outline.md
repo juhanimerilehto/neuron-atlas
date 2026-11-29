@@ -1,6 +1,6 @@
 # Working manuscript outline: control and persistence of induced language-model modes
 
-This is an outline, not a completed paper, novelty claim or publication. The numerical programme and dose-map assessments are available in the [results report](campaign-lfm-inquiry-20261128-v1.md); held-out persistence assessment remains unavailable after provider usage-limit failures. The earlier LFM depth results are separately published.
+This is an outline, not a completed paper, novelty claim or publication. The numerical programme and its initial failures are retained in the [original report](campaign-lfm-inquiry-20261128-v1.md). A separately budgeted pass completed all missing semantic annotations; the [completed assessment report](campaign-lfm-inquiry-review-only-20261129-v1.md) includes exact stop-schedule rates, same-history cache comparisons and checkpoint differences. The earlier LFM depth results are separately published.
 
 [Focused primary-source reading and limits of current claims](lfm-inquiry-related-work.md).
 
@@ -10,7 +10,9 @@ This is an outline, not a completed paper, novelty claim or publication. The num
 4. **Assessment reliability.** Both calibration rounds, synthetic versus historical evidence, fresh held-out targets, context consistency, quoted repetition evidence, failed thresholds and remaining uncertainty. Include the post-hoc origin breakdown: the second-round combined pass includes historical-output unanimity of 7/8 under Terra and 6/8 under Sol for semantic repetition. Do not use the mixed-panel pass as evidence of uniform validity.
 5. **Dose-map results.** Full grid, all discovery/validation denominators, frozen final selections, exact same-prompt A/B/AB examples, language/topic/task-quality surfaces and matched random controls. Do not infer synergy from AB-versus-single magnitude differences.
 6. **Persistence results.** Stop-time schedules, fixed histories, exact branch clocks, short-history eligibility, same-history anchors, release distribution contrasts and free continuation annotations. Explain which effects are supported without claiming a unique causal decomposition.
-7. **Robustness and limitations.** BF16/batch sensitivity, greedy decoding, related prompt templates, selected coordinates, LLM rater fallibility, unpinned reviewer service aliases and incomplete reviews. Distinguish literal loops from readable semantic/structural convergence.
+7. **Robustness and limitations.** BF16/batch sensitivity, greedy decoding, related prompt templates, selected coordinates, LLM rater fallibility, unpinned reviewer service aliases, retrospective review completion and reviewer disagreement. Distinguish literal loops from readable semantic/structural convergence.
 8. **Reproducibility appendix.** Source/input manifests, model-file hashes, journal IDs, prompt partitions, public receipts, request ceilings, raw-attempt retention, technical failures and versioned recoveries. Supply machine-readable tables and exact case IDs for every figure/example.
 
 A book-length route can expand these sections into a chronological account of methods, failures, interpretation and engineering. Preserve the separation between measured evidence, working explanations and unexecuted ideas in either format.
+
+The completed review supports topic carryover in both checkpoints with identical visible histories and altered cache construction. Workshop effects are stronger under early shutoff than continuous steering on these prompts. The joint French/geopolitical criterion still fails in all six selected checkpoint/settings. Preserve the finite, descriptive interpretation and missing matched random-direction cache controls.

@@ -1,5 +1,7 @@
 # LFM stop-time and fixed-history study
 
+**Assessment update, 29 November 2026:** the separately budgeted saved-response pass has now filled all 2,322 missing annotations, with zero new generations. [Completed semantic results, checkpoint comparisons and exact examples](campaign-lfm-inquiry-review-only-20261129-v1.md) supersede the missing-label status below. The following report retains the initial release, its denominators and failure history.
+
 24 measured stop-time settings were added. Each checkpoint has 888 assignments: 312 free responses and 576 history branches. Short histories remain ineligible; no post-EOS tokens are invented.
 
 **Held-out behavioral review is unavailable.** The Codex CLI returned account usage-limit errors. Neither Terra nor Sol supplied accepted held-out persistence labels; dashes mean unreviewed, not zero effects. Numerical cache/history contrasts and exact response pairs remain available. No extra requests beyond the frozen ceilings were issued.

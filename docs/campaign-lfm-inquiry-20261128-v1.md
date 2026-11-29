@@ -1,5 +1,7 @@
 # LFM inquiry: measured results and assessment status
 
+**Assessment update, 29 November 2026:** the separately budgeted saved-response pass has now filled all 2,322 missing annotations, with zero new generations. [Completed semantic results, checkpoint comparisons and exact examples](campaign-lfm-inquiry-review-only-20261129-v1.md) supersede the missing-label status below. The following report retains the initial release, its denominators and failure history.
+
 The numerical programme finished on 28 November 2026. Behavioral review is incomplete because the Codex CLI reached an account usage limit during the persistence study. The public evidence distinguishes measured responses, accepted annotations and missing judgments. No missing label is treated as a negative result.
 
 The run completed 4,336 configurations: 2,168 in each pinned LFM2.5-350M checkpoint. This includes 124 ineligible history assignments—60 original, 64 edited—whose source responses ended before the assigned branch. There are 4,212 non-ineligible configurations. Untouched anchor rows are additional physical executions, not extra configurations in these totals. Model-weight hashes and frozen sources passed the separate read-only audit; the worker exited.

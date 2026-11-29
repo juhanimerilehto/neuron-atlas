@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "numerical_jobs_reconciled": 4336,
+  "updated_profiles_reconciled": 108,
+  "historical_records_preserved": 436,
+  "catalogue_records": 544,
+  "public_checked": false,
+  "semantic_summary_checked": true,
+  "stages": [
+    {
+      "stage": "02-language-topic-map",
+      "profiles": 84,
+      "qualified_joint_settings": 0
+    },
+    {
+      "stage": "03-state-and-token-history",
+      "profiles": 24,
+      "qualified_joint_settings": 0
+    }
+  ],
+  "checker_sha256": "5fb782622b1bf926ea02d9da996ce26a1e386f3c59664551d58b4054b4c207e7",
+  "scope": "Independent stored-job, exact-text, preserved-label, pointwise-rate, frozen-gate and paired-semantic-count reconstruction. No inference, new labels or ground-truth claim."
+}

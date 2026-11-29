@@ -1,5 +1,7 @@
 # LFM language/topic dose map
 
+**Assessment update, 29 November 2026:** the separately budgeted saved-response pass has now filled all 2,322 missing annotations, with zero new generations. [Completed semantic results, checkpoint comparisons and exact examples](campaign-lfm-inquiry-review-only-20261129-v1.md) supersede the missing-label status below. The following report retains the initial release, its denominators and failure history.
+
 The stage adds 84 assessed joint-setting records across the two checkpoints. 0 meet the new readable French/geopolitical criterion. These are settings of the same two coordinates, not that many independent modes.
 
 [Interactive measured map](https://juhanimerilehto.github.io/neuron-atlas/lfm-control-map.html) · [Protocol and new criteria](lfm-inquiry-20261128-v1.md) · [Review-validity recovery](lfm-inquiry-review-recovery-v1.md)
