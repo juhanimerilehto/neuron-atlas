@@ -27,6 +27,8 @@ jobs:
         run: node scripts/check_lfm_persistence.mjs
       - name: Verify 3D Atlas visualizer
         run: node scripts/check_atlas_3d.mjs
+      - name: Verify focused confirmation evidence
+        run: node scripts/check_confirmation.mjs
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site-source

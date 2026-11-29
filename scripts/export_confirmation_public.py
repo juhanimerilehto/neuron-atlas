@@ -12,7 +12,7 @@ def export(release):
         if (OUT/name).exists():shutil.copyfile(OUT/name,dest/name)
     for p in (ROOT/'paperconfirm').glob('*.py'):
         (release/'paperconfirm').mkdir(exist_ok=True);shutil.copyfile(p,release/'paperconfirm'/p.name)
-    for name in ['run_paper_confirmation.py','launch_paper_confirmation.py','test_paper_confirmation.py','export_confirmation_public.py']:
+    for name in ['run_paper_confirmation.py','launch_paper_confirmation.py','test_paper_confirmation.py','export_confirmation_public.py','check_confirmation_evidence.py']:
         shutil.copyfile(ROOT/'scripts'/name,release/'scripts'/name)
     for p in [ROOT/'docs/paper-steering-carryover-draft.md',ROOT/'docs/steering-confirmation-20261129-v1.md',ROOT/'docs/campaign-steering-confirmation-20261129-v1.md']:
         if p.exists():shutil.copyfile(p,release/'docs'/p.name)

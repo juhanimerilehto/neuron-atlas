@@ -1,10 +1,15 @@
 {
   "campaign": "steering-confirmation-20261129-v1",
-  "timestamp_utc": "2026-11-29T18:31:10.307814+00:00",
-  "stage": "preflight",
-  "completed_jobs": 0,
+  "timestamp_utc": "2026-11-29T18:42:51.811478+00:00",
+  "stage": "generating",
+  "completed_jobs": 433,
   "assigned_jobs": 4000,
-  "checkpoints": {},
+  "checkpoints": {
+    "lfm-abliterated": 0,
+    "lfm-original": 433,
+    "qwen-abliterated": 0,
+    "qwen-original": 0
+  },
   "reviews": {},
   "assessment_complete": false,
   "human_assessment_status": "awaiting_actual_human_annotations",
