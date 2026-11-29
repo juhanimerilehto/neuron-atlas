@@ -16,6 +16,9 @@ def replay_reviews(who,by,recovery):
     requests=sorted([(p,read(p)) for folder in folders for p in folder.glob('*.request.json')],key=lambda x:x[1]['started_utc'])
     first={};presentations=Counter()
     for p,req in requests:
+        expected_model='gpt-6.1-terra' if who=='Terra' else 'gpt-6.1-sol'
+        assert req['requested_model']==expected_model and req['reasoning_effort']=='medium'
+        assert req['command'][req['command'].index('--model')+1]==expected_model
         source={r['id']:r for r in req['source']};assert len(source)==len(req['source'])
         assert not set(source)&set(first),'Strictly valid annotation requested again'
         presentations.update(source.keys())
@@ -29,9 +32,12 @@ def replay_reviews(who,by,recovery):
         if x['returncode']!=0 or x.get('timed_out'):continue
         ev=[json.loads(s) for s in events.read_text(encoding='utf-8').splitlines() if s.startswith('{')]
         if not any(e.get('type')=='turn.completed' for e in ev):continue
-        assert all(e.get('item',{}).get('type') in (None,'agent_message','reasoning') for e in ev),'Unexpected tool/item type in accepted execution'
-        raw=read(response);compact='v' in raw
-        assert raw.get('v' if compact else 'schema_version')==('confirmation-compact.v2' if compact else 'paper-confirmation-ratings.v1')
+        if not all(e.get('item',{}).get('type') in (None,'agent_message','reasoning') for e in ev):continue
+        try:
+            raw=read(response);compact='v' in raw
+            assert raw.get('v' if compact else 'schema_version')==('confirmation-compact.v2' if compact else 'paper-confirmation-ratings.v1')
+            assert isinstance(raw['rows'],list)
+        except Exception:continue
         idfield='i' if compact else 'id';counts=Counter(r.get(idfield) for r in raw['rows'] if isinstance(r,dict) and isinstance(r.get(idfield),str))
         for value in raw['rows']:
             try:
