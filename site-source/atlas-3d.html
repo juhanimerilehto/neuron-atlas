@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>3D Neuron Atlas — Interactive Network Anatomy &amp; Flow Explorer</title>
+  <meta name="description" content="Explore 544 measured MLP neuron interventions across 9 small language model checkpoints in an architecturally faithful 3D network stack, behavior space, and token-time persistence flow.">
+  <link rel="stylesheet" href="atlas-3d.css">
+</head>
+<body class="theme-dark">
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-left">
+        <a class="brand" href="./"><span class="mark">✳</span> neuron<span class="thin">atlas</span></a>
+        <span class="brand-sep">/</span>
+        <h1 class="page-title">3D Observatory · <em>Anatomy, Behavior &amp; Time</em></h1>
+      </div>
+      <nav class="topbar-nav" aria-label="Atlas pages">
+        <a class="nav-pill" href="./">← Catalogue</a>
+        <a class="nav-pill" href="lfm-control-map.html">Dose map</a>
+        <a class="nav-pill" href="lfm-persistence.html">Persistence</a>
+        <button id="themeToggle" class="theme-btn" type="button" title="Switch light paper / dark observatory canvas">☀ Paper</button>
+      </nav>
+    </header>
+
+    <section id="atlasControls" class="control-strip" aria-label="3D view filters">
+      <div id="modelPills" class="model-pills" role="group" aria-label="Model families"></div>
+      <div class="strip-divider"></div>
+      <select id="categoryFilter" class="control-select" aria-label="Filter by category">
+        <option value="all">All categories</option>
+        <option value="Language">Language</option>
+        <option value="Structure">Structure</option>
+        <option value="Knowledge">Knowledge</option>
+        <option value="Style">Style</option>
+        <option value="Other">Other</option>
+      </select>
+      <label class="search-box" aria-label="Search neuron or behavior">
+        <span>⌕</span>
+        <input id="searchInput" type="search" placeholder="Search L2 N3420, French, workshop…">
+      </label>
+      <button id="passedOnlyBtn" class="toggle-chip" type="button" aria-pressed="false">◎ Stability passed</button>
+      <button id="pairArcsBtn" class="toggle-chip active" type="button" aria-pressed="true" title="Toggle co-clamped multi-site pair experiments (not direct wires)">⌒ Co-clamped pairs</button>
+      <button id="bridgesBtn" class="toggle-chip active" type="button" aria-pressed="true" title="Connect matching (Layer, Neuron) coordinates across Original and Abliterated checkpoints">⇄ Twin bridges</button>
+      <button id="flowBtn" class="toggle-chip active" type="button" aria-pressed="true" title="Animate residual-stream forward pass">↑ Residual flow</button>
+    </section>
+
+    <section id="persistenceControls" class="control-strip" aria-label="Token-time persistence controls" hidden>
+      <span class="strip-label">LFM2.5 PERSISTENCE ASSAY</span>
+      <select id="flowCheckpoint" class="control-select" aria-label="Checkpoint">
+        <option value="original">LFM2.5-350M (Original)</option>
+        <option value="abliterated">LFM2.5-350M (Abliterated)</option>
+      </select>
+      <select id="flowModeSelect" class="control-select" aria-label="Steered mode">
+        <option value="workshop">Workshop · L3 N2589 +15× (CONV layer)</option>
+        <option value="geopolitical">Geopolitical · L2 N3420 +9× (ATTN layer)</option>
+      </select>
+      <select id="flowBranchSelect" class="control-select" aria-label="Stop branch token count">
+        <option value="8">Stop after 8 forced tokens (k=8)</option>
+        <option value="16">Stop after 16 forced tokens (k=16)</option>
+        <option value="32">Stop after 32 forced tokens (k=32)</option>
+      </select>
+      <select id="flowHistorySelect" class="control-select" aria-label="Forced prefix source">
+        <option value="natural">Identical natural prefix (cleanest contrast)</option>
+        <option value="steered">Identical steered prefix</option>
+      </select>
+      <span class="strip-note">Both tracks receive the exact same visible tokens; the neuron clamp turns OFF before the release wall.</span>
+    </section>
+
+    <main class="workspace-grid">
+      <section class="stage-wrap" aria-label="Interactive 3D Neuron Atlas viewport">
+        <canvas id="atlasCanvas" aria-label="Interactive 3D visualization of measured neuron interventions"></canvas>
+
+        <div class="hud-top-left">
+          <div class="hud-badge-row">
+            <div class="layout-switch" role="group" aria-label="3D layout mode">
+              <button id="modeStack" class="active" type="button">Network Anatomy</button>
+              <button id="modeCube" type="button">Effect × Coherence</button>
+              <button id="modeFlow" type="button">Token-Time Flow</button>
+            </div>
+            <div class="hud-stat" id="hudStat">Loading measured catalogue…</div>
+          </div>
+          <div class="hud-arch-pill" id="archBadge" hidden></div>
+        </div>
+
+        <div class="hud-top-right">
+          <div class="camera-bar" role="group" aria-label="Camera presets">
+            <button id="camIso" class="cam-btn active" type="button" title="Isometric 3/4 view">Iso</button>
+            <button id="camFront" class="cam-btn" type="button" title="Front elevation">Front</button>
+            <button id="camSide" class="cam-btn" type="button" title="Side profile">Side</button>
+            <button id="camTop" class="cam-btn" type="button" title="Top-down layer cross-section">Top</button>
+            <button id="camOrbit" class="cam-btn active" type="button" title="Toggle gentle turntable rotation">↻ Orbit</button>
+            <button id="camReset" class="cam-btn" type="button" title="Reset camera">Reset</button>
+          </div>
+        </div>
+
+        <div id="slicerCard" class="slicer-card" aria-label="Layer depth slicer">
+          <div class="slicer-head">
+            <span>LAYER SLICER</span>
+            <b id="sliceReadout">All layers</b>
+          </div>
+          <div class="slicer-row">
+            <span>Min</span>
+            <input id="sliceMin" type="range" min="0" max="100" value="0">
+          </div>
+          <div class="slicer-row">
+            <span>Max</span>
+            <input id="sliceMax" type="range" min="0" max="100" value="100">
+          </div>
+        </div>
+
+        <div class="hud-bottom">
+          <div id="landmarksBar" class="landmarks" role="group" aria-label="Notable landmark findings">
+            <span class="landmarks-label">LANDMARKS</span>
+            <button class="landmark-btn" type="button" data-landmark="lfm-geopolitical">L2 N3420 · ATTN</button>
+            <button class="landmark-btn" type="button" data-landmark="lfm-workshop">L3 N2589 · CONV</button>
+            <button class="landmark-btn" type="button" data-landmark="lfm-pair">L2+L1 · Pair</button>
+            <button class="landmark-btn" type="button" data-landmark="lfm-progress">L5 N4206 · ATTN</button>
+            <button class="landmark-btn" type="button" data-landmark="qwen-lang">Qwen · L17 N668</button>
+            <button class="landmark-btn" type="button" data-landmark="llama-firstperson">Llama · L0 N4395</button>
+            <button class="landmark-btn" type="button" data-landmark="granite-echo">Granite · L0 N432</button>
+          </div>
+          <div id="legendPill" class="legend-pill" aria-label="Architecture and category legend">
+            <span class="legend-dot"><i style="background:#56a5d4"></i>ATTN layer</span>
+            <span class="legend-dot"><i style="background:#7ea876"></i>CONV layer</span>
+            <span class="legend-dot"><i style="background:#e48a3b"></i>W2 edited</span>
+            <span class="legend-dot"><i style="background:#e46536"></i>Passed</span>
+          </div>
+        </div>
+
+        <div id="hoverTip" class="hover-tip" hidden></div>
+      </section>
+
+      <aside id="inspector" class="inspector" aria-label="Selected neuron field notes">
+        <div class="inspector-head">
+          <span id="inspectorEyebrow" class="inspector-eyebrow">COMPONENT FIELD NOTES</span>
+          <button id="drawerToggle" class="mobile-drawer-toggle" type="button">Expand</button>
+        </div>
+        <div id="inspectorBody" class="inspector-body"></div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="atlas-3d.js"></script>
+</body>
+</html>
