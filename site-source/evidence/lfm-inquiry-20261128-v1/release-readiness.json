@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-11-29T12:58:38.568146+00:00",
+  "local_dataset_ready": true,
+  "numerical_measurements_complete": true,
+  "held_out_persistence_semantic_review_complete": false,
+  "configuration_assignments": 4336,
+  "ineligible_history_assignments": 124,
+  "catalogue_records": 544,
+  "preserved_historical_records": 436,
+  "assessed_map_settings": 84,
+  "unreviewed_persistence_settings": 24,
+  "registered_joint_settings_qualified": 0,
+  "review_attempts": {
+    "Terra": 254,
+    "Sol": 148
+  },
+  "new_review_requests_on_resumption": 0,
+  "audit_sha256": {
+    "final-audit.json": "c2921ff5627861ecc4577bef2fcf9eccd27fc581b6f55ab6d0e222c83576bf84",
+    "projection-audit-final.json": "84c17e4f0d0d21edbcc3cee683e9c54fc11f8fff2544f4778c0832d7025f23bb",
+    "cache-anchor-conformance-v1.json": "01c9ca9f909313ee84d757243611768a82f2979ebd3f57f5064b6d315e623f71",
+    "process-exit-verification.json": "80730a728ab7db0ba91b9a66cd354999e8555e0d774bd0810333fa53c6888cf7",
+    "reviewer-availability-diagnosis-v1.json": "9a87f3397cf0af3b0e3d4d1d3fff06c649e4581a2d0a80fda9464f4a4b8fec99"
+  },
+  "scope": "Ready for an honestly labeled evidence release. Numerical/source/record integrity passes do not imply that missing semantic judgments are complete. Public deployment is verified separately."
+}

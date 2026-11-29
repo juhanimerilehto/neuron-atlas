@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "counts": {
+    "original": {
+      "eligible_on": 258,
+      "eligible_off": 258
+    },
+    "abliterated": {
+      "eligible_on": 256,
+      "eligible_off": 256
+    }
+  },
+  "maximum_anchor_vs_selected_off_js_difference": 0.0,
+  "maximum_untouched_anchor_js": 0.0,
+  "checker_source_sha256": "bd77c58854c312faeb2cc1900912190e99784f35419a75df285a26058fb5dea8",
+  "raw_pairs_sha256": "df0fb977c5c54b7692d56b928754d5c4e6ac828ba196e1d9e0890e710a4204f2",
+  "scope": "Exact saved-token and JS linkage within native physical batches. No new model calls; this is not independent hardware replication or semantic validation."
+}

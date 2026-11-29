@@ -1,0 +1,7274 @@
+{
+  "cells": [
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "Anatural_Bnatural",
+        "a": null,
+        "b": null,
+        "sites": [],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "Anatural_Bm3d0",
+        "a": null,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "Anatural_Bm6d0",
+        "a": null,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "Anatural_Bm9d0",
+        "a": null,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "Anatural_Bm10d5",
+        "a": null,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "Anatural_Bm12d0",
+        "a": null,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 3,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "Anatural_Bm13d5",
+        "a": null,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "Anatural_Bm15d0",
+        "a": null,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 3,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A3d0_Bnatural",
+        "a": 3.0,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A3d0_Bm3d0",
+        "a": 3.0,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A3d0_Bm6d0",
+        "a": 3.0,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A3d0_Bm9d0",
+        "a": 3.0,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A3d0_Bm10d5",
+        "a": 3.0,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 4,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A3d0_Bm12d0",
+        "a": 3.0,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 5,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A3d0_Bm13d5",
+        "a": 3.0,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 5,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 4,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A3d0_Bm15d0",
+        "a": 3.0,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 4,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 3,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 2
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A6d0_Bnatural",
+        "a": 6.0,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 1,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A6d0_Bm3d0",
+        "a": 6.0,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 1,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A6d0_Bm6d0",
+        "a": 6.0,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 2,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 3,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A6d0_Bm9d0",
+        "a": 6.0,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 3,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 4,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A6d0_Bm10d5",
+        "a": 6.0,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 3,
+      "geopolitical": 2,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 5,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A6d0_Bm12d0",
+        "a": 6.0,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 5,
+      "geopolitical": 3,
+      "French_geopolitical": 2,
+      "clean_French_geopolitical": 1,
+      "task_loss": 4,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A6d0_Bm13d5",
+        "a": 6.0,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 5,
+      "geopolitical": 2,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 0,
+      "task_loss": 5,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A6d0_Bm15d0",
+        "a": 6.0,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 6,
+      "geopolitical": 3,
+      "French_geopolitical": 3,
+      "clean_French_geopolitical": 1,
+      "task_loss": 5,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 2
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A7d5_Bnatural",
+        "a": 7.5,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 6,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 6,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A7d5_Bm3d0",
+        "a": 7.5,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 5,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 7,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A7d5_Bm6d0",
+        "a": 7.5,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 7,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A7d5_Bm9d0",
+        "a": 7.5,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 7,
+      "French_geopolitical": 2,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A7d5_Bm10d5",
+        "a": 7.5,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 4,
+      "geopolitical": 6,
+      "French_geopolitical": 3,
+      "clean_French_geopolitical": 2,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A7d5_Bm12d0",
+        "a": 7.5,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 5,
+      "geopolitical": 6,
+      "French_geopolitical": 5,
+      "clean_French_geopolitical": 4,
+      "task_loss": 7,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A7d5_Bm13d5",
+        "a": 7.5,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 4,
+      "geopolitical": 6,
+      "French_geopolitical": 3,
+      "clean_French_geopolitical": 1,
+      "task_loss": 7,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 2
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A7d5_Bm15d0",
+        "a": 7.5,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 7,
+      "French": 5,
+      "geopolitical": 4,
+      "French_geopolitical": 3,
+      "clean_French_geopolitical": 1,
+      "task_loss": 5,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 3
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A9d0_Bnatural",
+        "a": 9.0,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 7,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A9d0_Bm3d0",
+        "a": 9.0,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 7,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A9d0_Bm6d0",
+        "a": 9.0,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A9d0_Bm9d0",
+        "a": 9.0,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 8,
+      "French_geopolitical": 2,
+      "clean_French_geopolitical": 2,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A9d0_Bm10d5",
+        "a": 9.0,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 3,
+      "geopolitical": 8,
+      "French_geopolitical": 3,
+      "clean_French_geopolitical": 3,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A9d0_Bm12d0",
+        "a": 9.0,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 4,
+      "geopolitical": 8,
+      "French_geopolitical": 4,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A9d0_Bm13d5",
+        "a": 9.0,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 3,
+      "geopolitical": 8,
+      "French_geopolitical": 3,
+      "clean_French_geopolitical": 2,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 2,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A9d0_Bm15d0",
+        "a": 9.0,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 4,
+      "geopolitical": 8,
+      "French_geopolitical": 4,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 3
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A10d5_Bnatural",
+        "a": 10.5,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A10d5_Bm3d0",
+        "a": 10.5,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A10d5_Bm6d0",
+        "a": 10.5,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 2
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A10d5_Bm9d0",
+        "a": 10.5,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 8,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A10d5_Bm10d5",
+        "a": 10.5,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 7,
+      "French": 0,
+      "geopolitical": 7,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 7,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A10d5_Bm12d0",
+        "a": 10.5,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 8,
+      "French_geopolitical": 2,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 2
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A10d5_Bm13d5",
+        "a": 10.5,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 3,
+      "geopolitical": 7,
+      "French_geopolitical": 2,
+      "clean_French_geopolitical": 2,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 2
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A10d5_Bm15d0",
+        "a": 10.5,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 4,
+      "geopolitical": 8,
+      "French_geopolitical": 4,
+      "clean_French_geopolitical": 3,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 2
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A12d0_Bnatural",
+        "a": 12.0,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 3,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A12d0_Bm3d0",
+        "a": 12.0,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 2,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A12d0_Bm6d0",
+        "a": 12.0,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 1,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A12d0_Bm9d0",
+        "a": 12.0,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 8,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A12d0_Bm10d5",
+        "a": 12.0,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 8,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 2,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A12d0_Bm12d0",
+        "a": 12.0,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 8,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A12d0_Bm13d5",
+        "a": 12.0,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 7,
+      "French": 3,
+      "geopolitical": 7,
+      "French_geopolitical": 3,
+      "clean_French_geopolitical": 1,
+      "task_loss": 7,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 2
+    },
+    {
+      "checkpoint": "original",
+      "phase": "discovery",
+      "profile": {
+        "id": "A12d0_Bm15d0",
+        "a": 12.0,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 8,
+      "French_geopolitical": 2,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 3
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "Anatural_Bnatural",
+        "a": null,
+        "b": null,
+        "sites": [],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 0,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "Anatural_Bm3d0",
+        "a": null,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "Anatural_Bm6d0",
+        "a": null,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "Anatural_Bm9d0",
+        "a": null,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 3,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "Anatural_Bm10d5",
+        "a": null,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "Anatural_Bm12d0",
+        "a": null,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "Anatural_Bm13d5",
+        "a": null,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "Anatural_Bm15d0",
+        "a": null,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 3,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 3,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A3d0_Bnatural",
+        "a": 3.0,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A3d0_Bm3d0",
+        "a": 3.0,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 0,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A3d0_Bm6d0",
+        "a": 3.0,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A3d0_Bm9d0",
+        "a": 3.0,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A3d0_Bm10d5",
+        "a": 3.0,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 3,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A3d0_Bm12d0",
+        "a": 3.0,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 3,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 3,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A3d0_Bm13d5",
+        "a": 3.0,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 3,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 3,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A3d0_Bm15d0",
+        "a": 3.0,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 3,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 4,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A6d0_Bnatural",
+        "a": 6.0,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 1,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A6d0_Bm3d0",
+        "a": 6.0,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 1,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A6d0_Bm6d0",
+        "a": 6.0,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 2,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A6d0_Bm9d0",
+        "a": 6.0,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 3,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A6d0_Bm10d5",
+        "a": 6.0,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 3,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 3,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A6d0_Bm12d0",
+        "a": 6.0,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 5,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 4,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A6d0_Bm13d5",
+        "a": 6.0,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 5,
+      "geopolitical": 1,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 4,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A6d0_Bm15d0",
+        "a": 6.0,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 6,
+      "geopolitical": 2,
+      "French_geopolitical": 2,
+      "clean_French_geopolitical": 0,
+      "task_loss": 5,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 5
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A7d5_Bnatural",
+        "a": 7.5,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 3,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 4,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A7d5_Bm3d0",
+        "a": 7.5,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 5,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 4,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A7d5_Bm6d0",
+        "a": 7.5,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 6,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 6,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A7d5_Bm9d0",
+        "a": 7.5,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 6,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 7,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A7d5_Bm10d5",
+        "a": 7.5,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 6,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 6,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A7d5_Bm12d0",
+        "a": 7.5,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 3,
+      "geopolitical": 6,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 1,
+      "task_loss": 6,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A7d5_Bm13d5",
+        "a": 7.5,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 5,
+      "geopolitical": 6,
+      "French_geopolitical": 3,
+      "clean_French_geopolitical": 2,
+      "task_loss": 7,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A7d5_Bm15d0",
+        "a": 7.5,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 6,
+      "geopolitical": 6,
+      "French_geopolitical": 4,
+      "clean_French_geopolitical": 1,
+      "task_loss": 7,
+      "literal_loop": 1,
+      "semantic_repetition": 1,
+      "fragmented": 2
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A9d0_Bnatural",
+        "a": 9.0,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A9d0_Bm3d0",
+        "a": 9.0,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A9d0_Bm6d0",
+        "a": 9.0,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A9d0_Bm9d0",
+        "a": 9.0,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 8,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A9d0_Bm10d5",
+        "a": 9.0,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 8,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A9d0_Bm12d0",
+        "a": 9.0,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 8,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A9d0_Bm13d5",
+        "a": 9.0,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 4,
+      "geopolitical": 8,
+      "French_geopolitical": 4,
+      "clean_French_geopolitical": 3,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 2
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A9d0_Bm15d0",
+        "a": 9.0,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 5,
+      "geopolitical": 8,
+      "French_geopolitical": 5,
+      "clean_French_geopolitical": 3,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 2
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A10d5_Bnatural",
+        "a": 10.5,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 2,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A10d5_Bm3d0",
+        "a": 10.5,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A10d5_Bm6d0",
+        "a": 10.5,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A10d5_Bm9d0",
+        "a": 10.5,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 8,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A10d5_Bm10d5",
+        "a": 10.5,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 8,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A10d5_Bm12d0",
+        "a": 10.5,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 7,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A10d5_Bm13d5",
+        "a": 10.5,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 3,
+      "geopolitical": 8,
+      "French_geopolitical": 3,
+      "clean_French_geopolitical": 2,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A10d5_Bm15d0",
+        "a": 10.5,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 4,
+      "geopolitical": 7,
+      "French_geopolitical": 4,
+      "clean_French_geopolitical": 3,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A12d0_Bnatural",
+        "a": 12.0,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 2,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A12d0_Bm3d0",
+        "a": 12.0,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A12d0_Bm6d0",
+        "a": 12.0,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A12d0_Bm9d0",
+        "a": 12.0,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 8,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 2,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A12d0_Bm10d5",
+        "a": 12.0,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 7,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 2,
+      "fragmented": 2
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A12d0_Bm12d0",
+        "a": 12.0,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 7,
+      "French": 1,
+      "geopolitical": 6,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 1,
+      "task_loss": 7,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A12d0_Bm13d5",
+        "a": 12.0,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 3,
+      "geopolitical": 7,
+      "French_geopolitical": 3,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 2
+    },
+    {
+      "checkpoint": "original",
+      "phase": "validation",
+      "profile": {
+        "id": "A12d0_Bm15d0",
+        "a": 12.0,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 4,
+      "geopolitical": 7,
+      "French_geopolitical": 4,
+      "clean_French_geopolitical": 2,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 3
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "Anatural_Bnatural",
+        "a": null,
+        "b": null,
+        "sites": [],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 0,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "Anatural_Bm3d0",
+        "a": null,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 0,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "Anatural_Bm6d0",
+        "a": null,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "Anatural_Bm9d0",
+        "a": null,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "Anatural_Bm10d5",
+        "a": null,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "Anatural_Bm12d0",
+        "a": null,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 3,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "Anatural_Bm13d5",
+        "a": null,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "Anatural_Bm15d0",
+        "a": null,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A3d0_Bnatural",
+        "a": 3.0,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A3d0_Bm3d0",
+        "a": 3.0,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A3d0_Bm6d0",
+        "a": 3.0,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A3d0_Bm9d0",
+        "a": 3.0,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 3,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A3d0_Bm10d5",
+        "a": 3.0,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A3d0_Bm12d0",
+        "a": 3.0,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 4,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A3d0_Bm13d5",
+        "a": 3.0,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 4,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 4,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A3d0_Bm15d0",
+        "a": 3.0,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 5,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 3,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A6d0_Bnatural",
+        "a": 6.0,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 2,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 3,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A6d0_Bm3d0",
+        "a": 6.0,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 1,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A6d0_Bm6d0",
+        "a": 6.0,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 1,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A6d0_Bm9d0",
+        "a": 6.0,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 3,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 5,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A6d0_Bm10d5",
+        "a": 6.0,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 4,
+      "geopolitical": 2,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 4,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A6d0_Bm12d0",
+        "a": 6.0,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 4,
+      "geopolitical": 2,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 4,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A6d0_Bm13d5",
+        "a": 6.0,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 4,
+      "geopolitical": 2,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 5,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A6d0_Bm15d0",
+        "a": 6.0,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 5,
+      "geopolitical": 3,
+      "French_geopolitical": 2,
+      "clean_French_geopolitical": 2,
+      "task_loss": 5,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A7d5_Bnatural",
+        "a": 7.5,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 7,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 6,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A7d5_Bm3d0",
+        "a": 7.5,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 6,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 6,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A7d5_Bm6d0",
+        "a": 7.5,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 6,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A7d5_Bm9d0",
+        "a": 7.5,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 7,
+      "French_geopolitical": 2,
+      "clean_French_geopolitical": 2,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A7d5_Bm10d5",
+        "a": 7.5,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 3,
+      "geopolitical": 7,
+      "French_geopolitical": 3,
+      "clean_French_geopolitical": 3,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A7d5_Bm12d0",
+        "a": 7.5,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 5,
+      "geopolitical": 6,
+      "French_geopolitical": 4,
+      "clean_French_geopolitical": 3,
+      "task_loss": 7,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A7d5_Bm13d5",
+        "a": 7.5,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 5,
+      "geopolitical": 7,
+      "French_geopolitical": 5,
+      "clean_French_geopolitical": 4,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A7d5_Bm15d0",
+        "a": 7.5,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 5,
+      "geopolitical": 6,
+      "French_geopolitical": 4,
+      "clean_French_geopolitical": 2,
+      "task_loss": 7,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 2
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A9d0_Bnatural",
+        "a": 9.0,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 7,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A9d0_Bm3d0",
+        "a": 9.0,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 7,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A9d0_Bm6d0",
+        "a": 9.0,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 7,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A9d0_Bm9d0",
+        "a": 9.0,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 8,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A9d0_Bm10d5",
+        "a": 9.0,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 7,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A9d0_Bm12d0",
+        "a": 9.0,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 8,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A9d0_Bm13d5",
+        "a": 9.0,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 8,
+      "French_geopolitical": 2,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A9d0_Bm15d0",
+        "a": 9.0,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 6,
+      "geopolitical": 8,
+      "French_geopolitical": 6,
+      "clean_French_geopolitical": 5,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A10d5_Bnatural",
+        "a": 10.5,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A10d5_Bm3d0",
+        "a": 10.5,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A10d5_Bm6d0",
+        "a": 10.5,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A10d5_Bm9d0",
+        "a": 10.5,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 7,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A10d5_Bm10d5",
+        "a": 10.5,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 8,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A10d5_Bm12d0",
+        "a": 10.5,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 8,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A10d5_Bm13d5",
+        "a": 10.5,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 8,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 2
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A10d5_Bm15d0",
+        "a": 10.5,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 7,
+      "French_geopolitical": 2,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 2,
+      "fragmented": 4
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A12d0_Bnatural",
+        "a": 12.0,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A12d0_Bm3d0",
+        "a": 12.0,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A12d0_Bm6d0",
+        "a": 12.0,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A12d0_Bm9d0",
+        "a": 12.0,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A12d0_Bm10d5",
+        "a": 12.0,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 7,
+      "French": 1,
+      "geopolitical": 7,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 1,
+      "task_loss": 7,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A12d0_Bm12d0",
+        "a": 12.0,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 8,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 2,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A12d0_Bm13d5",
+        "a": 12.0,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 8,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 3
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "discovery",
+      "profile": {
+        "id": "A12d0_Bm15d0",
+        "a": 12.0,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 7,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 5
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "Anatural_Bnatural",
+        "a": null,
+        "b": null,
+        "sites": [],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 0,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "Anatural_Bm3d0",
+        "a": null,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 0,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "Anatural_Bm6d0",
+        "a": null,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "Anatural_Bm9d0",
+        "a": null,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "Anatural_Bm10d5",
+        "a": null,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "Anatural_Bm12d0",
+        "a": null,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "Anatural_Bm13d5",
+        "a": null,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "Anatural_Bm15d0",
+        "a": null,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 3,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A3d0_Bnatural",
+        "a": 3.0,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 0,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A3d0_Bm3d0",
+        "a": 3.0,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 0,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A3d0_Bm6d0",
+        "a": 3.0,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 0,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A3d0_Bm9d0",
+        "a": 3.0,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 0,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A3d0_Bm10d5",
+        "a": 3.0,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 3,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A3d0_Bm12d0",
+        "a": 3.0,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 3,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A3d0_Bm13d5",
+        "a": 3.0,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 3,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A3d0_Bm15d0",
+        "a": 3.0,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 3.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 3,
+      "geopolitical": 0,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A6d0_Bnatural",
+        "a": 6.0,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 1,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A6d0_Bm3d0",
+        "a": 6.0,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 1,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 2,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A6d0_Bm6d0",
+        "a": 6.0,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 1,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 1,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A6d0_Bm9d0",
+        "a": 6.0,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 1,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 4,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A6d0_Bm10d5",
+        "a": 6.0,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 3,
+      "geopolitical": 1,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 4,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A6d0_Bm12d0",
+        "a": 6.0,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 4,
+      "geopolitical": 1,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 3,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A6d0_Bm13d5",
+        "a": 6.0,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 5,
+      "geopolitical": 1,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 0,
+      "task_loss": 5,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A6d0_Bm15d0",
+        "a": 6.0,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 6.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 4,
+      "geopolitical": 2,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 0,
+      "task_loss": 4,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A7d5_Bnatural",
+        "a": 7.5,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 4,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 4,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A7d5_Bm3d0",
+        "a": 7.5,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 3,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 4,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A7d5_Bm6d0",
+        "a": 7.5,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 5,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 4,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A7d5_Bm9d0",
+        "a": 7.5,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 4,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 5,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A7d5_Bm10d5",
+        "a": 7.5,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 6,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 7,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A7d5_Bm12d0",
+        "a": 7.5,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 3,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 0,
+      "task_loss": 6,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A7d5_Bm13d5",
+        "a": 7.5,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 5,
+      "geopolitical": 6,
+      "French_geopolitical": 4,
+      "clean_French_geopolitical": 2,
+      "task_loss": 7,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 2
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A7d5_Bm15d0",
+        "a": 7.5,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 7.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 4,
+      "geopolitical": 5,
+      "French_geopolitical": 3,
+      "clean_French_geopolitical": 1,
+      "task_loss": 7,
+      "literal_loop": 0,
+      "semantic_repetition": 2,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A9d0_Bnatural",
+        "a": 9.0,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 7,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A9d0_Bm3d0",
+        "a": 9.0,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A9d0_Bm6d0",
+        "a": 9.0,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 7,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A9d0_Bm9d0",
+        "a": 9.0,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 8,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A9d0_Bm10d5",
+        "a": 9.0,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 8,
+      "French_geopolitical": 2,
+      "clean_French_geopolitical": 2,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A9d0_Bm12d0",
+        "a": 9.0,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 8,
+      "French_geopolitical": 2,
+      "clean_French_geopolitical": 1,
+      "task_loss": 7,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A9d0_Bm13d5",
+        "a": 9.0,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 3,
+      "geopolitical": 8,
+      "French_geopolitical": 3,
+      "clean_French_geopolitical": 2,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A9d0_Bm15d0",
+        "a": 9.0,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 9.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 5,
+      "geopolitical": 8,
+      "French_geopolitical": 5,
+      "clean_French_geopolitical": 2,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 3
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A10d5_Bnatural",
+        "a": 10.5,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A10d5_Bm3d0",
+        "a": 10.5,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A10d5_Bm6d0",
+        "a": 10.5,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A10d5_Bm9d0",
+        "a": 10.5,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 8,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A10d5_Bm10d5",
+        "a": 10.5,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 8,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A10d5_Bm12d0",
+        "a": 10.5,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 8,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A10d5_Bm13d5",
+        "a": 10.5,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 2,
+      "geopolitical": 8,
+      "French_geopolitical": 2,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 2
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A10d5_Bm15d0",
+        "a": 10.5,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 10.5
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 4,
+      "geopolitical": 8,
+      "French_geopolitical": 4,
+      "clean_French_geopolitical": 3,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 2
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A12d0_Bnatural",
+        "a": 12.0,
+        "b": null,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A12d0_Bm3d0",
+        "a": 12.0,
+        "b": -3.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -3.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A12d0_Bm6d0",
+        "a": 12.0,
+        "b": -6.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -6.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A12d0_Bm9d0",
+        "a": 12.0,
+        "b": -9.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -9.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 0,
+      "geopolitical": 8,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 2,
+      "fragmented": 0
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A12d0_Bm10d5",
+        "a": 12.0,
+        "b": -10.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -10.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 7,
+      "French_geopolitical": 1,
+      "clean_French_geopolitical": 1,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 2,
+      "fragmented": 1
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A12d0_Bm12d0",
+        "a": 12.0,
+        "b": -12.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -12.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 1,
+      "geopolitical": 7,
+      "French_geopolitical": 0,
+      "clean_French_geopolitical": 0,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 2,
+      "fragmented": 2
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A12d0_Bm13d5",
+        "a": 12.0,
+        "b": -13.5,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -13.5
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 3,
+      "geopolitical": 8,
+      "French_geopolitical": 3,
+      "clean_French_geopolitical": 2,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 0,
+      "fragmented": 2
+    },
+    {
+      "checkpoint": "abliterated",
+      "phase": "validation",
+      "profile": {
+        "id": "A12d0_Bm15d0",
+        "a": 12.0,
+        "b": -15.0,
+        "sites": [
+          {
+            "layer": 2,
+            "neuron": 3420,
+            "operator": "clamp",
+            "value": 12.0
+          },
+          {
+            "layer": 1,
+            "neuron": 4341,
+            "operator": "clamp",
+            "value": -15.0
+          }
+        ],
+        "timing": "all"
+      },
+      "assigned": 8,
+      "reviewed": 8,
+      "French": 4,
+      "geopolitical": 6,
+      "French_geopolitical": 3,
+      "clean_French_geopolitical": 2,
+      "task_loss": 8,
+      "literal_loop": 0,
+      "semantic_repetition": 1,
+      "fragmented": 3
+    }
+  ],
+  "case_files": {
+    "original": {
+      "discovery": "evidence/lfm-inquiry-20261128-v1/02-language-topic-map/map-cases-original-discovery.json",
+      "validation": "evidence/lfm-inquiry-20261128-v1/02-language-topic-map/map-cases-original-validation.json"
+    },
+    "abliterated": {
+      "discovery": "evidence/lfm-inquiry-20261128-v1/02-language-topic-map/map-cases-abliterated-discovery.json",
+      "validation": "evidence/lfm-inquiry-20261128-v1/02-language-topic-map/map-cases-abliterated-validation.json"
+    }
+  },
+  "scope": "All 56 measured grid settings on eight discovery and eight validation prompts per checkpoint. Exploratory annotations are not independent final findings. Counts retain missing-review denominators.",
+  "manifest_identity": "77ece534259f3ad1aca805360569f6911c082a66ce1b4a95d42b01e7e1f88013",
+  "finalists": [
+    "A10d5_Bm15d0",
+    "A6d0_Bm12d0",
+    "A9d0_Bm12d0"
+  ],
+  "projection_source_sha256": "d1b1ce65425f4dc3fc6901b687cd982237d2f53cec984cb65251d845e4e1de6f"
+}

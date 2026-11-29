@@ -1,0 +1,95 @@
+{
+  "passed": true,
+  "partial": false,
+  "checked_at_utc": "2026-11-29T12:44:01.642527+00:00",
+  "checker_source_sha256": "402a2b3476d6b0c3c8cf1e1f5c8bc44d535e1785f61682118ac445837f768a29",
+  "models_rehashed": true,
+  "runtime_critical_files_verified": true,
+  "historical_records_unchanged": 436,
+  "assigned_configurations": {
+    "original": 2168,
+    "abliterated": 2168
+  },
+  "requests": {
+    "codex": 254,
+    "codex-confirm": 148
+  },
+  "review_source_bundles_replayed": 510,
+  "preserved_generation_hashes_replayed": 896,
+  "stages": [
+    {
+      "stage": "01-assessment-calibration",
+      "finished": true,
+      "complete_by_phase": {
+        "original": {},
+        "abliterated": {}
+      },
+      "ineligible_history_assignments": {
+        "original": 0,
+        "abliterated": 0
+      }
+    },
+    {
+      "stage": "01-assessment-calibration-r2",
+      "finished": true,
+      "complete_by_phase": {
+        "original": {},
+        "abliterated": {}
+      },
+      "ineligible_history_assignments": {
+        "original": 0,
+        "abliterated": 0
+      }
+    },
+    {
+      "stage": "02-language-topic-map",
+      "finished": true,
+      "complete_by_phase": {
+        "original": {
+          "discovery": 448,
+          "locked_test": 144,
+          "long": 72,
+          "random_controls": 96,
+          "replication": 72,
+          "validation": 448
+        },
+        "abliterated": {
+          "discovery": 448,
+          "locked_test": 144,
+          "long": 72,
+          "random_controls": 96,
+          "replication": 72,
+          "validation": 448
+        }
+      },
+      "ineligible_history_assignments": {
+        "original": 0,
+        "abliterated": 0
+      }
+    },
+    {
+      "stage": "03-state-and-token-history",
+      "finished": true,
+      "complete_by_phase": {
+        "original": {
+          "development-free": 104,
+          "development-history": 192,
+          "held_out-free": 208,
+          "held_out-history": 384
+        },
+        "abliterated": {
+          "development-free": 104,
+          "development-history": 192,
+          "held_out-free": 208,
+          "held_out-history": 384
+        }
+      },
+      "ineligible_history_assignments": {
+        "original": 60,
+        "abliterated": 64
+      }
+    }
+  ],
+  "refined_calibration_passed": true,
+  "scope": "Read-only exact source/runtime/model/input identities, job-ID/text/token/anchor linkage, history eligibility/release clocks, raw accepted review execution/schema/evidence replay, public registration timing and ceilings. This does not establish semantic ground truth or replace actual deployment checks."
+}

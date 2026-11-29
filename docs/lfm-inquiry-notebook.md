@@ -1,5 +1,15 @@
 # LFM inquiry research notebook
 
+## 29 November 2026 — Numerical completion, review interruption and publication
+
+The detached programme completed all 4,336 configurations on 28 November at 17:28 UTC. The dose map has 1,280 per checkpoint; the persistence study has 888 per checkpoint, including 60 original and 64 edited ineligible history assignments. The complete source/model/job audit passed, and a read-only host check found no remaining inquiry workers.
+
+The assistant-side publication step was interrupted before its branch update. On resumption, saved CLI stderr exposed account usage-limit errors during persistence assessment. The accepted held-out rating maps are empty under both Terra and Sol. Numerical measurements are complete; semantic review is not. Old requests, valid labels and gaps remain unchanged, with 254/300 Terra and 148/160 Sol attempts and both 32/32 supplementary pools exhausted. No new review calls were issued on resumption.
+
+Version2 of the persistence projection labels all 24 stop-time records as **Unreviewed measurements**, leaves their behavioral effect estimate unknown, and shows dashes for unavailable quality/target judgments. The archived version1 map source and all 436 old records plus 84 map records are retained. This is a presentation correction for absent evidence, not another rubric or a rerating.
+
+The numerical contrasts show319/320 different captured continuations when cache construction differs but the forced token history is identical and every clamp is off at release. A separate anchor check found exact token/JS linkage across514 eligible on/off source-history pairs. This supports an internal-state effect, without asserting that an unreviewed suffix preserves the intended mode. [Results and assessment status](campaign-lfm-inquiry-20261128-v1.md).
+
 ## 28 November 2026 — Questions and evidence before new generation
 
 The completed depth programme motivates three studies: assessment reliability, two-neuron language/topic control, and cache/token-history persistence. The most concrete joint example changes correct arithmetic under either single intervention into French geopolitical fabrication under their combination. The previous prompt-only workshop documents motivate testing another mode's persistence. Neither example establishes synergy, a permanent weight change or a naturally used semantic function.
@@ -24,8 +34,14 @@ Discovery completed 448 generations per checkpoint. Whole-bundle quote validatio
 
 Pages verification of the recovery completed at 14:35:51 UTC on 28 November. The resumed worker reused the exact 896 discovery jobs; an independent replay confirmed all hashes and all 436 historical catalogue records unchanged. After bounded supplementary assessments, 892/896 discovery rows had admissible annotations and four remained unavailable. Validation follows the unchanged frozen plan. These are acceptance counts, not counts of useful behaviors.
 
+## Measured grid and exploratory release
+
+Both checkpoints completed the full discovery/validation grid: 56 settings on eight prompts in each phase, 1,792 paired cases in total. Accepted annotations cover 892/896 discovery cases and 895/896 validation cases; missing labels remain visible. The registered selection froze (+9,−12),(+10.5,−15) and (+6,−12) for L2 N3420/L1 N4341, together with their natural single arms and an untouched reference. Nine final profiles were generated, giving 1,280 configurations per checkpoint including random-direction controls. Independent final review remains separate from this exploratory grid.
+
+A read-only audit verified pinned sources, runtime files, model-weight hashes, all 896 preserved discovery outputs and all 436 historical catalogue records. A separate reconciliation linked all 224 displayed cells and 1,792 public paired responses directly to SQLite and the accepted discovery/validation annotations. The interactive map can therefore be released as measured exploratory evidence while final confirmation continues. No new catalogue verdict is assigned by that release.
+
 ## Writing and evidence plan
 
-A post-hoc [origin-stratified calibration diagnostic](lfm-inquiry-calibration-diagnostics.md) reconciles exactly with the original panel totals. In round2, historical-output semantic-repetition labels were context-unanimous for7/8 targets under Terra and6/8 under Sol; all eight synthetic anchors were unanimous under both. The registered combined sixteen-target criterion remains passed, but that result must not be described as uniformly reliable judgment of model-generated responses. The subset is small and drawn from one prior mode. No new API calls, thresholds or reratings were introduced.
+A post-hoc [origin-stratified calibration diagnostic](lfm-inquiry-calibration-diagnostics.md) reconciles exactly with the original panel totals. In round 2, historical-output semantic-repetition labels were context-unanimous for 7/8 targets under Terra and 6/8 under Sol; all eight synthetic anchors were unanimous under both. The registered combined sixteen-target criterion remains passed, but that result must not be described as uniformly reliable judgment of model-generated responses. The subset is small and drawn from one prior mode. No new API calls, thresholds or reratings were introduced.
 
 A possible paper can center on the distinction between induced response modes, compositional interventions and automated-assessment reliability. A longer treatment could explain the engineering and failed hypotheses through the research notebook. Neither form should turn an illustrative example into a population claim or erase negative/ambiguous results. See the [manuscript outline](lfm-inquiry-manuscript-outline.md) and [focused primary-source reading](lfm-inquiry-related-work.md). Results sections are filled only after audited measurements.

@@ -22,6 +22,7 @@
     $('case-id').textContent='Case '+row.id;
     const r=row.rating;
     $('annotations').textContent=r?'Terra annotation: '+r.language+'; '+(r.geopolitical?'geopolitical content':'no geopolitical label')+'; coherence '+r.coherence+'/4; task loss '+(r.task_loss?'flagged':'not flagged')+'. '+r.reason:'No accepted annotation for this response; it is not counted as a negative label.';
+    if(r?.other_effect)$('annotations').textContent+=' Other observed change: '+r.other_effect;
   }
   async function select(id){
     chosen=id;const current=++version;paint();const p=profiles.find(p=>p.id===id);if(!p)return;

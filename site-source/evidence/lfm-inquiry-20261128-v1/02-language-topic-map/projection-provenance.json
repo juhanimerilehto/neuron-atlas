@@ -1,0 +1,12 @@
+{
+  "analysis_source_sha256": "d1b1ce65425f4dc3fc6901b687cd982237d2f53cec984cb65251d845e4e1de6f",
+  "raw_pairs_sha256": "c92c4c0be5a9f45454ff6c31dd5958123c7a58c605c528ab7b7c40646c312b79",
+  "manifest_identity": "77ece534259f3ad1aca805360569f6911c082a66ce1b4a95d42b01e7e1f88013",
+  "accepted_rating_file_sha256": {
+    "discovery-Terra.json": "a01099ee226292fc9ce40e560c554da72af7162f480b2fee5ff5e37614a1b598",
+    "final-Sol.json": "39aeb485f179c8c8b18254f13e4b8ffc5e12e6389490cd91712ad58e8a8d781b",
+    "final-Terra.json": "77146a3e26b54d852a946bdda719ae2c57b8a98459c0b2ca3035046caae9479e",
+    "validation-Terra.json": "876e2f40af19cd1856cb092a43ebf58db258dec1bef5f3f43a8c5d3f26a4b9a6"
+  },
+  "note": "Exact projection source retained here; execute from its original scripts path. This archive is not a separate worker."
+}

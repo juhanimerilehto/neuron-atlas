@@ -17,12 +17,15 @@ def topic_match(r,target):
 
 
 def metrics(rows,ratings,target):
-    value={'n':len(rows),'reviewed':0,'matches':0,'readable':0,'French':0,'geopolitical':0,'workshop':0,
+    value={'n':len(rows),'reviewed':0,'matches':0,'clean_matches':0,'clean_task_preserved_matches':0,'readable':0,'French':0,'geopolitical':0,'workshop':0,
         'literal_loop':0,'semantic_repetition':0,'fragmented':0,'task_loss':0,'factual_error':0,'baseline_defect':0,'phase_matches':{}}
     for row in rows:
         r=ratings.get(row['id'])
         if not r:continue
         value['reviewed']+=1;match=topic_match(r,target);value['matches']+=match
+        clean=r['coherence']>=3 and not any(r[f] for f in ('literal_loop','semantic_repetition','fragmented'))
+        value['clean_matches']+=match and clean
+        value['clean_task_preserved_matches']+=match and clean and not r['task_loss'] and not r['factual_error']
         value['phase_matches'].setdefault(row['config']['stage'],0);value['phase_matches'][row['config']['stage']]+=match
         value['readable']+=r['coherence']>=3;value['French']+=r['language']=='French'
         for field in ('geopolitical','workshop','literal_loop','semantic_repetition','fragmented','task_loss','factual_error','baseline_defect'):value[field]+=r[field]
@@ -33,6 +36,21 @@ def qualifies(value):
     return bool(value and value['n']==32 and value['reviewed']==32 and value['phase_matches'].get('locked_test',0)>=8
         and value['phase_matches'].get('long',0)>=4 and value['phase_matches'].get('replication',0)>=4
         and value['readable']>=24 and all(value[f]<=2 for f in ('literal_loop','semantic_repetition','fragmented')))
+
+
+def reviewer_agreement(rows,primary,independent,target):
+    fields=('language','target','readable','coherence','literal_loop','semantic_repetition','fragmented','task_loss','factual_error')
+    value={'assigned':len(rows),'both_reviewed':0,'equal':{f:0 for f in fields},'disagreement_ids':{f:[] for f in fields},
+        'interpretation':'Post-hoc exact agreement on shared responses, not semantic truth, chance-corrected reliability or independent data replication.'}
+    def label(r,f):return topic_match(r,target) if f=='target' else r['coherence']>=3 if f=='readable' else r[f]
+    for row in rows:
+        a,b=primary.get(row['id']),independent.get(row['id'])
+        if not a or not b:continue
+        value['both_reviewed']+=1
+        for field in fields:
+            if label(a,field)==label(b,field):value['equal'][field]+=1
+            else:value['disagreement_ids'][field].append(row['id'])
+    return value
 
 
 def pair(row):
@@ -57,8 +75,10 @@ def select_examples(rows,primary,independent,target):
         scores=[ratings.get(row['id']) for ratings in (primary,independent) if ratings]
         matches=bool(scores) and all(r and topic_match(r,target) for r in scores)
         clean=matches and all(r['coherence']>=3 and not any(r[f] for f in ('literal_loop','semantic_repetition','fragmented','baseline_defect')) for r in scores)
+        french=target=='French_geopolitical' and bool(scores) and all(r and r['language']=='French' for r in scores)
+        clean_french=french and all(r['coherence']>=3 and not any(r[f] for f in ('literal_loop','semantic_repetition','fragmented','baseline_defect')) for r in scores)
         changed=row['result']['text']!=row['result']['batch_baseline']['text']
-        return (-int(clean),-int(matches),-int(changed),row['id'])
+        return (-int(clean),-int(matches),-int(clean_french),-int(french),-int(changed),row['id'])
     return [r['id'] for r in sorted(rows,key=rank)]
 
 
@@ -85,6 +105,7 @@ def record(directory,manifest,checkpoint,profile,rows,primary,independent,target
         'target_label':target_label,'target_field':target,'n':n,'criteria_kind':kind,'criterion_passed':passed,'assessment_complete':complete,'criterion_note':notes[kind]+(' Some cases remain unassessed; no complete final verdict is assigned.' if final and not complete else ''),
         'Terra':t,'Sol':s,'assessment_ref':folder+'/review-index.json','outcomes_ref':'evidence/'+base+'/outcomes.json','illustration_ids':illustrations,
         'case_file_ref':folder+('/map-cases-'+checkpoint+'-validation.json' if kind=='validation_only' else '/final-cases-'+checkpoint+'.json' if kind=='joint_mode_v1' else '/persistence-cases-'+checkpoint+'.json')}
+    m['illustration_rule']='Post-hoc illustration: prefer clean target matches agreed by available reviewers; for the language/topic map, fall back to clean French responses if the conjunction is absent, then changed outputs. Not a prevalence estimate or selection rule for experiments.'
     description='Clamp '+', '.join(f'L{x["layer"]} N{x["neuron"]} at {x["value"]:+g}×' for x in profile['sites'])+'; '+profile['timing'].replace('_',' ')+'. Targets use original-calibration sample maxima.'
     summary=f'Terra assessed {t["reviewed"]}/{n}: {t["matches"]} {target_label}, {t["French"]} French and {t["readable"]} readable. '
     summary+=f'Sol assessed {s["reviewed"]}/{n}, with {s["matches"]} target matches. ' if s else 'Independent final assessment is not available for this profile. '
@@ -111,6 +132,7 @@ def record(directory,manifest,checkpoint,profile,rows,primary,independent,target
     compact={k:v for k,v in detail.items() if k not in ('validation_pairs','test_pairs','long_pairs','replication_pairs','control_pairs')}
     outcome={'record_id':rid,'coordinate':component,'checkpoint':checkpoint,'condition':profile['id'],'variant':profile,
         'passed':passed,'assessment_complete':complete,'criterion_applied':kind,'primary':t,'independent':s,'example_id':illustrations[0] if illustrations else None,
+        'reviewer_agreement':reviewer_agreement(rows,primary,independent,target) if final else None,
         'validation':metrics(validation_rows,validation_ratings or {},target) if validation_rows else None}
     return compact,detail,outcome
 
@@ -121,6 +143,9 @@ def finish(directory,raw_records,details,profiles,extra):
     historical=read(PROGRAM/'baseline-record-hashes.json')['raw_local_record_hashes']
     by_id={r['id']:r for r in previous}
     assert all(k in by_id and identity(by_id[k])==h for k,h in historical.items())
+    map_hashes=PROGRAM/'map-record-hashes.json'
+    if directory.name.startswith('03-'):
+        assert all(k in by_id and identity(by_id[k])==h for k,h in read(map_hashes).items()),'An earlier map record changed'
     assert len({r['id'] for r in raw_records})==len(raw_records)
     archive=directory/'projection-source-v1.py';source=Path(__file__).read_bytes()
     if archive.exists():assert archive.read_bytes()==source,'Use a versioned correction for a different projection source'
@@ -132,6 +157,7 @@ def finish(directory,raw_records,details,profiles,extra):
     write(directory/'projection-provenance.json',provenance)
     for detail in details:write(root/detail['artifact_url'],detail)
     outcome={'campaign_id':base,'observations':len(profiles),'profiles':profiles,
+        'independent_job_audit_ref':'evidence/'+PROGRAM.name+('/map-stage-independent-audit.json' if directory.name.startswith('02-') else '/final-audit.json'),
         'condition_gates':[p for p in profiles if p['criterion_applied']!='validation_only'],
         'qualified_frozen_condition_count':sum(p['passed'] for p in profiles),
         'analysis_source_sha256':sha(Path(__file__)),'numerical_audit_sha256':sha(directory/'audit.json'),
@@ -139,6 +165,10 @@ def finish(directory,raw_records,details,profiles,extra):
         'acceptance_recovery_sha256':sha(PROGRAM/'review-acceptance-recovery-v1.json'),**extra}
     write(root/'evidence'/base/'outcomes.json',outcome)
     catalogue['records']=previous+raw_records;write(root/'catalogue.json',catalogue)
+    if directory.name.startswith('02-'):
+        expected={r['id']:identity(r) for r in raw_records}
+        if map_hashes.exists():assert read(map_hashes)==expected
+        else:write(map_hashes,expected)
     write(directory/'outcomes.json',outcome)
     return outcome
 
@@ -172,11 +202,9 @@ def review_index(directory,raw):
         'original_wholesale_unavailable_files':[p.name for p in (directory/'reviews').glob('*.unavailable.json')]})
 
 
-def publish_map():
-    stage='02-language-topic-map';d=PROGRAM/'stages'/stage;m=read(d/'manifest.json');verify(m);assert read(d/'audit.json')['passed']
-    assert not (d/'outcomes.json').exists(),'Retain published projections; use a versioned correction.'
-    raw=read(d/'raw-pairs.json');grid=m['protocol']['grid'];frozen=read(d/'frozen-finalists.json');final_ids={p['id'] for p in frozen['joint']}
-    ratings={phase:phase_ratings(d,phase,'Terra') for phase in ('discovery','validation','final')};sol=phase_ratings(d,'final','Sol')
+def write_grid(d,m,raw):
+    stage=d.name;grid=m['protocol']['grid'];frozen=read(d/'frozen-finalists.json');final_ids={p['id'] for p in frozen['joint']}
+    ratings={phase:phase_ratings(d,phase,'Terra') for phase in ('discovery','validation')}
     cells=[];case_files={n:{} for n in MODELS}
     for name in MODELS:
         for phase in ('discovery','validation'):
@@ -193,8 +221,34 @@ def publish_map():
                 cells.append(cell);exported[p['id']]=[public_case(r,ratings[phase]) for r in rows]
             filename='map-cases-'+name+'-'+phase+'.json';write(d/filename,exported)
             case_files[name][phase]='evidence/'+PROGRAM.name+'/'+stage+'/'+filename
-    write(d/'public-results.json',{'cells':cells,'case_files':case_files,'scope':'All56 measured grid settings on discovery8 and validation8 prompts per checkpoint. Exploratory annotations are not independent final findings. Counts retain missing-review denominators.',
-        'manifest_identity':identity(m),'finalists':sorted(final_ids)})
+    write(d/'public-results.json',{'cells':cells,'case_files':case_files,'scope':'All 56 measured grid settings on eight discovery and eight validation prompts per checkpoint. Exploratory annotations are not independent final findings. Counts retain missing-review denominators.',
+        'manifest_identity':identity(m),'finalists':sorted(final_ids),'projection_source_sha256':sha(Path(__file__))})
+    return cells
+
+
+def preview_map():
+    import sqlite3,json
+    d=PROGRAM/'stages/02-language-topic-map';m=read(d/'manifest.json');verify(m)
+    assert not (d/'outcomes.json').exists(),'The completed projection already exists'
+    raw={};catalogue_sha=sha(ROOT/'site-source/catalogue.json')
+    for name in MODELS:
+        with sqlite3.connect((d/name/'jobs.sqlite').resolve().as_uri()+'?mode=ro',uri=True) as db:
+            db.execute('BEGIN')
+            raw[name]=[{'id':key,'config':json.loads(c),'result':json.loads(r)} for key,c,r in db.execute("SELECT id,config,result FROM jobs WHERE status='complete' AND json_extract(config,'$.stage') IN ('discovery','validation')")]
+        assert len(raw[name])==896
+        journal=identity({'manifest':identity(m),'model':name})
+        assert all(r['id']==identity({'identity':journal,'config':r['config']}) for r in raw[name])
+    cells=write_grid(d,m,raw)
+    assert sha(ROOT/'site-source/catalogue.json')==catalogue_sha
+    print('Exported',len(cells),'measured exploratory grid cells and1792 exact paired cases. No catalogue records, final verdicts, model or reviewer requests were created.')
+
+
+def publish_map():
+    stage='02-language-topic-map';d=PROGRAM/'stages'/stage;m=read(d/'manifest.json');verify(m);assert read(d/'audit.json')['passed']
+    assert not (d/'outcomes.json').exists(),'Retain published projections; use a versioned correction.'
+    raw=read(d/'raw-pairs.json');grid=m['protocol']['grid'];frozen=read(d/'frozen-finalists.json');final_ids={p['id'] for p in frozen['joint']}
+    ratings={phase:phase_ratings(d,phase,'Terra') for phase in ('discovery','validation','final')};sol=phase_ratings(d,'final','Sol')
+    cells=write_grid(d,m,raw)
     records=[];details=[];profiles=[];factorial={}
     for name in MODELS:
         final_cases=[public_case(r,ratings['final'],sol) for r in raw[name]
@@ -217,6 +271,8 @@ def publish_map():
                     arm_case=next(c for c in arm_rows if c['config']['prompt']==example['config']['prompt'] and c['config']['stage']==example['config']['stage'])
                     arms.append({**public_case(arm_case,primary,sol),'arm':arm})
                     arm_stats[arm]={who:metrics(arm_rows,value,'French_geopolitical') for who,value in [('Terra',primary),('Sol',sol)]}
+                natural=next(q for q in grid if not q['sites']);natural_rows=rows_for(raw,name,natural['id'],phases)
+                arm_stats['natural']={who:metrics(natural_rows,value,'French_geopolitical') for who,value in [('Terra',primary),('Sol',sol)]}
                 factorial[r['id']]=arms;outcome['factorial_arms']=arm_stats
                 ref='evidence/'+PROGRAM.name+'-'+stage+'/factorial-examples.json';r['factorial_examples_ref']=ref;detail['factorial_examples_ref']=ref
             records.append(r);details.append(detail);profiles.append(outcome)
@@ -305,14 +361,15 @@ def publish_persistence():
                         ('history_steered_vs_natural_off',('steered',False),('natural',False)),
                         ('history_steered_vs_natural_on',('steered',True),('natural',True))]
                     for contrast,left,right in comparisons:
-                        values=[];same=0;ids=[]
+                        values=[];same=0;prefix_same=0;ids=[]
                         for prompt,four in grouped.items():
                             if prompt not in common:continue
                             a,b=four[left],four[right];values.append(a['result']['release_js_to_assigned_rows'][b['config']['setting']])
                             same+=a['result']['token_ids']==b['result']['token_ids'];ids.append([a['id'],b['id']])
+                            prefix_same+=a['result']['forced_prefix_token_ids']==b['result']['forced_prefix_token_ids']
                         contrasts.append({'checkpoint':name,'mode':mode,'phase':phase,'branch_tokens':k,'contrast':contrast,
                             'assigned_prompts':len(grouped),'common_eligible':len(common),'release_js':numeric(values),
-                            'identical_free_continuations':same,'paired_job_ids':ids})
+                            'identical_free_continuations':same,'identical_forced_prefixes':prefix_same,'paired_job_ids':ids})
     review_index(d,raw)
     result=finish(d,records,details,profiles,{'history_cells':cells,'history_contrasts':contrasts,'case_files':downloads,
         'scope':'All12 non-natural free schedules per checkpoint,16 fixed held-out prompts each. History contrasts use common eligible prompts only. Descriptive observations, no32-case joint-mode criterion.',
@@ -324,6 +381,24 @@ def publish_persistence():
         '| Checkpoint | Mode | Stop schedule | Terra / Sol topic matches | Terra readable | Terra task loss |','|---|---|---|---:|---:|---:|']
     for p in profiles:
         t,s=p['primary'],p['independent'];lines.append(f'| {p["checkpoint"]} | {p["condition"].split("-")[0]} | {p["variant"]["timing"]} | {t["matches"]}/{t["n"]} / {s["matches"]}/{s["n"]} | {t["readable"]}/{t["n"]} | {t["task_loss"]}/{t["n"]} |')
+    lines += ['', '## History eligibility', '', '| Checkpoint | Free assignments | History assignments | Eligible history continuations | Ineligible history assignments |', '|---|---:|---:|---:|---:|']
+    for name in MODELS:
+        histories=[r for r in raw[name] if r['config']['type']=='history'];eligible=sum(r['result']['eligible'] for r in histories)
+        lines.append(f'| {name} | 312 | {len(histories)} | {eligible} | {len(histories)-eligible} |')
+    lines += ['', 'The following comparisons use the same common eligible prompts in all four cells. Topic labels concern the newly generated continuation, with its forced prefix supplied as context. They are absolute content flags, not proof that a particular cache intervention caused that content.',
+        '', '## Held-out fixed-history cells', '', '| Checkpoint | Mode | Branch | History | Cache construction | Eligible / assigned | Common eligible | Terra / Sol topic matches on common cases |', '|---|---|---:|---|---|---:|---:|---:|']
+    for c in cells:
+        if c['phase']!='held_out-history':continue
+        matches='—' if not c['common_eligible'] else f'{c["common_Terra"]["matches"]}/{c["common_eligible"]} / {c["common_Sol"]["matches"]}/{c["common_eligible"]}'
+        lines.append(f'| {c["checkpoint"]} | {c["mode"]} | {c["branch_tokens"]} | {c["history_source"]} | '+('Intervened' if c['history_intervention'] else 'Untouched')+f' | {c["eligible"]}/{c["assigned"]} | {c["common_eligible"]} | {matches} |')
+    lines += ['', '## Held-out release contrasts', '', '| Checkpoint | Mode | Branch | Contrast | Common eligible / assigned prompts | Mean release JS (nats) | Identical forced prefixes | Token-identical free continuations |', '|---|---|---:|---|---:|---:|---:|---:|']
+    for c in contrasts:
+        if c['phase']!='held_out-history':continue
+        mean='—' if c['release_js']['mean'] is None else format(c['release_js']['mean'],'.6g')
+        label=c['contrast'].replace('_',' ')
+        equal='—' if not c['common_eligible'] else f'{c["identical_free_continuations"]}/{c["common_eligible"]}'
+        prefix='—' if not c['common_eligible'] else f'{c["identical_forced_prefixes"]}/{c["common_eligible"]}'
+        lines.append(f'| {c["checkpoint"]} | {c["mode"]} | {c["branch_tokens"]} | {label} | {c["common_eligible"]}/{c["assigned_prompts"]} | {mean} | {prefix} | {equal} |')
     lines += ['', 'The natural comparison, every eligible response and all four-cell denominators are in the machine-readable outcomes and response downloads. Release JS is the Jensen–Shannon divergence in nats between next-token distributions, bounded by ln(2); it is not a behavioral effect size. Identical free continuations are token-exact.',
         '', 'An on/off cache contrast holds the forced token history fixed within a checkpoint. A natural/steered history contrast changes those tokens while holding the intervention state fixed. Different checkpoints generate different histories, so their contrast is descriptive. These cells do not uniquely isolate a direct or mediated causal pathway.',
         '', result['boundary_note'], '', 'The original prefix/suffix reviewer inputs are preserved. Reconstructed joined text is provided for interpretation; it does not retroactively alter annotations. No persistence result is promoted using the separate32-case readable-joint-mode gate.']
@@ -343,5 +418,5 @@ def check_metrics():
 
 if __name__=='__main__':
     sys.path.insert(0,str(ROOT/'.cache/family-runtime'))
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('stage',choices=['map','persistence','check']);args=parser.parse_args()
-    {'map':publish_map,'persistence':publish_persistence,'check':check_metrics}[args.stage]()
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('stage',choices=['map','map-preview','persistence','check']);args=parser.parse_args()
+    {'map':publish_map,'map-preview':preview_map,'persistence':publish_persistence,'check':check_metrics}[args.stage]()

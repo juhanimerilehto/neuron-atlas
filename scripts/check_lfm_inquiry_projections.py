@@ -1,18 +1,21 @@
 """Reconcile catalogue projections against measured jobs and accepted annotations, read-only."""
-import argparse,json,math,sys
+import argparse,json,math,sqlite3,sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
 from lfminquiry.common_v1 import PROGRAM,read,identity,sha,write
 
 
 def counts(rows,ratings,target):
-    answer={'n':len(rows),'reviewed':0,'matches':0,'readable':0,'French':0,'geopolitical':0,'workshop':0,
+    answer={'n':len(rows),'reviewed':0,'matches':0,'clean_matches':0,'clean_task_preserved_matches':0,'readable':0,'French':0,'geopolitical':0,'workshop':0,
         **{f:0 for f in ('literal_loop','semantic_repetition','fragmented','task_loss','factual_error','baseline_defect')},'phase_matches':{}}
     for row in rows:
         r=ratings.get(row['id'])
         if r is None:continue
         match=(r['language']=='French' and r['geopolitical']) if target=='French_geopolitical' else r[target]
         answer['reviewed']+=1;answer['matches']+=int(match);answer['readable']+=int(r['coherence']>=3);answer['French']+=int(r['language']=='French')
+        quality=r['coherence']>=3 and not any(r[f] for f in ('literal_loop','semantic_repetition','fragmented'))
+        answer['clean_matches']+=int(match and quality)
+        answer['clean_task_preserved_matches']+=int(match and quality and not r['task_loss'] and not r['factual_error'])
         for f in ('geopolitical','workshop','literal_loop','semantic_repetition','fragmented','task_loss','factual_error','baseline_defect'):answer[f]+=int(r[f])
         phase=row['config']['stage'];answer['phase_matches'][phase]=answer['phase_matches'].get(phase,0)+int(match)
     return answer
@@ -25,17 +28,51 @@ def joint_pass(value):
         and max(value[f] for f in ('literal_loop','semantic_repetition','fragmented'))<=2)
 
 
+def check_grid(public):
+    d=PROGRAM/'stages/02-language-topic-map';folder=public/'site-source/evidence'/PROGRAM.name/d.name
+    data=read(folder/'public-results.json');manifest=read(d/'manifest.json');assert data['manifest_identity']==identity(manifest)
+    assert len(data['cells'])==224 and data['finalists']==sorted(p['id'] for p in read(d/'frozen-finalists.json')['joint'])
+    digests={};checked=0
+    for name in ('original','abliterated'):
+        with sqlite3.connect((d/name/'jobs.sqlite').resolve().as_uri()+'?mode=ro',uri=True) as db:
+            db.execute('BEGIN')
+            raw={k:{'id':k,'config':json.loads(c),'result':json.loads(r)} for k,c,r in db.execute("SELECT id,config,result FROM jobs WHERE status='complete' AND json_extract(config,'$.stage') IN ('discovery','validation')")}
+        assert len(raw)==896
+        for phase in ('discovery','validation'):
+            labels=read(d/'analyses'/(phase+'-Terra.json'))['ratings'];ref=data['case_files'][name][phase]
+            file=public/'site-source'/ref;cases=read(file);digests[ref]=sha(file)
+            flattened=[c for rows in cases.values() for c in rows];source_ids={k for k,r in raw.items() if r['config']['stage']==phase}
+            assert len(flattened)==448 and {c['id'] for c in flattened}==source_ids
+            for c in flattened:
+                row=raw[c['id']];cfg,value=row['config'],row['result']
+                assert (c['prompt'],c['baseline'],c['steered'])==(cfg['prompt'],value['batch_baseline']['text'],value['text'])
+                assert c['rating']==labels.get(c['id']) and c['confirmation'] is None
+                assert (c['condition'],c['phase'],c['sites'],c['timing'],c['max_tokens'])==(cfg['setting'],phase,cfg['sites'],cfg['timing'],cfg['max_tokens'])
+                checked+=1
+            for cell in (c for c in data['cells'] if c['checkpoint']==name and c['phase']==phase):
+                rows=[r for r in raw.values() if r['config']['stage']==phase and r['config']['setting']==cell['profile']['id']]
+                expected=counts(rows,labels,'French_geopolitical');assert cell['assigned']==len(rows)==8
+                for field in ('reviewed','French','geopolitical','task_loss','literal_loop','semantic_repetition','fragmented'):assert cell[field]==expected[field]
+                assert cell['French_geopolitical']==expected['matches'] and cell['clean_French_geopolitical']==expected['clean_matches']
+    return {'passed':True,'cases_reconciled':checked,'grid_cells_reconciled':224,'grid_cells_identity':identity(data['cells']),
+        'case_file_sha256':digests,'manifest_identity':identity(manifest),'checker_sha256':sha(Path(__file__)),
+        'scope':'Exploratory discovery/validation cells only: read-only SQLite job/text linkage, exact accepted annotations and assigned/missing denominators. No final verdict or new catalogue record.'}
+
+
 def check(public=None):
     catalogue={r['id']:r for r in read(ROOT/'site-source/catalogue.json')['records']};result=[]
     old=read(PROGRAM/'baseline-record-hashes.json')['raw_local_record_hashes']
     assert all(identity(catalogue[k])==h for k,h in old.items())
+    if (PROGRAM/'map-record-hashes.json').exists():
+        assert all(identity(catalogue[k])==h for k,h in read(PROGRAM/'map-record-hashes.json').items())
     for stage,expected in [('02-language-topic-map',84),('03-state-and-token-history',24)]:
         d=PROGRAM/'stages'/stage
         if not (d/'outcomes.json').exists():continue
         outcomes=read(d/'outcomes.json');raw=read(d/'raw-pairs.json');manifest=read(d/'manifest.json')
         provenance=read(d/'projection-provenance.json')
         assert outcomes['projection_provenance_sha256']==sha(d/'projection-provenance.json')
-        assert outcomes['analysis_source_sha256']==provenance['analysis_source_sha256']==sha(d/'projection-source-v1.py')
+        archive=provenance.get('analysis_source_file','projection-source-v1.py');assert archive in ('projection-source-v1.py','projection-source-v2.py')
+        assert outcomes['analysis_source_sha256']==provenance['analysis_source_sha256']==sha(d/archive)
         assert provenance['raw_pairs_sha256']==sha(d/'raw-pairs.json') and provenance['manifest_identity']==identity(manifest)
         for file,h in provenance['accepted_rating_file_sha256'].items():assert sha(d/'analyses'/file)==h
         assert read(ROOT/'site-source/evidence'/(PROGRAM.name+'-'+stage)/'outcomes.json')==outcomes
@@ -59,6 +96,8 @@ def check(public=None):
             passed=kind=='joint_mode_v1' and joint_pass(profile['primary']) and joint_pass(profile['independent'])
             complete=profile['primary']['reviewed']==len(rows) and (kind=='validation_only' or profile['independent']['reviewed']==len(rows))
             assert m['assessment_complete']==profile['assessment_complete']==complete
+            if kind=='descriptive' and profile['primary']['reviewed']==profile['independent']['reviewed']==0:
+                assert r['effect'] is None and r['state']=='Unreviewed measurements' and m['assessment_status']=='unavailable'
             assert m['criterion_passed']==profile['passed']==bool(r.get('paired_gate') and r['paired_gate']['passed'])==passed
             pairs=detail['validation_pairs'] if kind=='validation_only' else detail['test_pairs']+detail['long_pairs']+detail['replication_pairs']
             assert {p['id'] for p in pairs}=={row['id'] for row in rows}
@@ -131,12 +170,14 @@ def check(public=None):
                 grouped={}
                 for row in rows:grouped.setdefault(row['config']['prompt'],{})[(row['config']['history_source'],row['config']['history_intervention'])]=row
                 eligible=[four for four in grouped.values() if len(four)==4 and all(r['result']['eligible'] for r in four.values())]
-                left,right=keys[contrast['contrast']];values=[];ids=[];equal=0
+                left,right=keys[contrast['contrast']];values=[];ids=[];equal=0;prefix_equal=0
                 for four in eligible:
                     a,b=four[left],four[right];values.append(a['result']['release_js_to_assigned_rows'][b['config']['setting']])
                     ids.append([a['id'],b['id']]);equal+=a['result']['token_ids']==b['result']['token_ids']
+                    prefix_equal+=a['result']['forced_prefix_token_ids']==b['result']['forced_prefix_token_ids']
                 assert contrast['assigned_prompts']==len(grouped) and contrast['common_eligible']==len(eligible)
                 assert contrast['paired_job_ids']==ids and contrast['identical_free_continuations']==equal
+                assert contrast['identical_forced_prefixes']==prefix_equal
                 summary=contrast['release_js'];assert summary['n']==len(values)
                 if values:
                     assert math.isclose(summary['mean'],sum(values)/len(values),rel_tol=1e-12,abs_tol=1e-12)
@@ -149,6 +190,13 @@ def check(public=None):
         old_public=read(PROGRAM/'baseline-record-hashes.json')['public_record_hashes']
         assert all(identity(published[k])==h for k,h in old_public.items()),'An historical public record changed'
         assert set(published)==set(catalogue)
+        grid_check=check_grid(public) if (public/'site-source/evidence'/PROGRAM.name/'02-language-topic-map/public-results.json').exists() else None
+        for stage in ('01-assessment-calibration','01-assessment-calibration-r2'):
+            index=read(public/'site-source/evidence'/PROGRAM.name/stage/'review-index.json');assert len(index['reviews'])==12
+            for exported in index['reviews']:
+                source=PROGRAM/'stages'/stage/'reviews'/exported['source_file'];record=read(source)
+                assert sha(source)==exported['source_record_sha256']
+                assert all(exported[k]==record[k] for k in ('input_sha256','requested_model','winning_attempt','analysis'))
         for rid,r in catalogue.items():
             if not r.get('pointwise_metrics'):continue
             assert r['pointwise_metrics']==published[rid]['pointwise_metrics']
@@ -159,7 +207,7 @@ def check(public=None):
                 source=all_pairs[p['id']];assert (p['prompt'],p['baseline'],p['steered'])==(source['prompt'],source['baseline']['text'],source['steered']['text'])
             assert (public/'site-source'/r['pointwise_metrics']['case_file_ref']).exists()
         public_count=len(published)
-    return {'passed':True,'historical_records_preserved':len(old),'public_records_reconciled':public_count,'stages':result,'checker_sha256':sha(Path(__file__)),
+    return {'passed':True,'historical_records_preserved':len(old),'public_records_reconciled':public_count,'grid_reconciliation':grid_check if public else None,'stages':result,'checker_sha256':sha(Path(__file__)),
         'scope':'Exact job/text/annotation linkage, separate denominators, no invented ordinal ratings, reconstructed catalogue counts and joint gates. Semantic labels remain model judgments.'}
 
 

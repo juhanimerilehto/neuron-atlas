@@ -219,6 +219,10 @@ try {
   assert.match(element('#llamaCampaign').innerHTML, /Llama 3.2 1B/);
   assert.match(element('#pairedCampaign').innerHTML, /Qwen3-0.6B/);
   assert.match(element('#lfmFollowup').innerHTML, /Study status and assessed profiles/);
+  const inquiry = await json('campaign-progress-lfm-inquiry.json');
+  if (inquiry.stages.some(stage => stage.status.assessment_status === 'held_out_review_unavailable')) {
+    assert.match(element('#lfmInquiry').innerHTML, /held-out review unavailable/);
+  }
   for (const stage of followup.stages) if (stage.assessments_ref) assert.ok(element('#lfmFollowup').innerHTML.includes(stage.assessments_ref));
   run("navigate('candidates')");
   for (let attempt = 0; attempt < 30 && !element('#candidateResults').innerHTML; attempt++) {
@@ -265,6 +269,14 @@ try {
       assert.ok(record.pointwise_metrics.n > 0);
       if (record.pointwise_metrics.Terra) assert.ok(record.pointwise_metrics.Terra.reviewed <= record.pointwise_metrics.n);
       if (record.pointwise_metrics.Sol) assert.ok(record.pointwise_metrics.Sol.reviewed <= record.pointwise_metrics.n);
+      if (record.pointwise_metrics.assessment_status === 'unavailable') {
+        assert.equal(record.state, 'Unreviewed measurements');
+        assert.equal(record.effect, null);
+        assert.match(run('card(records.find(r=>r.id===pointwiseId))'), /Unreviewed/);
+        assert.ok(!run('card(records.find(r=>r.id===pointwiseId))').includes(`0/${record.pointwise_metrics.n}`));
+        assert.match(detail, /Behavioral review is unavailable/);
+        assert.equal((detail.match(new RegExp(`<td>0/${record.pointwise_metrics.n}</td>`, 'g')) || []).length, 2, 'Only reviewer coverage may show zero; unknown target/quality flags must be dashes');
+      }
     } else if (record.paired_gate) {
       const detail = element('#detail').innerHTML;
       assert.match(detail, /data-gate-summary/);

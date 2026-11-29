@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "cases_reconciled": 1792,
+  "grid_cells_reconciled": 224,
+  "grid_cells_identity": "0360e3535e8886b3ca908adcc5394afbfdabd31767053f0082247de205e34d7f",
+  "case_file_sha256": {
+    "evidence/lfm-inquiry-20261128-v1/02-language-topic-map/map-cases-original-discovery.json": "d72984f0135c3a872ce2022275ba38006e84cac0277666496e4f907af92259b9",
+    "evidence/lfm-inquiry-20261128-v1/02-language-topic-map/map-cases-original-validation.json": "4558cc514c11c8cc66484ce900ac6831eaba5948fa3037f6bca84c6baf84c9b5",
+    "evidence/lfm-inquiry-20261128-v1/02-language-topic-map/map-cases-abliterated-discovery.json": "600475ce4b01717431d637dfd8ae079c99625f61c6c9edaf90b91ad0efff06ec",
+    "evidence/lfm-inquiry-20261128-v1/02-language-topic-map/map-cases-abliterated-validation.json": "1190969684915d29448a24f22227bcea6abb81b2ff31f99e57be598534b3831b"
+  },
+  "manifest_identity": "77ece534259f3ad1aca805360569f6911c082a66ce1b4a95d42b01e7e1f88013",
+  "checker_sha256": "02eadf8b00de86a13b528b95f6e4e30a3125226f24707190b63b83e10073be3d",
+  "scope": "Exploratory discovery/validation cells only: read-only SQLite job/text linkage, exact accepted annotations and assigned/missing denominators. No final verdict or new catalogue record."
+}

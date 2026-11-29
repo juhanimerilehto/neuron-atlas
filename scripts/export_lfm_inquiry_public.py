@@ -1,5 +1,5 @@
 """Export allowlisted inquiry plans, assessments and audits; never raw CLI attempts."""
-import json,shutil,sqlite3
+import hashlib,json,shutil,sqlite3
 from datetime import datetime,timezone
 from pathlib import Path
 
@@ -10,7 +10,13 @@ PROGRAM=ROOT/'campaigns/lfm-inquiry-20261128-v1'
 def export(target):
     if not PROGRAM.exists():return
     dest=target/'evidence'/PROGRAM.name;dest.mkdir(parents=True,exist_ok=True)
-    for name in ('programme.json','premeasurement-orchestration-v2.json','review-acceptance-recovery-v1.json','review-recovery-preserved-jobs-v1.json','row-acceptance-invariants-v1.json','calibration-origin-diagnostics-v1.json','native-preflight-v1.json','native-preflight-v2.json','plan-invariants-v1.json','final-audit.json','process-exit-verification.json'):
+    calibration=ROOT/'campaigns/paired-lfm25-350m-v1/original/calibration.json'
+    edited=ROOT/'campaigns/paired-lfm25-350m-v1/abliterated/calibration.json'
+    assert calibration.read_bytes()==edited.read_bytes(),'Shared calibration assumption changed'
+    expected=json.loads((PROGRAM/'stages/02-language-topic-map/manifest.json').read_text(encoding='utf-8'))['calibration_sha256']
+    digest=hashlib.sha256(calibration.read_bytes()).hexdigest();assert all(h==digest for h in expected.values())
+    shutil.copyfile(calibration,dest/'shared-calibration.json')
+    for name in ('cache-anchor-conformance-v1.json','release-readiness.json','programme.json','premeasurement-orchestration-v2.json','review-acceptance-recovery-v1.json','review-recovery-preserved-jobs-v1.json','row-acceptance-invariants-v1.json','calibration-origin-diagnostics-v1.json','reviewer-availability-diagnosis-v1.json','projection-availability-amendment-v2.json','map-record-hashes.json','native-preflight-v1.json','native-preflight-v2.json','plan-invariants-v1.json','grid-preview-independent-audit.json','grid-preview-projection-audit.json','map-stage-independent-audit.json','projection-audit-map.json','projection-audit-final.json','final-audit.json','process-exit-verification.json'):
         if (PROGRAM/name).exists():shutil.copyfile(PROGRAM/name,dest/name)
     stages=[];totals={'original':0,'abliterated':0}
     for d in sorted((PROGRAM/'stages').iterdir()):
@@ -24,12 +30,29 @@ def export(target):
                 with sqlite3.connect(db.resolve().as_uri()+'?mode=ro',uri=True) as c:count=c.execute("SELECT count(*) FROM jobs WHERE status='complete'").fetchone()[0]
             counts[model]=count;totals[model]+=count
         for name in ('manifest.json','dataset.json','outcomes.json','audit.json','preregistration-receipt.json','frozen-finalists.json',
-            'discovery-summary.json','validation-summary.json','final-Terra-summary.json','final-Sol-summary.json','public-results.json','review-index.json','projection-source-v1.py','projection-provenance.json'):
+            'discovery-summary.json','validation-summary.json','final-Terra-summary.json','final-Sol-summary.json','public-results.json','review-index.json','projection-source-v1.py','projection-source-v2.py','projection-provenance.json'):
             if (d/name).exists():shutil.copyfile(d/name,out/name)
         for file in d.glob('map-cases-*.json'):shutil.copyfile(file,out/file.name)
         for pattern in ('final-cases-*.json','persistence-cases-*.json'):
             for file in d.glob(pattern):shutil.copyfile(file,out/file.name)
-        stages.append({'id':d.name,'status':status,'counts':counts})
+        if d.name.startswith('01-'):
+            reviews=[]
+            for file in sorted((d/'reviews').glob('*.json')):
+                if file.name.endswith('.unavailable.json'):continue
+                value=json.loads(file.read_text(encoding='utf-8'))
+                reviews.append({'source_file':file.name,'source_record_sha256':hashlib.sha256(file.read_bytes()).hexdigest(),
+                    **{k:value[k] for k in ('input_sha256','requested_model','winning_attempt','analysis')}})
+            assert len(reviews)==12
+            (out/'review-index.json').write_text(json.dumps({'scope':'Accepted calibration annotations and quoted evidence only; CLI metadata and raw execution logs remain local. Synthetic anchors/backgrounds are identified in dataset.json and are never catalogue findings.',
+                'reviews':reviews},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+        coverage={}
+        for file in sorted((d/'analyses').glob('*.json')):
+            value=json.loads(file.read_text(encoding='utf-8'))
+            if 'ratings' in value:coverage[file.stem]={'accepted':len(value['ratings']),'missing':sum(len(g['ids']) for g in value.get('gaps',[]))}
+        if d.name.startswith('03-') and all(coverage.get('held_out-'+who,{}).get('accepted')==0 for who in ('Terra','Sol')):
+            status={**status,'assessment_status':'held_out_review_unavailable'}
+        elif any(v['missing'] for v in coverage.values()):status={**status,'assessment_status':'partial'}
+        stages.append({'id':d.name,'status':status,'counts':counts,'assessment_coverage':coverage})
     diagnostic=PROGRAM/'diagnostics/premeasurement-preflight-01'
     if diagnostic.exists():
         out=dest/'diagnostics/premeasurement-preflight-01';out.mkdir(parents=True,exist_ok=True)

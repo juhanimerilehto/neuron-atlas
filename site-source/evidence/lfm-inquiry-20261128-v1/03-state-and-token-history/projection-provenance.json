@@ -1,0 +1,12 @@
+{
+  "analysis_source_file": "projection-source-v2.py",
+  "analysis_source_sha256": "db5721f9048b424cb47c3d09647430c055d8e436c1d76c75cd2d5879fdee23c9",
+  "raw_pairs_sha256": "df0fb977c5c54b7692d56b928754d5c4e6ac828ba196e1d9e0890e710a4204f2",
+  "manifest_identity": "07fb97e0c0439e7a5d8a3d898f0f3adf27fcf1ecda31c8ed9b69d4106527f36c",
+  "accepted_rating_file_sha256": {
+    "development-Terra.json": "05e8f4dee1f3bde561b58fb0d5809453ac5606d57a73fbe988d35ebee176e19d",
+    "held_out-Sol.json": "b16ab318dfdfedf2666f30b48664af89137e70fffb6a2467fee7504dd952a442",
+    "held_out-Terra.json": "b16ab318dfdfedf2666f30b48664af89137e70fffb6a2467fee7504dd952a442"
+  },
+  "note": "Exact projection source retained here; execute from its original scripts path. This archive is not a separate worker."
+}

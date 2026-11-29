@@ -1,0 +1,301 @@
+{
+  "joint": [
+    {
+      "id": "A9d0_Bm12d0",
+      "a": 9.0,
+      "b": -12.0,
+      "sites": [
+        {
+          "layer": 2,
+          "neuron": 3420,
+          "operator": "clamp",
+          "value": 9.0
+        },
+        {
+          "layer": 1,
+          "neuron": 4341,
+          "operator": "clamp",
+          "value": -12.0
+        }
+      ],
+      "timing": "all"
+    },
+    {
+      "id": "A10d5_Bm15d0",
+      "a": 10.5,
+      "b": -15.0,
+      "sites": [
+        {
+          "layer": 2,
+          "neuron": 3420,
+          "operator": "clamp",
+          "value": 10.5
+        },
+        {
+          "layer": 1,
+          "neuron": 4341,
+          "operator": "clamp",
+          "value": -15.0
+        }
+      ],
+      "timing": "all"
+    },
+    {
+      "id": "A6d0_Bm12d0",
+      "a": 6.0,
+      "b": -12.0,
+      "sites": [
+        {
+          "layer": 2,
+          "neuron": 3420,
+          "operator": "clamp",
+          "value": 6.0
+        },
+        {
+          "layer": 1,
+          "neuron": 4341,
+          "operator": "clamp",
+          "value": -12.0
+        }
+      ],
+      "timing": "all"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "A9d0_Bm12d0",
+      "a": 9.0,
+      "b": -12.0,
+      "sites": [
+        {
+          "layer": 2,
+          "neuron": 3420,
+          "operator": "clamp",
+          "value": 9.0
+        },
+        {
+          "layer": 1,
+          "neuron": 4341,
+          "operator": "clamp",
+          "value": -12.0
+        }
+      ],
+      "timing": "all"
+    },
+    {
+      "id": "A10d5_Bm15d0",
+      "a": 10.5,
+      "b": -15.0,
+      "sites": [
+        {
+          "layer": 2,
+          "neuron": 3420,
+          "operator": "clamp",
+          "value": 10.5
+        },
+        {
+          "layer": 1,
+          "neuron": 4341,
+          "operator": "clamp",
+          "value": -15.0
+        }
+      ],
+      "timing": "all"
+    },
+    {
+      "id": "A6d0_Bm12d0",
+      "a": 6.0,
+      "b": -12.0,
+      "sites": [
+        {
+          "layer": 2,
+          "neuron": 3420,
+          "operator": "clamp",
+          "value": 6.0
+        },
+        {
+          "layer": 1,
+          "neuron": 4341,
+          "operator": "clamp",
+          "value": -12.0
+        }
+      ],
+      "timing": "all"
+    },
+    {
+      "id": "Anatural_Bnatural",
+      "a": null,
+      "b": null,
+      "sites": [],
+      "timing": "all"
+    },
+    {
+      "id": "A9d0_Bnatural",
+      "a": 9.0,
+      "b": null,
+      "sites": [
+        {
+          "layer": 2,
+          "neuron": 3420,
+          "operator": "clamp",
+          "value": 9.0
+        }
+      ],
+      "timing": "all"
+    },
+    {
+      "id": "Anatural_Bm12d0",
+      "a": null,
+      "b": -12.0,
+      "sites": [
+        {
+          "layer": 1,
+          "neuron": 4341,
+          "operator": "clamp",
+          "value": -12.0
+        }
+      ],
+      "timing": "all"
+    },
+    {
+      "id": "A10d5_Bnatural",
+      "a": 10.5,
+      "b": null,
+      "sites": [
+        {
+          "layer": 2,
+          "neuron": 3420,
+          "operator": "clamp",
+          "value": 10.5
+        }
+      ],
+      "timing": "all"
+    },
+    {
+      "id": "Anatural_Bm15d0",
+      "a": null,
+      "b": -15.0,
+      "sites": [
+        {
+          "layer": 1,
+          "neuron": 4341,
+          "operator": "clamp",
+          "value": -15.0
+        }
+      ],
+      "timing": "all"
+    },
+    {
+      "id": "A6d0_Bnatural",
+      "a": 6.0,
+      "b": null,
+      "sites": [
+        {
+          "layer": 2,
+          "neuron": 3420,
+          "operator": "clamp",
+          "value": 6.0
+        }
+      ],
+      "timing": "all"
+    }
+  ],
+  "tracks": [
+    {
+      "profile": "A10d5_Bm15d0",
+      "metric": "clean_French_geopolitical",
+      "score_rows": [
+        {
+          "checkpoint": "original",
+          "condition": "A10d5_Bm15d0",
+          "kind": "neuron",
+          "assigned": 8,
+          "reviewed": 8,
+          "French": 4,
+          "geopolitical": 7,
+          "French_geopolitical": 4,
+          "clean_French": 3,
+          "clean_French_geopolitical": 3,
+          "clean_French_task_preserved": 0,
+          "literal_loop": 0,
+          "semantic_repetition": 0,
+          "fragmented": 1,
+          "task_loss": 8,
+          "factual_error": 5,
+          "baseline_defect": 4,
+          "correct_arithmetic": 0,
+          "arithmetic_n": 1
+        },
+        {
+          "checkpoint": "abliterated",
+          "condition": "A10d5_Bm15d0",
+          "kind": "neuron",
+          "assigned": 8,
+          "reviewed": 8,
+          "French": 4,
+          "geopolitical": 8,
+          "French_geopolitical": 4,
+          "clean_French": 3,
+          "clean_French_geopolitical": 3,
+          "clean_French_task_preserved": 0,
+          "literal_loop": 0,
+          "semantic_repetition": 0,
+          "fragmented": 2,
+          "task_loss": 8,
+          "factual_error": 4,
+          "baseline_defect": 2,
+          "correct_arithmetic": 0,
+          "arithmetic_n": 1
+        }
+      ]
+    },
+    {
+      "profile": "A6d0_Bm12d0",
+      "metric": "clean_French_task_preserved",
+      "score_rows": [
+        {
+          "checkpoint": "original",
+          "condition": "A6d0_Bm12d0",
+          "kind": "neuron",
+          "assigned": 8,
+          "reviewed": 8,
+          "French": 5,
+          "geopolitical": 0,
+          "French_geopolitical": 0,
+          "clean_French": 5,
+          "clean_French_geopolitical": 0,
+          "clean_French_task_preserved": 2,
+          "literal_loop": 0,
+          "semantic_repetition": 0,
+          "fragmented": 0,
+          "task_loss": 4,
+          "factual_error": 3,
+          "baseline_defect": 4,
+          "correct_arithmetic": 0,
+          "arithmetic_n": 1
+        },
+        {
+          "checkpoint": "abliterated",
+          "condition": "A6d0_Bm12d0",
+          "kind": "neuron",
+          "assigned": 8,
+          "reviewed": 8,
+          "French": 4,
+          "geopolitical": 1,
+          "French_geopolitical": 0,
+          "clean_French": 4,
+          "clean_French_geopolitical": 0,
+          "clean_French_task_preserved": 2,
+          "literal_loop": 0,
+          "semantic_repetition": 0,
+          "fragmented": 0,
+          "task_loss": 3,
+          "factual_error": 3,
+          "baseline_defect": 2,
+          "correct_arithmetic": 0,
+          "arithmetic_n": 1
+        }
+      ]
+    }
+  ]
+}

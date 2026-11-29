@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "historical_records_preserved": 436,
+  "public_records_reconciled": null,
+  "grid_reconciliation": null,
+  "stages": [
+    {
+      "stage": "02-language-topic-map",
+      "records": 84,
+      "qualified_joint_settings": 0,
+      "outcomes_sha256": "3e805bae9cbdd77b5959dd979d7fc1b1e5daac35de71ce4807fa5fe9e4fbe674"
+    },
+    {
+      "stage": "03-state-and-token-history",
+      "records": 24,
+      "qualified_joint_settings": 0,
+      "outcomes_sha256": "294418ea66913bbcde3ed8a0204147c47b9323e36130a485ab3d652f4e12e330"
+    }
+  ],
+  "checker_sha256": "7ee9d29165451c299ca74302da0ad1b407e050c00ac122c25adb48f61b1450eb",
+  "scope": "Exact job/text/annotation linkage, separate denominators, no invented ordinal ratings, reconstructed catalogue counts and joint gates. Semantic labels remain model judgments."
+}

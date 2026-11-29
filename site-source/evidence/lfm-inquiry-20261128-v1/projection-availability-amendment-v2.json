@@ -1,0 +1,11 @@
+{
+  "recorded_utc": "2026-11-29T12:50:33.865420+00:00",
+  "kind": "Post-measurement projection amendment, not a numerical or rubric change",
+  "reason": "Saved provider usage-limit errors left both held-out persistence annotation maps empty. Display unknown assessments as unreviewed instead of zero effects.",
+  "v1_map_source_sha256": "d1b1ce65425f4dc3fc6901b687cd982237d2f53cec984cb65251d845e4e1de6f",
+  "v2_persistence_source_sha256": "db5721f9048b424cb47c3d09647430c055d8e436c1d76c75cd2d5879fdee23c9",
+  "diagnosis_sha256": "9a87f3397cf0af3b0e3d4d1d3fff06c649e4581a2d0a80fda9464f4a4b8fec99",
+  "persistence_raw_pairs_sha256": "df0fb977c5c54b7692d56b928754d5c4e6ac828ba196e1d9e0890e710a4204f2",
+  "preserved": "All numerical jobs, model files, reviewer raw attempts, valid labels, request ceilings, original436 records and84 map records remain unchanged.",
+  "new_model_or_reviewer_requests": 0
+}

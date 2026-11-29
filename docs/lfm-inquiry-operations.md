@@ -1,5 +1,7 @@
 # LFM inquiry: durable operations
 
+**Current status, 29 November 2026:** all numerical assignments are complete and the worker has exited. Held-out persistence review is unavailable after saved Codex usage-limit errors. Do not relaunch numerical generation to fill annotation gaps. The existing request slots and supplementary pools remain counted; a further review pass needs a separate, explicit budget and provenance. The commands below describe the retained execution and recovery history. [Results and coverage](campaign-lfm-inquiry-20261128-v1.md).
+
 The current recovery entry point is `.venv-qwen/Scripts/python.exe scripts/launch_lfm_inquiry_v3.py`. It preserves the same journals and numerical manifests while applying the [registered pointwise-acceptance recovery](lfm-inquiry-review-recovery-v1.md). Earlier launchers remain retained as source history; use the versioned recovery launcher for subsequent resumption.
 
 Run commands from the repository root using the existing `.venv-qwen/Scripts/python.exe`. The programme is `campaigns/lfm-inquiry-20261128-v1`; it is separate from the completed depth programme. Do not reset historical journals, verdicts, manifests or reviewer attempts.
@@ -17,6 +19,8 @@ Raw Codex request metadata, response JSON, execution events, stderr, schema, wir
 After each measured stage, independently check frozen sources/inputs, exact job IDs and output/baseline tokens, expected counts, review replay, eligibility, exposure clocks and global ceilings. Publish only reconciled findings and explicitly descriptive progress. Use `scripts/prepare_public_update.py`, `.cache/publication-state.json`, current remote head and expected-SHA updates, then `scripts/verify_public_deployment.py` against actual Pages bytes. A local export is not a deployment.
 
 The finite worker exits when all measurements and local audits finish. Catalogue publication and final public verification are separate required completion steps. Final completion must record the raw audit, unchanged model-weight hashes, verified public snapshot and host process exit. No recurring monitoring schedule is created for this programme.
+
+Numerical completion does not imply semantic review completion. `reviewer-availability-diagnosis-v1.json` classifies saved provider failures without new requests. `projection-availability-amendment-v2.json` and the archived version2 persistence projection document why unavailable assessments are displayed as unknown. Never replace these gaps with zero effects or present a passed journal audit as a passed behavioral assessment.
 
 ## Projection and completion commands
 

@@ -119,6 +119,7 @@ def audit(partial=False,weights=False):
                 counts[name]=dict(db.execute("SELECT json_extract(config,'$.stage'),count(*) FROM jobs WHERE status='complete' GROUP BY1".replace('BY1','BY 1')))
                 if finished:assert counts[name]==expected
                 published_raw={r['id']:r for r in raw[name]} if raw else None
+                history_groups={}
                 if raw:assert len(published_raw)==complete
                 for key,c,r,status in db.execute('SELECT id,config,result,status FROM jobs'):
                     cfg=json.loads(c);assert key==identity({'identity':journal_identity,'config':cfg})
@@ -148,7 +149,17 @@ def audit(partial=False,weights=False):
                         assert value['intervention']['release_intervention_off']
                         distances=[value['release_js_to_same_history_unmodified'],*value['release_js_to_assigned_rows'].values()]
                         assert all(math.isfinite(x) and -1e-8<=x<=math.log(2)+1e-5 for x in distances)
+                        group=(cfg['stage'],cfg['prompt'],cfg['mode'],k)
+                        history_groups.setdefault(group,[]).append((cfg,value))
                     if cfg['condition']=='baseline':assert value['token_ids']==anchor['token_ids'] and value['text']==anchor['text']
+                if finished:
+                    for rows in history_groups.values():
+                        settings={cfg['setting'] for cfg,_ in rows}
+                        for cfg,value in rows:
+                            matrix=value['release_js_to_assigned_rows'];assert set(matrix)==settings
+                            assert matrix[cfg['setting']]==0
+                            for other,other_value in rows:
+                                assert math.isclose(matrix[other['setting']],other_value['release_js_to_assigned_rows'][cfg['setting']],rel_tol=1e-6,abs_tol=1e-7)
         if expected and finished:
             assert all(sum(counts[n].values())==read(d/'audit.json')['counts'][n] for n in counts)
         if stage.startswith(('02-','03-')):
@@ -168,7 +179,7 @@ def audit(partial=False,weights=False):
             review_keys.add(review_check(read(file)))
         if (d/'row-recovery').exists():
             from lfminquiry.row_acceptance_v1 import verify_record,supplemental_used
-            derived={}
+            derived={};closed_phases={p.name:read(p) for p in (d/'analyses').glob('*.json')}
             for file in (d/'row-recovery').glob('*.json'):
                 record=read(file);verify_record(record);review_keys.add(record['source_bundle_key'])
                 who='Sol' if record['requested_model']=='gpt-6.1-sol' else 'Terra'
@@ -178,8 +189,8 @@ def audit(partial=False,weights=False):
                     target[annotation['id']]={**annotation,'review_input_sha256':item['source_bundle_key'],
                         'source_attempt':item['source_attempt'],'acceptance_protocol':'lfm-row-acceptance.v1'}
             for (phase,who),ratings in derived.items():
-                path=d/'analyses'/(phase+'-'+who+'.json')
-                if path.exists():assert read(path)['ratings']==ratings
+                filename=phase+'-'+who+'.json'
+                if filename in closed_phases:assert closed_phases[filename]['ratings']==ratings
                 elif finished:raise AssertionError('A finished review phase lacks its reconciled ratings')
             for folder in ('codex','codex-confirm'):assert supplemental_used(PROGRAM/folder)<=32
         stages.append({'stage':stage,'finished':finished,'complete_by_phase':counts,'ineligible_history_assignments':ineligible})

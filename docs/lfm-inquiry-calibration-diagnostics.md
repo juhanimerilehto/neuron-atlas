@@ -16,3 +16,5 @@ This post-hoc breakdown separates eight author-written synthetic anchors from ei
 A combined panel can hide weaker consistency on model-generated examples. The small historical subset is selected from one earlier coordinate/mode, so it is not a representative sample of all forthcoming responses. The machine-readable diagnostic includes every target’s labels in all three contexts and exact pairwise agreement counts.
 
 The synthetic anchors have author-defined language and literal-loop labels only. Agreement on coherence, repetition or task loss is not gold-label accuracy. A human review of disputed and representative outputs remains an appropriate further validity check. This analysis issues no new model requests and does not retroactively change the passed second-round criterion.
+
+The public evidence bundle includes each round's `dataset.json` and `review-index.json`: exact panel texts, accepted annotations, reasons, quotes and source identities. Raw CLI execution metadata stays in the local archive. The derived diagnostic can be checked against these annotations without treating synthetic anchors as model outputs.

@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "checked_utc": "2026-11-29T12:50:33.0495566Z",
+  "scope": "Read-only host process check after saved numerical completion. Query-shell processes are excluded. No processes were stopped.",
+  "remaining_inquiry_workers": [],
+  "recorded_pid_observations": [
+    {
+      "pid": 9860,
+      "present": false,
+      "inquiry_command": false
+    },
+    {
+      "pid": 36848,
+      "present": false,
+      "inquiry_command": false
+    },
+    {
+      "pid": 37440,
+      "present": false,
+      "inquiry_command": false
+    },
+    {
+      "pid": 35292,
+      "present": false,
+      "inquiry_command": false
+    },
+    {
+      "pid": 38836,
+      "present": false,
+      "inquiry_command": false
+    }
+  ],
+  "numerical_completion_utc": "2026-11-28T17:28:09.483295+00:00",
+  "semantic_review_complete": false
+}

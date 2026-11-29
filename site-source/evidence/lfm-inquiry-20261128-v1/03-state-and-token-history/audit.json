@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "manifest_identity": "07fb97e0c0439e7a5d8a3d898f0f3adf27fcf1ecda31c8ed9b69d4106527f36c",
+  "counts": {
+    "original": 888,
+    "abliterated": 888
+  },
+  "timestamp_utc": "2026-11-28T17:28:08.828017+00:00",
+  "scope": "Complete content-addressed journals, frozen sources/inputs/model identities and cumulative job ceilings. Review acceptance and numerical conformance have separate evidence."
+}
