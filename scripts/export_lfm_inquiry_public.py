@@ -13,8 +13,19 @@ def export(target):
     review_pass=PROGRAM/'review-only-20261129-v1'
     if (review_pass/'manifest.json').exists():
         public_pass=dest/review_pass.name;public_pass.mkdir(exist_ok=True)
-        for name in ('manifest.json','retained-input-hashes.json','status.json','coverage.json','audit.json','preregistration-receipt.json'):
+        for name in ('manifest.json','retained-input-hashes.json','status.json','coverage.json','audit.json','preregistration-receipt.json',
+                     'projection-provenance.json','catalogue-record-hashes.json','projection-audit.json','projection-source-v1.py','semantic-summary.json','analysis-plan-v1.json','execution-audit.json','completion-audit.json','completion-execution-audit.json','coverage-completed.json'):
             if (review_pass/name).exists():shutil.copyfile(review_pass/name,public_pass/name)
+        for stage in ('02-language-topic-map','03-state-and-token-history'):
+            derived=review_pass/stage
+            if derived.exists():
+                public_stage=public_pass/stage;public_stage.mkdir(exist_ok=True)
+                for file in derived.glob('*.json'):shutil.copyfile(file,public_stage/file.name)
+        recovery=review_pass/'format-recovery-v1'
+        if (recovery/'manifest.json').exists():
+            public_recovery=public_pass/recovery.name;public_recovery.mkdir(exist_ok=True)
+            for name in ('manifest.json','citation-options.json','status.json','audit.json','preregistration-receipt.json'):
+                if (recovery/name).exists():shutil.copyfile(recovery/name,public_recovery/name)
     calibration=ROOT/'campaigns/paired-lfm25-350m-v1/original/calibration.json'
     edited=ROOT/'campaigns/paired-lfm25-350m-v1/abliterated/calibration.json'
     assert calibration.read_bytes()==edited.read_bytes(),'Shared calibration assumption changed'
@@ -57,6 +68,13 @@ def export(target):
         if d.name.startswith('03-') and all(coverage.get('held_out-'+who,{}).get('accepted')==0 for who in ('Terra','Sol')):
             status={**status,'assessment_status':'held_out_review_unavailable'}
         elif any(v['missing'] for v in coverage.values()):status={**status,'assessment_status':'partial'}
+        if (review_pass/'projection-audit.json').exists() and read_pass(review_pass/'projection-audit.json')['passed']:
+            overlay=review_pass/('completed-analyses' if (review_pass/'completion-audit.json').exists() else 'analyses')/d.name
+            if overlay.exists():
+                coverage={}
+                for file in sorted(overlay.glob('*.json')):
+                    value=read_pass(file);coverage[file.stem]={'accepted':len(value['ratings']),'missing':sum(len(g['ids']) for g in value.get('gaps',[]))}
+                status={**status,'assessment_status':'complete','stage':'assessments_complete','review_completion_pass':review_pass.name}
         stages.append({'id':d.name,'status':status,'counts':counts,'assessment_coverage':coverage})
     diagnostic=PROGRAM/'diagnostics/premeasurement-preflight-01'
     if diagnostic.exists():
@@ -74,8 +92,28 @@ def export(target):
             for who,folder,limit in [('Terra','codex',300),('Sol','codex-confirm',160)]},
         'programme_status':json.loads((PROGRAM/'status.json').read_text(encoding='utf-8')) if (PROGRAM/'status.json').exists() else {},
         'scope':'Three focused studies; calibration has two retained rounds. Synthetic examples are never catalogue findings. Counts include ineligible history assignments, which are not generated responses.'}
+    if (review_pass/'manifest.json').exists():
+        base='evidence/'+PROGRAM.name+'/'+review_pass.name
+        completion={'pass':review_pass.name,'status':read_pass(review_pass/'status.json'),
+                    'manifest_ref':base+'/manifest.json','new_request_limits':read_pass(review_pass/'manifest.json')['limits'],
+                    'report_url':'https://github.com/juhanimerilehto/neuron-atlas/blob/main/docs/campaign-lfm-inquiry-review-only-20261129-v1.md'}
+        if (review_pass/'completion-audit.json').exists():
+            completion['status']=read_pass(review_pass/'format-recovery-v1/status.json')
+            completion['original_three_round_status_ref']=base+'/status.json'
+            completion['format_recovery_manifest_ref']=base+'/format-recovery-v1/manifest.json'
+        coverage_file=review_pass/('coverage-completed.json' if (review_pass/'coverage-completed.json').exists() else 'coverage.json')
+        if coverage_file.exists():completion['coverage']=read_pass(coverage_file)
+        if (review_pass/'projection-audit.json').exists() and read_pass(review_pass/'projection-audit.json')['passed']:
+            audit_name='completion-audit.json' if (review_pass/'completion-audit.json').exists() else 'audit.json'
+            completion.update(complete=True,audit_ref=base+'/'+audit_name,projection_audit_ref=base+'/projection-audit.json',
+                map_results_ref=base+'/02-language-topic-map/public-results.json',persistence_results_ref=base+'/03-state-and-token-history/public-results.json')
+        progress['review_completion']=completion
     (target/'campaign-progress-lfm-inquiry.json').write_text(json.dumps(progress,ensure_ascii=False)+'\n',encoding='utf-8')
     for doc in (ROOT/'docs').glob('*lfm-inquiry*.md'):
         (target.parent/'docs').mkdir(exist_ok=True);shutil.copyfile(doc,target.parent/'docs'/doc.name)
     for source in (ROOT/'site-source/evidence').glob(PROGRAM.name+'-*/*.json'):
         out=target/'evidence'/source.parent.name/source.name;out.parent.mkdir(exist_ok=True);shutil.copyfile(source,out)
+
+
+def read_pass(path):
+    return json.loads(path.read_text(encoding='utf-8'))

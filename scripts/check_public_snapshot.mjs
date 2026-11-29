@@ -77,7 +77,7 @@ try {
       assert.ok(record.intervention_sites.every(site => Number.isInteger(site.layer) && Number.isInteger(site.neuron)));
       assert.equal((record.additional_frozen_settings || []).length, 0);
       const base = record.campaign_id.replace(/-(original|abliterated)$/, '');
-      const outcomeRef = `evidence/${base}/outcomes.json`;
+      const outcomeRef = record.pointwise_metrics?.outcomes_ref || `evidence/${base}/outcomes.json`;
       if (!conditionOutcomes.has(outcomeRef)) conditionOutcomes.set(outcomeRef, await json(outcomeRef));
       const outcomes = conditionOutcomes.get(outcomeRef);
       const profile = outcomes.profiles.find(row => row.record_id === record.id);
@@ -223,6 +223,15 @@ try {
   if (inquiry.stages.some(stage => stage.status.assessment_status === 'held_out_review_unavailable')) {
     assert.match(element('#lfmInquiry').innerHTML, /held-out review unavailable/);
   }
+  if (inquiry.review_completion?.complete) {
+    assert.match(element('#lfmInquiry').innerHTML, /Planned semantic assessments are complete/);
+    assert.match(element('#lfmInquiry').innerHTML, /Measured and reviewed/);
+    assert.doesNotMatch(element('#lfmInquiry').innerHTML, /held-out review unavailable/);
+    const audit = await json(inquiry.review_completion.audit_ref);
+    assert.equal(audit.assessment_complete, true);
+    assert.equal(audit.missing, 0);
+    assert.equal(audit.new_accepted, 2322);
+  }
   for (const stage of followup.stages) if (stage.assessments_ref) assert.ok(element('#lfmFollowup').innerHTML.includes(stage.assessments_ref));
   run("navigate('candidates')");
   for (let attempt = 0; attempt < 30 && !element('#candidateResults').innerHTML; attempt++) {
@@ -260,6 +269,11 @@ try {
       }
     }
     if (record.pointwise_metrics) {
+      if (record.pointwise_metrics.review_completion_pass) {
+        assert.equal(record.pointwise_metrics.assessment_complete, true);
+        assert.equal(record.pointwise_metrics.assessment_status, 'complete');
+        assert.match(element('#detail').innerHTML, /Assessment protocol/);
+      }
       const detail = element('#detail').innerHTML;
       assert.match(detail, /data-pointwise-summary/);
       assert.match(detail, /pointwise annotations under rubric v2/);

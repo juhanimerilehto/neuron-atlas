@@ -23,6 +23,8 @@ jobs:
         run: node scripts/check_public_snapshot.mjs
       - name: Verify measured dose map
         run: node scripts/check_lfm_map.mjs
+      - name: Verify persistence comparisons
+        run: node scripts/check_lfm_persistence.mjs
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site-source

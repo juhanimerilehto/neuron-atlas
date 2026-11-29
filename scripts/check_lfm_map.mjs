@@ -18,7 +18,7 @@ assert.match(nodes.get('map').innerHTML,/Natural/);
 assert.match(css,/@media\(max-width:720px\)/);
 assert.match(css,/white-space:pre-wrap/);
 let data;
-try{data=JSON.parse(await readFile(new URL('evidence/lfm-inquiry-20261128-v1/02-language-topic-map/public-results.json',root),'utf8'))}catch{}
+try{const progress=JSON.parse(await readFile(new URL('campaign-progress-lfm-inquiry.json',root),'utf8'));const ref=progress.review_completion?.complete ? progress.review_completion.map_results_ref : 'evidence/lfm-inquiry-20261128-v1/02-language-topic-map/public-results.json';data=JSON.parse(await readFile(new URL(ref,root),'utf8'))}catch{}
 let checked=0;
 if(data){
   for(const checkpoint of ['original','abliterated'])for(const phase of ['discovery','validation']){

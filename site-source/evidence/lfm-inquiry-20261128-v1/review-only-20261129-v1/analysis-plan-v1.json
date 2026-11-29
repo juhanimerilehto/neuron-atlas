@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-11-29T13:33:45.598835+00:00",
+  "scope": "Retrospective descriptive analysis of fixed saved measurements; not a new experimental preregistration or a new quality gate. Drafted while missing-label review was running, after only completion counts had been inspected.",
+  "known_numeric_result": "319/320 same-forced-history held-out cache contrasts changed captured token continuation; this alone does not establish semantic mode persistence.",
+  "semantic_summaries": {
+    "free_schedules": "For every registered stop schedule/checkpoint/mode, show both reviewers topic counts, readable counts, clean topic counts, task loss and natural-reference counts on all16 assigned held-out prompts.",
+    "fixed_history": "For each originally registered cache/history contrast and its original common eligible pair IDs, show both reviewers left/right target, left-only, right-only, both, neither, clean-target and task-loss counts. Keep branch/source/checkpoint separate.",
+    "clean_definition": "Inherited coherence>=3 with no literal_loop, semantic_repetition or fragmented flag; it is descriptive here, not a newly imposed pass criterion.",
+    "examples": "Post-hoc exact paired illustrations, not effect prevalence. Compare cached histories only when forced tokens match; retain all responses and contradictory pairs.",
+    "limits": [
+      "Reused prompts/branches/history sources are not independent tasks.",
+      "Different checkpoints generate different histories.",
+      "LLM content flags are fallible; provider aliases and review dates may differ.",
+      "Do not retroactively reselect finalists or rerate accepted labels.",
+      "Do not equate a token or topic difference with a unique causal mediation mechanism."
+    ]
+  }
+}

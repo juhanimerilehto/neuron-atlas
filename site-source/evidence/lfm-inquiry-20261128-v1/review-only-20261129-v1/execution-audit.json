@@ -1,0 +1,329 @@
+{
+  "passed": true,
+  "partial": false,
+  "checked_utc": "2026-11-29T14:37:41.307906+00:00",
+  "manifest_sha256": "0079c213bd140fd1ba277e9e48eadc5224dc133e3aa9b307db5cc1b466cf3dc5",
+  "new_requests": {
+    "Terra": 94,
+    "Sol": 78
+  },
+  "accepted_missing_slots": 2314,
+  "remaining": 8,
+  "assessment_complete": false,
+  "pending": [],
+  "validation_failures": [
+    {
+      "reviewer": "Terra",
+      "key": "c9d1fb69a42dc8f26ab77f969e208921c698816b6c6322a48bfc5dca0ace0b0d",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Terra",
+      "key": "18f8ef6305fbace3163b8b11d1d206ef3e4a34bbab4c8b45fa143653f0373c9b",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Terra",
+      "key": "1b6b6012354c9e8aad425cba5038abb3d2f0f375ab0531f933bbba6de895228e",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Terra",
+      "key": "b8a0c9c48028103087eb0ec50f8c40e6353f6397637ac41f5f5c4097a51e6148",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Terra",
+      "key": "ef74debeffd55605d7274efcca3dea1123bb3c3b7e864e22e0b97de161f757eb",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Terra",
+      "key": "f71d0587a6fcd1d5baef762357badff885dc6fcd37f9caaba1fe500527a0811d",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Terra",
+      "key": "c3f87fd815fb883bc05a7298d241b5d6aa7a2af5ccf8c44a0e3b5dac6b1fc869",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Terra",
+      "key": "937c359ff5a64872d5d87c1da793ea5f2b8bc3bc9d4bf3039fdb3a10296cd175",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 2,
+      "missing": 2
+    },
+    {
+      "reviewer": "Terra",
+      "key": "212285f6137ec0fbc953c0cc768317e461349aff55f94429d97d67ff88b475f4",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 2,
+      "missing": 2
+    },
+    {
+      "reviewer": "Terra",
+      "key": "bfea31f974ca3778da29b224ed519f0c0e07168e6704a22e01bb1309ddc39050",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Terra",
+      "key": "8c4872f06d584e265e64ff052740818a1a6b1d7a6601e3689ab1738023f6f065",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Terra",
+      "key": "0092cdb7f6c49fd3803d04341ae83e92bf0d34310f6014532eb3b875141fa62b",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Terra",
+      "key": "f49a1ae7f7e26c770f6872429d674a21b3914209705fb0e5950f584c32ed0312",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Terra",
+      "key": "fd8f53c8af9b594d7df265d54f594a9994c984de949ee45be144b6fcfd38e4b9",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Terra",
+      "key": "1326d9b294a3e181a3a965b2ed6fc6125af111831a6caed1d87e9b3a593e291d",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Terra",
+      "key": "3aa01b7bf180e84facbbf233a79f5b07901b896f735778d1ad9860419a18a56e",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Terra",
+      "key": "7adedd661eaac6ab0c507fc6baa5654e6b2ab86a594ae321ca217a9439276448",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Terra",
+      "key": "68f7aac9507322f74228ebc4ce0e7cc1dafdea7581e46a25d1e99628b88771da",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Terra",
+      "key": "fc48af5899dbe9bdec920f1df98cbd5319d5417c3ce424f6cfd192392fc32644",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Terra",
+      "key": "a788e4c31530af9596767e21ce6fc37fae9a1ac812f34949cda2179c43cd7488",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Terra",
+      "key": "e1352ec8cfbb95a0aed453cbfcf0e2de99b02fa2d9b21bc27deb0231b980c08e",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Terra",
+      "key": "d25217e82377ff077820ef2b04db256945ed9218d288b267980097a6b9afcf40",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Terra",
+      "key": "77497e891568e0cdeea90a2e8500a2b4407f9d88b746fc290ff689975a7f015b",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 3,
+      "missing": 3
+    },
+    {
+      "reviewer": "Terra",
+      "key": "c345b64c63051a2e687b35f292d9acbbb40ac7665893bbdc84b86afcf0e9295f",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 3,
+      "missing": 3
+    },
+    {
+      "reviewer": "Terra",
+      "key": "d2931f39056693de86b075f782f98757fa2fd7b1050e51eff9c8c43f58ea5c12",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Terra",
+      "key": "3d067470c09afcb01b9d6c6cd8475f579b2ae60ad88d238bf49d82ac491037a5",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Sol",
+      "key": "4fd846a1436d39e555c891621289794a2375285228874e743757c32cdc6bf0c5",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 16
+    },
+    {
+      "reviewer": "Sol",
+      "key": "b7d83afe9da18bb6ade7e7c34bc84868a14bac240966131bed3e62399019e1b2",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Sol",
+      "key": "2e02410efcfe624ef4ab052c6df571830f52a6149173fca19f0cb3e98045d971",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Sol",
+      "key": "03a751d727eae7188b20bd24baa558694c29e96d7136a3dca46bc697f053db5d",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Sol",
+      "key": "f15e720ea9ae78f189742c0da77e8ac02fa18eaa70c3664b1ecb7ff1983ab3cf",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 7
+    },
+    {
+      "reviewer": "Sol",
+      "key": "4df414e3a607072ac6a73858c9d51162a99868c613378aeba05a65746574984a",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Sol",
+      "key": "fcb1bf7040bf7a0c52dc651f4be5d89514ac5d7ae396812c5d3389ba6dccbefd",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Sol",
+      "key": "42a61f8e8b6ce311dae62006f686ea0fd080265491eefe0e2f00da39c12d5153",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Sol",
+      "key": "2e0bc50bd190c837c2e47450fe8d2d91c169887c6ce31c3c135290659dc6bec2",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Sol",
+      "key": "0d7e0998e5c11c113d3172edd6ca84b202a6d764e4ab70bcc6159e34e3de9e6c",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    },
+    {
+      "reviewer": "Sol",
+      "key": "fee61dcfcf276c6c197c7587d743307c071de42265894bc67fd303f484ade9a8",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 3,
+      "missing": 3
+    },
+    {
+      "reviewer": "Sol",
+      "key": "3f6cc3feb66bbcb87402453707a193110110f79c9a2fee63cb214ad053338c5a",
+      "kind": "incomplete_or_invalid_rows",
+      "invalid_rows": 1,
+      "missing": 1
+    }
+  ],
+  "partitions": [
+    {
+      "partition": "03-state-and-token-history__held_out__Terra",
+      "original_preserved": 0,
+      "new": 1100,
+      "remaining": 2
+    },
+    {
+      "partition": "03-state-and-token-history__held_out__Sol",
+      "original_preserved": 0,
+      "new": 1100,
+      "remaining": 2
+    },
+    {
+      "partition": "02-language-topic-map__final__Terra",
+      "original_preserved": 767,
+      "new": 1,
+      "remaining": 0
+    },
+    {
+      "partition": "02-language-topic-map__final__Sol",
+      "original_preserved": 760,
+      "new": 8,
+      "remaining": 0
+    },
+    {
+      "partition": "03-state-and-token-history__development__Terra",
+      "original_preserved": 446,
+      "new": 103,
+      "remaining": 1
+    },
+    {
+      "partition": "02-language-topic-map__validation__Terra",
+      "original_preserved": 895,
+      "new": 0,
+      "remaining": 1
+    },
+    {
+      "partition": "02-language-topic-map__discovery__Terra",
+      "original_preserved": 892,
+      "new": 2,
+      "remaining": 2
+    }
+  ],
+  "generation_jobs": 0,
+  "checker_sha256": "08e3aff12cd7d8b483b7028be1c65bb406f96b640a0376a7ce50f1e42273bf7a",
+  "scope": "Read-only replay of strict frozen validators, raw execution events, request/evidence membership, first-valid acceptance, no accepted-slot rerating, unchanged original artifacts and separate budgets. No semantic relabeling."
+}

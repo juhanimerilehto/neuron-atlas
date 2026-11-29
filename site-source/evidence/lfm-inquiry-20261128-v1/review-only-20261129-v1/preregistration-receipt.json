@@ -1,0 +1,23 @@
+{
+  "manifest_sha256": "0079c213bd140fd1ba277e9e48eadc5224dc133e3aa9b307db5cc1b466cf3dc5",
+  "pages_verified": true,
+  "publication": {
+    "head_sha": "bf0eddeeb6370d52f8b7d509ea8415933398a56b",
+    "directory": ".cache/publication-20261129T132433623545Z",
+    "expected_tree": "a83e8eb9cc36fe30ecb0cdfdc80c977bbc63b324",
+    "verified_at_utc": "2026-11-29T13:26:49.086804+00:00",
+    "verified_paths": [
+      "site-source/campaign-progress-granite.json",
+      "site-source/campaign-progress-lfm-depth.json",
+      "site-source/campaign-progress-lfm-inquiry.json",
+      "site-source/campaign-progress-lfm.json",
+      "site-source/campaign-progress-llama.json",
+      "site-source/campaign-progress.json",
+      "site-source/catalogue.json",
+      "site-source/evidence/lfm-inquiry-20261128-v1/review-only-20261129-v1/manifest.json",
+      "site-source/evidence/lfm-inquiry-20261128-v1/review-only-20261129-v1/retained-input-hashes.json",
+      "site-source/evidence/lfm-inquiry-20261128-v1/review-only-20261129-v1/status.json",
+      "site-source/index.html"
+    ]
+  }
+}

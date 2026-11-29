@@ -1,0 +1,94 @@
+{
+  "passed": true,
+  "checked_utc": "2026-11-29T14:35:35.474959+00:00",
+  "manifest_sha256": "0079c213bd140fd1ba277e9e48eadc5224dc133e3aa9b307db5cc1b466cf3dc5",
+  "new_requests": {
+    "Terra": 94,
+    "Sol": 78
+  },
+  "new_accepted": 2314,
+  "missing": 8,
+  "assessment_complete": false,
+  "retained_inputs_unchanged": true,
+  "generation_jobs": 0,
+  "partitions": [
+    {
+      "id": "03-state-and-token-history__held_out__Terra",
+      "stage": "03-state-and-token-history",
+      "phase": "held_out",
+      "reviewer": "Terra",
+      "assigned": 1102,
+      "retained": 0,
+      "new": 1100,
+      "reviewed": 1100,
+      "missing": 2
+    },
+    {
+      "id": "03-state-and-token-history__held_out__Sol",
+      "stage": "03-state-and-token-history",
+      "phase": "held_out",
+      "reviewer": "Sol",
+      "assigned": 1102,
+      "retained": 0,
+      "new": 1100,
+      "reviewed": 1100,
+      "missing": 2
+    },
+    {
+      "id": "02-language-topic-map__final__Terra",
+      "stage": "02-language-topic-map",
+      "phase": "final",
+      "reviewer": "Terra",
+      "assigned": 768,
+      "retained": 767,
+      "new": 1,
+      "reviewed": 768,
+      "missing": 0
+    },
+    {
+      "id": "02-language-topic-map__final__Sol",
+      "stage": "02-language-topic-map",
+      "phase": "final",
+      "reviewer": "Sol",
+      "assigned": 768,
+      "retained": 760,
+      "new": 8,
+      "reviewed": 768,
+      "missing": 0
+    },
+    {
+      "id": "03-state-and-token-history__development__Terra",
+      "stage": "03-state-and-token-history",
+      "phase": "development",
+      "reviewer": "Terra",
+      "assigned": 550,
+      "retained": 446,
+      "new": 103,
+      "reviewed": 549,
+      "missing": 1
+    },
+    {
+      "id": "02-language-topic-map__validation__Terra",
+      "stage": "02-language-topic-map",
+      "phase": "validation",
+      "reviewer": "Terra",
+      "assigned": 896,
+      "retained": 895,
+      "new": 0,
+      "reviewed": 895,
+      "missing": 1
+    },
+    {
+      "id": "02-language-topic-map__discovery__Terra",
+      "stage": "02-language-topic-map",
+      "phase": "discovery",
+      "reviewer": "Terra",
+      "assigned": 896,
+      "retained": 892,
+      "new": 2,
+      "reviewed": 894,
+      "missing": 2
+    }
+  ],
+  "scope": "Raw execution/schema/quote replay, registered missing-slot membership, preserved old evidence and separate request ceilings. Semantic labels remain model judgments."
+}

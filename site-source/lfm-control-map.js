@@ -4,7 +4,7 @@
   const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const cache=new Map();let data=null,profiles=[],chosen='A9d0_Bm12d0',cases=[],version=0;
   const label=x=>x===null?'Natural':(x>0?'+':'−')+Math.abs(x)+'×';
-  async function json(path){if(!cache.has(path))cache.set(path,fetch(path).then(r=>{if(!r.ok)throw Error('Unavailable');return r.json()}));try{return await cache.get(path)}catch(e){cache.delete(path);throw e}}
+  async function json(path){if(!cache.has(path))cache.set(path,fetch(path,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Unavailable');return r.json()}));try{return await cache.get(path)}catch(e){cache.delete(path);throw e}}
   const selectedCell=()=>data?.cells.find(c=>c.checkpoint===$('checkpoint').value&&c.phase===$('phase').value&&c.profile.id===chosen);
   function paint(){
     const aa=[...new Set(profiles.map(p=>p.a))],bb=[...new Set(profiles.map(p=>p.b))];
@@ -33,7 +33,7 @@
     $('prompt').textContent='';$('before').textContent='No reviewed responses in this snapshot.';$('after').textContent='The registered plan is available above.';$('annotations').textContent='';$('case-id').textContent='';$('termination').textContent='';
     if(!c||!data.case_files)return;
     const path=data.case_files[$('checkpoint').value]?.[$('phase').value];
-    if(!path||!/^evidence\/lfm-inquiry-20261128-v1\/02-language-topic-map\/map-cases-(original|abliterated)-(discovery|validation)\.json$/.test(path))return;
+    if(!path||!/^evidence\/lfm-inquiry-20261128-v1\/(?:review-only-20261129-v1\/)?02-language-topic-map\/map-cases-(original|abliterated)-(discovery|validation)\.json$/.test(path))return;
     try{const file=await json(path);if(current!==version)return;cases=file[id]||[];$('case-picker').disabled=!cases.length;
       $('case-picker').innerHTML=cases.map((r,i)=>'<option value="'+i+'">'+esc(r.prompt)+'</option>').join('');$('case-picker').value='0';showCase();
     }catch{if(current===version)$('after').textContent='Paired evidence is temporarily unavailable. Select this cell again to retry.'}
@@ -43,7 +43,10 @@
   $('case-picker').addEventListener('change',showCase);
   window.lfmMap={select,ready:(async()=>{
     try{const manifest=await json(base+'manifest.json');profiles=manifest.protocol.grid;
-      try{data=await json(base+'public-results.json');$('download').href=base+'public-results.json';$('download').hidden=false}catch{}
+      const progressData=await json('campaign-progress-lfm-inquiry.json').catch(()=>null);
+      const resultsRef=progressData?.review_completion?.complete ? progressData.review_completion.map_results_ref : base+'public-results.json';
+      if(!/^evidence\/lfm-inquiry-20261128-v1\/(?:review-only-20261129-v1\/)?02-language-topic-map\/public-results\.json$/.test(resultsRef))throw Error('Invalid map evidence path');
+      try{data=await json(resultsRef);$('download').href=resultsRef;$('download').hidden=false}catch{}
       try{const progress=await json('campaign-progress-lfm-inquiry.json');const n=Object.values(progress.configurations).reduce((a,b)=>a+b,0);
         $('progress').textContent=n.toLocaleString('en-US')+' configurations saved in this inquiry · publication snapshot '+progress.timestamp_utc.replace('T',' ').slice(0,19)+' UTC. '+(data?'Select a measured cell below.':'Reviewed map data will appear in a later release.');
       }catch{$('progress').textContent=data?'Published measured map.':'Plans are registered. Reviewed map data is pending.'}
