@@ -2,6 +2,8 @@
 
 This new finite study confirms selected timing and stored-state observations on fresh ordinary prompts, and repeats the assay in the original and abliterated Qwen3-0.6B checkpoints. Its machine-readable `plan.json` and source-bound `manifest.json` are authoritative. It does not extend or reset any older campaign budget. [Working manuscript](paper-steering-carryover-draft.md).
 
+**Execution status, 29 November 2026:** all 4,000 numerical assignments are complete. Independent checks reconciled 180 ineligible history assignments, 3,820 eligible responses per reviewer and 356 exact full-state restoration comparisons. Saved-response semantic review is underway; its completion and human validation remain separate from numerical completion. The registered design below is unchanged.
+
 The study has 32 fresh LLM-authored prompts across eight task strata. Exact overlap with archived datasets is excluded; conceptual/template overlap remains possible. LFM uses frozen L2 N3420 +9× and L3 N2589 +15× targets in both checkpoints. Qwen uses the previously catalogued Chinese-language setting L0 N262 +5× in both checkpoints. This is a replication of an assay across concepts and architectures, not a shared-neuron or shared-topic hypothesis.
 
 There are exactly **4,000 assigned configurations**: 1,408 per LFM checkpoint and 592 per Qwen checkpoint. The separate technical preflight allows at most 128 executions and used 48. Untouched physical anchors are additional executions attached to assigned cases, not independent scientific observations. All four checkpoints and weights are already cached; no model download or package installation is required. A 2 GiB free-disk reserve is enforced.

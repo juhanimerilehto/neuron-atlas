@@ -1,16 +1,26 @@
 {
   "campaign": "steering-confirmation-20261129-v1",
-  "timestamp_utc": "2026-11-29T19:40:36.733275+00:00",
-  "stage": "generating",
-  "completed_jobs": 3451,
+  "timestamp_utc": "2026-11-29T20:11:07.646566+00:00",
+  "stage": "reviewing",
+  "completed_jobs": 4000,
   "assigned_jobs": 4000,
   "checkpoints": {
     "lfm-abliterated": 1408,
     "lfm-original": 1408,
-    "qwen-abliterated": 43,
+    "qwen-abliterated": 592,
     "qwen-original": 592
   },
-  "reviews": {},
+  "reviews": {
+    "Terra": {
+      "reviewer": "Terra",
+      "accepted": 288,
+      "assigned": 3820,
+      "missing": 3532,
+      "requests": 9,
+      "round": 1,
+      "timestamp_utc": "2026-11-29T20:10:48.777368+00:00"
+    }
+  },
   "assessment_complete": false,
   "human_assessment_status": "awaiting_actual_human_annotations",
   "manifest_ref": "evidence/steering-confirmation-20261129-v1/manifest.json",

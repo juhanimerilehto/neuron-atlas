@@ -68,7 +68,9 @@ Exact agreement is reported per axis and checkpoint. Agreement is not accuracy, 
 
 ## 6. Prospective confirmation and architecture replication
 
-**This section is a registered plan; results are pending.** The new study is `steering-confirmation-20261129-v1`. Thirty-two fresh ordinary prompts cover eight task strata. They are LLM-authored, with exact overlap checks against retained datasets; conceptual similarity remains possible. Previously observed settings are fixed before response inspection.
+**Numerical execution is complete; semantic results are pending.** On 29 November 2026, the registered study completed all 4,000 assigned configurations: 1,408 per LFM checkpoint and 592 per Qwen checkpoint. Of 2,816 history assignments, 180 were ineligible because the saved source ended before the branch, leaving 3,820 eligible responses overall for each reviewer. Independent numerical checks reconciled all assignments and 356 exact full-state restorations. These are implementation and coverage results, not completed semantic confirmation or human validation.
+
+The registered study is `steering-confirmation-20261129-v1`. Thirty-two fresh ordinary prompts cover eight task strata. They are LLM-authored, with exact overlap checks against retained datasets; conceptual similarity remains possible. Previously observed settings were fixed before response inspection. Terra and Sol are now assessing the saved responses; all subsequent design text below retains the registered plan.
 
 The study repeats the two LFM modes in both checkpoints and adds Chinese-language switching at Qwen3-0.6B L0 N262, +5× in its original and previously pinned abliterated checkpoint. This is a replication of the timing/stored-state assay across architectures and concepts, not a claim that matching coordinate numbers implement matching topics.
 

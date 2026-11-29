@@ -1,14 +1,6 @@
 {
   "campaign": "steering-confirmation-20261129-v1",
-  "stage": "generating",
-  "timestamp_utc": "2026-11-29T19:39:32.933234+00:00",
-  "checkpoint": "qwen-abliterated",
-  "prompts_complete": 1,
-  "prompts_total": 32,
-  "completed": {
-    "lfm-original": 1408,
-    "lfm-abliterated": 1408,
-    "qwen-original": 592,
-    "qwen-abliterated": 23
-  }
+  "stage": "reviewing",
+  "timestamp_utc": "2026-11-29T20:00:44.963879+00:00",
+  "completed_jobs": 4000
 }
