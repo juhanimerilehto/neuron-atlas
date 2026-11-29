@@ -1,0 +1,49 @@
+{
+  "recovery": "review-recovery-v2",
+  "registered_utc": "2026-11-29T20:49:43.174449+00:00",
+  "original_manifest_identity": "a69a58aa34b84cb487e597a15851765d698c5d93ec2d7aa8420508e61c6a0244",
+  "reason": "Three 720-second Sol timeouts among completed requests, interspersed with valid replies. Original captured-output transport loses timeout event streams. Stop proof and all earlier artifacts retained. No provider quota or auth error is inferred from timeout alone.",
+  "models": {
+    "Terra": "gpt-6.1-terra",
+    "Sol": "gpt-6.1-sol"
+  },
+  "reasoning_effort": "medium",
+  "backend_revision": null,
+  "semantic_schema": "paper-confirmation-ratings.v1",
+  "transport_schema": "confirmation-compact.v2",
+  "codec": "i/l/c/f/q/r/o/why expand deterministically to original id/language/coherence/nine explicit ordered booleans/evidence_quote/semantic_repetition_evidence/other_effect/reason. f has exactly9 required booleans; no omitted/defaulted axes. No semantic value or source quote is repaired. Same original v3 validator applies after expansion.",
+  "batches": "First one availability batch of8 missing real cases per reviewer. Then24-row batches,8-row residuals and single cited residuals. Never request an already accepted row. At most3 presentations per case/reviewer across BOTH original and recovery versions.",
+  "original_requests_and_labels": {
+    "Terra": {
+      "requests": 38,
+      "stored_accepted": 1178,
+      "replayed_accepted": 1178
+    },
+    "Sol": {
+      "requests": 8,
+      "stored_accepted": 127,
+      "replayed_accepted": 127
+    }
+  },
+  "combined_request_ceilings": {
+    "Terra": 200,
+    "Sol": 200
+  },
+  "new_numerical_jobs": 0,
+  "transport": "Stream raw stdout/events and stderr to files while each request runs, preserving timeout evidence.720s request deadline. Stop further launches on quota/auth errors, failed availability, or2 consecutive whole-request failures. Row-level evidence failures remain missing and unrelated valid rows survive.",
+  "preservation": "All4000 numerical assignments, sources/models/calibration, prompts, labels, case IDs and earlier raw attempts remain unchanged. Baseline overlays are read-only; old accepted files are never overwritten. Completed old replies with valid execution evidence are replayed without a new request.",
+  "analysis": "Same prospective selections and descriptive statistics. Versioned projection uses merged first-valid annotations. Changed bundle size/wire representation can affect model judgments; disclose mixed assessment context and unresolved reviewer backend versions. Human review remains pending.",
+  "preregistration_required": true,
+  "projection_parent_sha256": "f606d48b879fc868fe3395a3e880440215b27c0718ea813b285befb3d6d9fe13",
+  "input_files": {
+    "campaigns/steering-confirmation-20261129-v1/review-recovery-v2/dataset.json": "80955ed842cdf7aa9c46b48f5bf55da6f04323cfcd6bd0e687acf891f368d1df",
+    "campaigns/steering-confirmation-20261129-v1/review-recovery-v2/original-presentations.json": "c440384f94aa86de05c9ba9255b742276620da493502ece73e8d92731c51f5c6",
+    "campaigns/steering-confirmation-20261129-v1/review-recovery-v2/preserved-job-hashes.json": "3c6936ffed8a001cf992bbe784954bad1b69a7f9b5870f975eb5a83e8430d410",
+    "campaigns/steering-confirmation-20261129-v1/review-recovery-v2/preserved-artifacts.json": "451609e31e5f4dbca1b3f51144cefd588eb22ba2b3afe2e8eb8755c99ca0692c",
+    "campaigns/steering-confirmation-20261129-v1/review-recovery-v2/stop-proof.json": "d6fef98afcfa4018c11e594ca00c6deeca81ac99ccdfb2869865d9cb68bda85c",
+    "campaigns/steering-confirmation-20261129-v1/review-recovery-v2/baseline/Terra.json": "848aab174c22d639314bd5f33b04f3c737723a74a80b746d1cacb9229e7a7e38",
+    "campaigns/steering-confirmation-20261129-v1/review-recovery-v2/baseline/Sol.json": "8680523c833e25b88fc0c2016b6ac345924ff119ff719b28baf73896f0485094",
+    "campaigns/steering-confirmation-20261129-v1/numerical-completion-audit.json": "173772c63d09f32b771f96015f239d4be16ad39d419dcf8365654e1cd487cb88",
+    ".cache/confirmation-before-review-recovery-audit.json": "173772c63d09f32b771f96015f239d4be16ad39d419dcf8365654e1cd487cb88"
+  }
+}
