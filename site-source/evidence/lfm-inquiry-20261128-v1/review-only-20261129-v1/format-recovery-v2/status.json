@@ -1,0 +1,10 @@
+{
+  "recovery": "format-recovery-v2",
+  "stage": "registered",
+  "timestamp_utc": "2026-11-29T14:49:19.167565+00:00",
+  "slots": 8,
+  "failed_literal_requests": {
+    "Terra": 1,
+    "Sol": 0
+  }
+}

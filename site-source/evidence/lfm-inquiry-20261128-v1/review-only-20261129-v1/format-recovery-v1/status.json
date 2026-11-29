@@ -1,10 +1,7 @@
 {
   "recovery": "format-recovery-v1",
-  "stage": "registered",
-  "timestamp_utc": "2026-11-29T14:38:14.702052+00:00",
-  "slots": 8,
-  "unchanged_total_limits": {
-    "Terra": 180,
-    "Sol": 170
-  }
+  "stage": "needs_attention_transport_error",
+  "timestamp_utc": "2026-11-29T14:42:16.756995+00:00",
+  "reviewer": "Terra",
+  "key": "73ecdbbdbd5bd10fb97401ba427d083a62f822736bcf9faef1f35a5db38eccf9"
 }

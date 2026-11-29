@@ -13,3 +13,7 @@ The new source is `lfminquiry/format_recovery_v1.py`. Its separate raw requests,
 Combined annotation views go into `completed-analyses`; the original pass's partially complete views and audit remain unchanged. A new completion audit and an independent combined raw-request audit must pass before catalogue projection. The stable record IDs and original model responses remain unchanged. Both the initial three-round outcome and this amendment remain visible in the evidence history.
 
 Mechanical validity is not semantic ground truth. Smaller batches and an explicit citation list alter the assessment context, so the amendment is retrospective and separately identified. Five offline fixture checks cover exact Unicode/punctuation options, unchanged nonoverlap validation, rejection of normalized quotes, single-row completeness and empty-response citation constraints. Fixture annotations never enter the discovery catalogue.
+
+## Backend source correction
+
+The first literal-enum request was rejected by the backend before an annotation was produced because its enum strings contained quotes/newlines. The failed attempt is retained and counted. A [separately source-bound citation-reference correction](lfm-inquiry-citation-reference-correction-v2.md) selects short IDs and resolves them to the same exact excerpts before original v2 validation. It retains the same overall ceilings and the same two formatting attempts per residual slot across both versions.

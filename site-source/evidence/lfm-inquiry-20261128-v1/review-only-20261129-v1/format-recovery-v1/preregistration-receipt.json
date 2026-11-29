@@ -1,0 +1,34 @@
+{
+  "pages_verified": true,
+  "manifest_sha256": "59e0110e363bb5387105d4e561743223baa4337aadcb7f075dab34917df34908",
+  "publication": {
+    "head_sha": "9c7d233f3d987c90376151e0305db615528c6bd0",
+    "directory": ".cache/publication-20261129T143829763880Z",
+    "expected_tree": "0572e57101826d2e15122d0895133fcf44af01c3",
+    "verified_at_utc": "2026-11-29T14:41:34.599770+00:00",
+    "verified_paths": [
+      "site-source/campaign-progress-granite.json",
+      "site-source/campaign-progress-lfm-depth.json",
+      "site-source/campaign-progress-lfm-inquiry.json",
+      "site-source/campaign-progress-lfm.json",
+      "site-source/campaign-progress-llama.json",
+      "site-source/campaign-progress.json",
+      "site-source/catalogue.json",
+      "site-source/evidence/lfm-inquiry-20261128-v1/review-only-20261129-v1/analysis-plan-v1.json",
+      "site-source/evidence/lfm-inquiry-20261128-v1/review-only-20261129-v1/audit.json",
+      "site-source/evidence/lfm-inquiry-20261128-v1/review-only-20261129-v1/coverage.json",
+      "site-source/evidence/lfm-inquiry-20261128-v1/review-only-20261129-v1/execution-audit.json",
+      "site-source/evidence/lfm-inquiry-20261128-v1/review-only-20261129-v1/format-recovery-v1/citation-options.json",
+      "site-source/evidence/lfm-inquiry-20261128-v1/review-only-20261129-v1/format-recovery-v1/manifest.json",
+      "site-source/evidence/lfm-inquiry-20261128-v1/review-only-20261129-v1/format-recovery-v1/status.json",
+      "site-source/evidence/lfm-inquiry-20261128-v1/review-only-20261129-v1/preregistration-receipt.json",
+      "site-source/evidence/lfm-inquiry-20261128-v1/review-only-20261129-v1/status.json",
+      "site-source/index.html",
+      "site-source/lfm-control-map.js",
+      "site-source/lfm-persistence.css",
+      "site-source/lfm-persistence.html",
+      "site-source/lfm-persistence.js",
+      "site-source/public-view.js"
+    ]
+  }
+}

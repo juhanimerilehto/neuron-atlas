@@ -1,0 +1,57 @@
+{
+  "recovery": "format-recovery-v2",
+  "registered_utc": "2026-11-29T14:49:19.110565+00:00",
+  "correction": "The first literal-enum request returned HTTP400: enum literals with quotes/newlines are unsupported by this backend. Select short citation IDs and resolve them through the exact source-bound catalogue; never repair a raw quotation or semantic label.",
+  "parent_format_manifest_sha256": "59e0110e363bb5387105d4e561743223baa4337aadcb7f075dab34917df34908",
+  "original_review_manifest_sha256": "0079c213bd140fd1ba277e9e48eadc5224dc133e3aa9b307db5cc1b466cf3dc5",
+  "original_execution_audit_sha256": "2a4b5b8baa6dcc92988440c867355f23ee03c3c3f865d76989f56511fc52af5f",
+  "dataset_sha256": "7b935db416a3225cac8aabd1323d1ffe0b7a4ca65ed8af37d228d1f20b822b14",
+  "citation_options_sha256": "e1224f70d6552b13bde0505789157e3ab68cfa6b5cae250f5ff04d17530cd341",
+  "preserved_format_v1_index_sha256": "309b19712678dde2db195421e6e800128a06d9710bb22a7e82e942715af340e1",
+  "runtime_sha256": "f29cda6d7b9de7785445376ef1189bad64570d8c67426880179a548b0af9b6ff",
+  "sources": {
+    "lfminquiry/format_recovery_v2.py": "6fa40dff774a051d59e60d0e2769b97b56d7640900ad5e9d5490da5b4eb1c1ad",
+    "scripts/launch_lfm_citation_refs.py": "378992bd3006263d9da2245f34ee9d55166245d07fe68c12a88fec38a8540d3d",
+    "lfminquiry/format_recovery_v1.py": "ab510969899a4f736f95694d9f05df2fe4393d7c4bef4aa8685f8e2bec3ac17e",
+    "lfminquiry/review_only_v1.py": "d06937dc71ccd104236bbd41fd24ba0cca08e022ff9794d0aba1c5beb4bf23f9",
+    "lfminquiry/review_v1.py": "f91b8b6de2b8f794edddbe03456be6b91c23aeae8d22d3a8c35f74c316f0e684",
+    "lfminquiry/review_v2.py": "43db4c88c194e4841bae8a9d2e10dd4691dbc9a18bdff295299668afb878e7a4",
+    "lfminquiry/common_v1.py": "38a0e1cb83ec4a749f226b9547c0021c1b3de49cf2ba0a87023088b34150c7b1"
+  },
+  "instruction_sha256": "dde239c300a37661151cd28abd24a3fc014d127d16ef87808192ae03f94f4393",
+  "schemas": {
+    "03-state-and-token-history__held_out__Terra__3106f809f440a4ed691f6869d0d0228be7a872c08b0a52d617ae2c1ffd4d8c69": "b6f93c5e77157bfa902efb429a9036d7404faac95c5117b54f39f4541bd3dc54",
+    "03-state-and-token-history__held_out__Terra__b91faefe9a0fa9c48046065bad5b4a3d5a4429197a70cd48a20bc6e730611b8f": "271a6a7b67a511c99d38384cdb887daee605433fc83bbbe38b7b4bdf8dafcfd1",
+    "03-state-and-token-history__held_out__Sol__a934911a278afeaea24abcc1f936e7e43d7572dc49c743d6c9fccc21d329ed92": "d9359eef26a8067283203244dff883ce3da4cf7ae61b9c1317596450be7d5498",
+    "03-state-and-token-history__held_out__Sol__d418b13b7d3a02a96f55b81120eb4a3c813f1156a240f7ed9d93f7785318bb74": "ff1ec71bd636f614c9c0e968c4ac7657e718e08d645088a73cf3585c7130e974",
+    "03-state-and-token-history__development__Terra__d6ff9c17d6842ddab0383ae865401a51182ed2def3607ff9ff91750cf0400180": "b6f93c5e77157bfa902efb429a9036d7404faac95c5117b54f39f4541bd3dc54",
+    "02-language-topic-map__validation__Terra__ba3e26f0427ae813d5b5d20e979fa7e664e07cb8b63637e72b644c05e12bea61": "c6fbc4d6346322dc82f3f5323bff02483aa9196eca501f45909df59d282620a6",
+    "02-language-topic-map__discovery__Terra__251540e2b093c86c6bd802dedf9e6587a33cf9c687123733adcd3a5fda4e5d39": "b3ce5a87477d331e667fe801c4475086e6223f2c2113c1733edb7d3839e14f78",
+    "02-language-topic-map__discovery__Terra__284a27d9750744afdb1435f4ac304c236c1074c5da1862dbd95fc189e8170138": "4d1211eb67205fea6e31cbca0a848f17cf11ffed15e6f60e6453ae2c5f5c36e4"
+  },
+  "residual_slots": 8,
+  "overall_request_limits": {
+    "Terra": 180,
+    "Sol": 170
+  },
+  "original_requests": {
+    "Terra": 94,
+    "Sol": 78
+  },
+  "failed_literal_requests": {
+    "Terra": 1,
+    "Sol": 0
+  },
+  "remaining_attempts": {
+    "Terra__3106f809f440a4ed691f6869d0d0228be7a872c08b0a52d617ae2c1ffd4d8c69": 1,
+    "Terra__b91faefe9a0fa9c48046065bad5b4a3d5a4429197a70cd48a20bc6e730611b8f": 2,
+    "Sol__a934911a278afeaea24abcc1f936e7e43d7572dc49c743d6c9fccc21d329ed92": 2,
+    "Sol__d418b13b7d3a02a96f55b81120eb4a3c813f1156a240f7ed9d93f7785318bb74": 2,
+    "Terra__d6ff9c17d6842ddab0383ae865401a51182ed2def3607ff9ff91750cf0400180": 2,
+    "Terra__ba3e26f0427ae813d5b5d20e979fa7e664e07cb8b63637e72b644c05e12bea61": 2,
+    "Terra__251540e2b093c86c6bd802dedf9e6587a33cf9c687123733adcd3a5fda4e5d39": 2,
+    "Terra__284a27d9750744afdb1435f4ac304c236c1074c5da1862dbd95fc189e8170138": 2
+  },
+  "policy": "Same models, medium reasoning, source texts, v2 semantic rules, zero target-model generation. Same 180/170 total ceilings. At most TWO additional attempts per residual slot across BOTH formatting versions; failed HTTP400 attempts count. Single requests, fail-fast transport. Raw citation IDs are retained; exact declared ID expansion precedes the original v2 validator. No accepted label is resubmitted.",
+  "generation_jobs": 0
+}

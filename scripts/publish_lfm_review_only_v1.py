@@ -47,8 +47,10 @@ def assessed_record(stage, manifest, checkpoint, profile, rows, labels, target, 
     metrics['review_completion_manifest_sha256'] = sha(PASS / 'manifest.json')
     metrics['acceptance_protocol'] = 'Retained lfm-row-acceptance.v1 labels plus missing-slot lfm-review-only.v1 completion'
     if (PASS / 'completion-audit.json').exists():
-        metrics['literal_citation_recovery_ref']=PUBLIC+'/format-recovery-v1/manifest.json'
-        metrics['acceptance_protocol']+='; residual missing slots use prospective lfm-literal-citation-selection.v1'
+        recovery_name=read(assessment_audit()).get('format_recovery','format-recovery-v1')
+        metrics['literal_citation_recovery_ref']=PUBLIC+'/'+recovery_name+'/manifest.json'
+        metrics['literal_citation_manifest_sha256']=sha(PASS/recovery_name/'manifest.json')
+        metrics['acceptance_protocol']+='; residual missing slots use source-bound citation-reference selection'
     metrics['assessment_status'] = 'complete' if metrics['assessment_complete'] else 'partial'
     if kind == 'descriptive':
         r['state'] = detail['state'] = 'Assessed persistence probe'

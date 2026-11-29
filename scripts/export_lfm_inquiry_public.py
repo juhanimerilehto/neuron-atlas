@@ -21,11 +21,12 @@ def export(target):
             if derived.exists():
                 public_stage=public_pass/stage;public_stage.mkdir(exist_ok=True)
                 for file in derived.glob('*.json'):shutil.copyfile(file,public_stage/file.name)
-        recovery=review_pass/'format-recovery-v1'
-        if (recovery/'manifest.json').exists():
-            public_recovery=public_pass/recovery.name;public_recovery.mkdir(exist_ok=True)
-            for name in ('manifest.json','citation-options.json','status.json','audit.json','preregistration-receipt.json'):
-                if (recovery/name).exists():shutil.copyfile(recovery/name,public_recovery/name)
+        for recovery_name in ('format-recovery-v1','format-recovery-v2'):
+            recovery=review_pass/recovery_name
+            if (recovery/'manifest.json').exists():
+                public_recovery=public_pass/recovery.name;public_recovery.mkdir(exist_ok=True)
+                for name in ('manifest.json','citation-options.json','status.json','audit.json','preregistration-receipt.json','preserved-format-v1-hashes.json'):
+                    if (recovery/name).exists():shutil.copyfile(recovery/name,public_recovery/name)
     calibration=ROOT/'campaigns/paired-lfm25-350m-v1/original/calibration.json'
     edited=ROOT/'campaigns/paired-lfm25-350m-v1/abliterated/calibration.json'
     assert calibration.read_bytes()==edited.read_bytes(),'Shared calibration assumption changed'
@@ -98,9 +99,10 @@ def export(target):
                     'manifest_ref':base+'/manifest.json','new_request_limits':read_pass(review_pass/'manifest.json')['limits'],
                     'report_url':'https://github.com/juhanimerilehto/neuron-atlas/blob/main/docs/campaign-lfm-inquiry-review-only-20261129-v1.md'}
         if (review_pass/'completion-audit.json').exists():
-            completion['status']=read_pass(review_pass/'format-recovery-v1/status.json')
+            recovery_name=read_pass(review_pass/'completion-audit.json').get('format_recovery','format-recovery-v1')
+            completion['status']=read_pass(review_pass/recovery_name/'status.json')
             completion['original_three_round_status_ref']=base+'/status.json'
-            completion['format_recovery_manifest_ref']=base+'/format-recovery-v1/manifest.json'
+            completion['format_recovery_manifest_ref']=base+'/'+recovery_name+'/manifest.json'
         coverage_file=review_pass/('coverage-completed.json' if (review_pass/'coverage-completed.json').exists() else 'coverage.json')
         if coverage_file.exists():completion['coverage']=read_pass(coverage_file)
         if (review_pass/'projection-audit.json').exists() and read_pass(review_pass/'projection-audit.json')['passed']:

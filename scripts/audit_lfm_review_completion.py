@@ -4,7 +4,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];sys.path[:0]=[str(ROOT/'.cache/family-runtime'),str(ROOT)]
 from lfminquiry.common_v1 import read,write,sha,identity
 from lfminquiry.review_only_v1 import PASS,MODELS,LIMITS
-from lfminquiry import format_recovery_v1 as recovery
+from lfminquiry import format_recovery_v2 as recovery
 from scripts.audit_lfm_review_only import check as check_original
 
 
@@ -12,6 +12,8 @@ def check():
     original=check_original(False,True)
     assert original['passed'] and not original['partial']
     manifest=recovery.verify();slots=read(recovery.RECOVERY/'dataset.json')
+    assert manifest['original_review_manifest_sha256']==sha(PASS/'manifest.json')
+    assert read(recovery.RECOVERY/'citation-options.json')==[{'reviewer':s['reviewer'],'case':s['row']['id'],'options':recovery.citation_map(s['row'])} for s in slots]
     unresolved=set()
     for p in read(PASS/'manifest.json')['partitions']:
         value=read(PASS/'analyses'/p['stage']/(p['phase']+'-'+p['reviewer']+'.json'))
@@ -25,21 +27,23 @@ def check():
         source=next(r for r in read(PASS/'dataset.json')[slot['partition']] if r['id']==case)
         assert source==slot['row']
         for attempt in (1,2):
-            key=recovery.specification(slot,attempt)[-1];folder=recovery.who_folder(who)
+            key=recovery.specification(slot,attempt)[-1];folder=recovery.folder(who)
             if not (folder/(key+'.request.json')).exists():continue
+            assert attempt>len(recovery.prior_keys(slot))
             attempts[who]+=1;expected_keys[who].add(key)
             assert valid is None,'Already accepted residual slot was requested again'
             try:value=recovery.replay(slot,attempt)
             except Exception:continue
             valid=value
         assert valid is not None,'Recovery has no strictly valid annotation'
+        assert len(recovery.prior_keys(slot))+sum((recovery.folder(who)/(recovery.specification(slot,a)[-1]+'.request.json')).exists() for a in (1,2))<=2
         assert read(recovery.RECOVERY/'accepted'/(who+'-'+case+'.json'))==valid
         new[who,case]=valid
-    combined_requests={who:original['new_requests'][who]+attempts[who] for who in MODELS}
+    combined_requests={who:original['new_requests'][who]+recovery.prior_used(who)+attempts[who] for who in MODELS}
     for who in MODELS:
-        actual={f.name.removesuffix('.request.json') for f in recovery.who_folder(who).glob('*.request.json')}
+        actual={f.name.removesuffix('.request.json') for f in recovery.folder(who).glob('*.request.json')}
         assert actual==expected_keys[who] and combined_requests[who]<=LIMITS[who]
-        assert original['new_requests'][who]==manifest['original_requests'][who]
+        assert original['new_requests'][who]==manifest['original_requests'][who] and recovery.prior_used(who)==manifest['failed_literal_requests'][who]
     partitions=[]
     for p in read(PASS/'manifest.json')['partitions']:
         before=read(PASS/'analyses'/p['stage']/(p['phase']+'-'+p['reviewer']+'.json'))
@@ -57,7 +61,7 @@ def check():
         'original_manifest_sha256':sha(PASS/'manifest.json'),'format_recovery_manifest_sha256':sha(recovery.RECOVERY/'manifest.json'),
         'completion_audit_sha256':sha(PASS/'completion-audit.json'),'generation_jobs':0,'partitions':partitions,
         'checker_sha256':sha(Path(__file__)),
-        'scope':'Independent raw-request replay, literal-enum and unchanged v2 semantic validation, no accepted-label rerating, exact overlay unions and unchanged180/170 total request ceilings. No quote repair or new target-model inference.'}
+        'scope':'Independent raw-request replay, declared citation-ID expansion and unchanged v2 semantic validation, no accepted-label rerating, exact overlay unions and unchanged 180/170 total request ceilings including the failed literal-enum attempt. No quote repair or new target-model inference.'}
 
 
 if __name__=='__main__':

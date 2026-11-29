@@ -1,0 +1,18 @@
+{
+  "campaigns/lfm-inquiry-20261128-v1/review-only-20261129-v1/format-recovery-v1/citation-options.json": "d256f24d31c8f070c43e9d08f003cccf8ef16294740d7db6ac081420b16b18dd",
+  "campaigns/lfm-inquiry-20261128-v1/review-only-20261129-v1/format-recovery-v1/dataset.json": "7b935db416a3225cac8aabd1323d1ffe0b7a4ca65ed8af37d228d1f20b822b14",
+  "campaigns/lfm-inquiry-20261128-v1/review-only-20261129-v1/format-recovery-v1/events.jsonl": "4b807e2c6b8d0ea074def34f1935dae3c61d087830c3e7d7399ad6e1922efadf",
+  "campaigns/lfm-inquiry-20261128-v1/review-only-20261129-v1/format-recovery-v1/manifest.json": "59e0110e363bb5387105d4e561743223baa4337aadcb7f075dab34917df34908",
+  "campaigns/lfm-inquiry-20261128-v1/review-only-20261129-v1/format-recovery-v1/preregistration-receipt.json": "ea9a81a781b5d1ab84b998e22695d0f8704c40b0aa74f816e8b878ef22f760c9",
+  "campaigns/lfm-inquiry-20261128-v1/review-only-20261129-v1/format-recovery-v1/runtime.json": "f29cda6d7b9de7785445376ef1189bad64570d8c67426880179a548b0af9b6ff",
+  "campaigns/lfm-inquiry-20261128-v1/review-only-20261129-v1/format-recovery-v1/status.json": "034649b31dbf448b935ea367e9680bf91390ae53938d7648727919688215184d",
+  "campaigns/lfm-inquiry-20261128-v1/review-only-20261129-v1/format-recovery-v1/codex/73ecdbbdbd5bd10fb97401ba427d083a62f822736bcf9faef1f35a5db38eccf9.bundle.json": "5a205e99e963dc2dc826e95b1e57300e6d96f064430fbe4fdd78ccf93af23235",
+  "campaigns/lfm-inquiry-20261128-v1/review-only-20261129-v1/format-recovery-v1/codex/73ecdbbdbd5bd10fb97401ba427d083a62f822736bcf9faef1f35a5db38eccf9.events.jsonl": "09f14b730efe54478a7de3078110a3bea7c0371d3d7b8b7225a77bc0defe3df7",
+  "campaigns/lfm-inquiry-20261128-v1/review-only-20261129-v1/format-recovery-v1/codex/73ecdbbdbd5bd10fb97401ba427d083a62f822736bcf9faef1f35a5db38eccf9.execution.json": "2c0b2bf4a6f3cf86070887ed363746633428492176bd507fb7a6d62e1a0a4539",
+  "campaigns/lfm-inquiry-20261128-v1/review-only-20261129-v1/format-recovery-v1/codex/73ecdbbdbd5bd10fb97401ba427d083a62f822736bcf9faef1f35a5db38eccf9.reference-map.json": "c219b9a4ce6f154a5f39b952f0c81eea3fd9c7b969f9588eee76b93e55ca42a2",
+  "campaigns/lfm-inquiry-20261128-v1/review-only-20261129-v1/format-recovery-v1/codex/73ecdbbdbd5bd10fb97401ba427d083a62f822736bcf9faef1f35a5db38eccf9.request.json": "df95677bf9bb57c9c83fba3eba2f641ca7d15b41613664a63a18287d54dd79bc",
+  "campaigns/lfm-inquiry-20261128-v1/review-only-20261129-v1/format-recovery-v1/codex/73ecdbbdbd5bd10fb97401ba427d083a62f822736bcf9faef1f35a5db38eccf9.response.json": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "campaigns/lfm-inquiry-20261128-v1/review-only-20261129-v1/format-recovery-v1/codex/73ecdbbdbd5bd10fb97401ba427d083a62f822736bcf9faef1f35a5db38eccf9.schema.json": "a116426ab1c79c06fd808932396ec0a8cf7cd456321e7019e365c1701b4fbb1f",
+  "campaigns/lfm-inquiry-20261128-v1/review-only-20261129-v1/format-recovery-v1/codex/73ecdbbdbd5bd10fb97401ba427d083a62f822736bcf9faef1f35a5db38eccf9.stderr.log": "339a311506c1d6ac730c27c3caeded9494cca2ae1eca41082a5cad22cafac348",
+  "campaigns/lfm-inquiry-20261128-v1/review-only-20261129-v1/format-recovery-v1/codex/73ecdbbdbd5bd10fb97401ba427d083a62f822736bcf9faef1f35a5db38eccf9.wire.json": "24f8f57252d8977e845a6f53e3277aaab3b25bb2af0eb581b872b828b963b696"
+}
