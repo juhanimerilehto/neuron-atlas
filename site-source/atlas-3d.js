@@ -557,6 +557,13 @@
       branch: 8,
       history: 'natural',
     },
+    flowAnim: {
+      xRelease: -0.18,
+      onRate: 0.93,
+      offRate: 0,
+      js: 0.363,
+      ablAlpha: 0,
+    },
     sliceMinPct: 0,
     sliceMaxPct: 100,
     selectedId: null,
@@ -883,6 +890,12 @@
     state.pairArcs = buildPairArcs(state.visibleNodes, state.familyId, state.layoutMode);
     state.bridges = buildTwinBridges(state.visibleNodes, state.familyId, state.layoutMode);
 
+    pairArcsBtn.hidden = state.layoutMode !== 'stack' || state.pairArcs.length === 0;
+    pairArcsBtn.textContent = `⌒ Co-clamped pairs (${state.pairArcs.length})`;
+    bridgesBtn.hidden = state.layoutMode !== 'stack' || state.bridges.length === 0;
+    bridgesBtn.textContent = `⇄ Twin bridges (${state.bridges.length})`;
+    flowBtn.hidden = state.layoutMode !== 'stack';
+
     const passedCount = state.visibleNodes.filter((n) => isPassed(n.record)).length;
     const modelLabel = fam.id === 'all' ? '9 checkpoints' : fam.label;
     hudStat.innerHTML = `<strong>${state.visibleNodes.length}</strong> observations · ${esc(modelLabel)} · <strong>${passedCount}</strong> stability-passed`;
@@ -1169,19 +1182,81 @@
     }
   }
 
-  function drawTokenTimeFlow(basis, pal) {
-    const { mode, branch } = state.flow;
+  function drawCarryoverPillar(x, z, rate, color, label, basis, pal) {
+    const y0 = -1.14;
+    const maxH = 2.05;
+    const h = Math.max(0.06, rate * maxH);
+    const y1 = y0 + h;
+    const hw = 0.08;
+    const hd = 0.08;
+    const verts = [
+      [x - hw, y0, z - hd], [x + hw, y0, z - hd], [x + hw, y0, z + hd], [x - hw, y0, z + hd],
+      [x - hw, y1, z - hd], [x + hw, y1, z - hd], [x + hw, y1, z + hd], [x - hw, y1, z + hd],
+    ].map(([vx, vy, vz]) => project(vx, vy, vz, basis));
+    if (verts.some((v) => !v)) return;
+
+    const faces = [[0, 1, 5, 4], [2, 3, 7, 6], [1, 2, 6, 5], [3, 0, 4, 7], [4, 5, 6, 7]];
+    ctx.fillStyle = color;
+    ctx.globalAlpha = 0.24;
+    faces.forEach(([a, b, c, d]) => {
+      ctx.beginPath();
+      ctx.moveTo(verts[a].x, verts[a].y);
+      ctx.lineTo(verts[b].x, verts[b].y);
+      ctx.lineTo(verts[c].x, verts[c].y);
+      ctx.lineTo(verts[d].x, verts[d].y);
+      ctx.closePath();
+      ctx.fill();
+    });
+    ctx.globalAlpha = 1;
+    ctx.strokeStyle = color;
+    ctx.lineWidth = 1.4;
+    faces.forEach(([a, b, c, d]) => {
+      ctx.beginPath();
+      ctx.moveTo(verts[a].x, verts[a].y);
+      ctx.lineTo(verts[b].x, verts[b].y);
+      ctx.lineTo(verts[c].x, verts[c].y);
+      ctx.lineTo(verts[d].x, verts[d].y);
+      ctx.closePath();
+      ctx.stroke();
+    });
+
+    const lbl = project(x + 0.14, y1 + 0.04, z, basis);
+    if (lbl) {
+      ctx.font = '600 9.5px "IBM Plex Mono", monospace';
+      ctx.fillStyle = color;
+      ctx.textAlign = 'left';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(label, lbl.x, lbl.y);
+    }
+  }
+
+  function drawTokenTimeFlow(basis, pal, dt) {
+    const { checkpoint, mode, branch } = state.flow;
     const metrics = getFlowMetrics();
     const targetLayer = mode === 'workshop' ? 3 : 2;
+    const isAbl = checkpoint === 'abliterated';
+
+    // Smoothly interpolate visual goals whenever any dropdown changes
+    const goalRelease = branch === 8 ? -0.18 : branch === 16 ? 0.18 : 0.56;
+    const nDenom = Math.max(1, metrics.n || 14);
+    const goalOnRate = ((metrics.tOn + metrics.sOn) * 0.5) / nDenom;
+    const goalOffRate = ((metrics.tOff + metrics.sOff) * 0.5) / nDenom;
+    const a = 1 - Math.exp(-(dt || 0.016) * 7.5);
+    state.flowAnim.xRelease = lerp(state.flowAnim.xRelease, goalRelease, a);
+    state.flowAnim.onRate = lerp(state.flowAnim.onRate, goalOnRate, a);
+    state.flowAnim.offRate = lerp(state.flowAnim.offRate, goalOffRate, a);
+    state.flowAnim.js = lerp(state.flowAnim.js, metrics.js || 0, a);
+    state.flowAnim.ablAlpha = lerp(state.flowAnim.ablAlpha, isAbl ? 1 : 0, a);
+
     const xStart = -1.48;
-    const xPrefixStart = -0.82;
-    const xRelease = 0.18;
-    const xEnd = 1.48;
+    const xPrefixStart = -0.92;
+    const xRelease = state.flowAnim.xRelease;
+    const xEnd = 1.44;
     const zOn = 0.56;
     const zOff = -0.56;
     const yOf = (l) => (l / 15 - 0.5) * 2.05;
 
-    // 1. Floor timeline grid with identical-prefix token markers
+    // 1. Floor timeline grid
     const floorY = -1.16;
     const floorCorners = [
       [xStart, floorY, -0.86], [xEnd, floorY, -0.86], [xEnd, floorY, 0.86], [xStart, floorY, 0.86],
@@ -1198,25 +1273,24 @@
       ctx.stroke();
     }
 
-    // Token step columns (Prompt, Forced Prefix ticks, Free suffix ticks)
     const tokenTicks = [
-      { x: -1.15, label: 'PROMPT' },
-      { x: -0.55, label: 't=1' },
-      { x: -0.18, label: `t=${Math.round(branch / 2)}` },
-      { x: xRelease - 0.04, label: `t=${branch}` },
-      { x: 0.62, label: 'FREE +1' },
-      { x: 1.15, label: 'FREE +k' },
+      { x: -1.2, label: 'PROMPT' },
+      { x: xPrefixStart, label: 't=1' },
+      { x: lerp(xPrefixStart, xRelease, 0.5), label: `t=${Math.round(branch / 2)}` },
+      { x: xRelease - 0.03, label: `t=${branch}` },
+      { x: lerp(xRelease, xEnd, 0.45), label: 'FREE +1' },
+      { x: xEnd - 0.14, label: 'FREE +k' },
     ];
     tokenTicks.forEach((tk) => {
-      const a = project(tk.x, floorY, zOff, basis);
-      const b = project(tk.x, floorY, zOn, basis);
-      if (a && b) {
+      const pA = project(tk.x, floorY, zOff, basis);
+      const pB = project(tk.x, floorY, zOn, basis);
+      if (pA && pB) {
         ctx.strokeStyle = tk.x < xRelease ? pal.plateAttnStroke : pal.axisMuted;
         ctx.lineWidth = tk.x < xRelease ? 1.1 : 0.8;
         ctx.setLineDash(tk.x < xRelease ? [] : [3, 4]);
         ctx.beginPath();
-        ctx.moveTo(a.x, a.y);
-        ctx.lineTo(b.x, b.y);
+        ctx.moveTo(pA.x, pA.y);
+        ctx.lineTo(pB.x, pB.y);
         ctx.stroke();
         ctx.setLineDash([]);
       }
@@ -1229,36 +1303,56 @@
       }
     });
 
-    // Zone headers along floor
     const zLbl1 = project((xStart + xRelease) * 0.5, floorY - 0.21, 0.94, basis);
     const zLbl2 = project((xRelease + xEnd) * 0.5, floorY - 0.21, 0.94, basis);
     ctx.font = '600 9.5px "IBM Plex Mono", monospace';
     ctx.textAlign = 'center';
     if (zLbl1) {
       ctx.fillStyle = pal.plateEditedStroke;
-      ctx.fillText('IDENTICAL VISIBLE TOKENS · CLAMP ON (FRONT ONLY)', zLbl1.x, zLbl1.y);
+      ctx.fillText('IDENTICAL TOKENS · CLAMP ON (FRONT ONLY)', zLbl1.x, zLbl1.y);
     }
     if (zLbl2) {
       ctx.fillStyle = pal.axisText;
       ctx.fillText('CLAMP OFF BOTH TRACKS · FREE CONTINUATION', zLbl2.x, zLbl2.y);
     }
 
-    // 2. Two parallel 16-layer hybrid flow streams (Back = Untouched, Front = Intervened)
+    // 2. Two parallel 16-layer hybrid flow streams
     const tracks = [
       { z: zOff, intervened: false, title: 'UNTOUCHED CACHE (−Z)' },
       { z: zOn, intervened: true, title: 'INTERVENED CACHE (+Z)' },
     ];
-
-    // Sort tracks back-to-front by camera depth
-    tracks.sort((a, b) => {
-      const pa = project(0, 0, a.z, basis);
-      const pb = project(0, 0, b.z, basis);
+    tracks.sort((tA, tB) => {
+      const pa = project(0, 0, tA.z, basis);
+      const pb = project(0, 0, tB.z, basis);
       return (pb ? pb.z : 0) - (pa ? pa.z : 0);
     });
 
-    const jsStrength = clamp(metrics.js / 0.5, 0.25, 1);
+    const jsStrength = clamp(state.flowAnim.js / 0.5, 0.22, 1);
 
     tracks.forEach((tr) => {
+      // Abliterated checkpoint weight-edit curtain on layers L10–L15 (fades in smoothly when Abliterated selected!)
+      if (state.flowAnim.ablAlpha > 0.02) {
+        const cPts = [
+          [xStart, yOf(10), tr.z], [xEnd, yOf(10), tr.z],
+          [xEnd, yOf(15), tr.z], [xStart, yOf(15), tr.z],
+        ].map(([x, y, z]) => project(x, y, z, basis));
+        if (!cPts.some((p) => !p)) {
+          ctx.save();
+          ctx.globalAlpha = state.flowAnim.ablAlpha;
+          ctx.beginPath();
+          ctx.moveTo(cPts[0].x, cPts[0].y);
+          cPts.slice(1).forEach((p) => ctx.lineTo(p.x, p.y));
+          ctx.closePath();
+          ctx.fillStyle = pal.plateEditedFill;
+          ctx.fill();
+          ctx.strokeStyle = pal.plateEditedStroke;
+          ctx.lineWidth = 1;
+          ctx.setLineDash([4, 4]);
+          ctx.stroke();
+          ctx.restore();
+        }
+      }
+
       const trackLbl = project(xStart - 0.14, floorY + 0.05, tr.z, basis);
       if (trackLbl) {
         ctx.font = '600 9.5px "IBM Plex Mono", monospace';
@@ -1273,7 +1367,6 @@
         const isTarget = tr.intervened && l === targetLayer;
         const downstream = tr.intervened && l >= targetLayer;
 
-        // Left segment (Prompt + Forced Prefix: xStart -> xRelease)
         const p0 = project(xStart, y, tr.z, basis);
         const pMid = project(xRelease, y, tr.z, basis);
         const p1 = project(xEnd, y, tr.z, basis);
@@ -1284,7 +1377,7 @@
         ctx.lineTo(pMid.x, pMid.y);
         if (isTarget) {
           ctx.strokeStyle = pal.cacheOn;
-          ctx.lineWidth = 3.2;
+          ctx.lineWidth = 3.5;
         } else if (downstream && isAttn) {
           ctx.strokeStyle = pal.plateAttnStroke;
           ctx.lineWidth = 1.5;
@@ -1297,21 +1390,18 @@
         }
         ctx.stroke();
 
-        // Right segment (Free continuation after CLAMP OFF: xRelease -> xEnd)
         ctx.beginPath();
         ctx.moveTo(pMid.x, pMid.y);
         ctx.lineTo(p1.x, p1.y);
         if (tr.intervened && downstream) {
-          // Cache carryover ribbon — strongest on ATTN KV layers and downstream state!
           ctx.strokeStyle = isAttn ? pal.cacheOn : pal.plateEditedStroke;
-          ctx.lineWidth = isAttn ? 1.4 + jsStrength * 1.4 : 0.9 + jsStrength * 0.5;
+          ctx.lineWidth = isAttn ? 1.2 + state.flowAnim.onRate * 2.2 : 0.7 + state.flowAnim.onRate * 0.7;
         } else {
           ctx.strokeStyle = isAttn ? pal.cacheOff : pal.plateStroke;
           ctx.lineWidth = isAttn ? 1.1 : 0.6;
         }
         ctx.stroke();
 
-        // Animated cache-state pulses flowing forward through time across the CLAMP OFF wall
         if (isAttn || isTarget) {
           const speed = isTarget ? 0.34 : 0.24;
           const phase = (state.time * speed + l * 0.13 + (tr.intervened ? 0 : 0.4)) % 1;
@@ -1323,12 +1413,11 @@
               ? (afterWall ? pal.cacheOn : (isTarget ? '#ffffff' : pal.plateAttnStroke))
               : pal.cacheOff;
             ctx.beginPath();
-            ctx.arc(pp.x, pp.y, isTarget && !afterWall ? 3.2 : (tr.intervened && afterWall && isAttn ? 2.5 : 1.7), 0, Math.PI * 2);
+            ctx.arc(pp.x, pp.y, isTarget && !afterWall ? 3.2 : (tr.intervened && afterWall && isAttn ? 1.8 + state.flowAnim.onRate * 1.6 : 1.6), 0, Math.PI * 2);
             ctx.fill();
           }
         }
 
-        // Layer labels on left margin of back/front track
         if (tr.intervened && (isAttn || l === 0 || l === 3 || l === 15)) {
           const lp = project(xStart - 0.08, y, tr.z, basis);
           if (lp) {
@@ -1341,7 +1430,6 @@
         }
       }
 
-      // Vertical forward-pass sweep line at forced prefix end showing layers L0 -> L15 feeding into cache
       if (tr.intervened) {
         const b0 = project(xPrefixStart, yOf(targetLayer), tr.z, basis);
         const b1 = project(xRelease, yOf(targetLayer), tr.z, basis);
@@ -1358,7 +1446,16 @@
       }
     });
 
-    // 3. Translucent vertical Release Wall (CLAMP OFF) at x = xRelease
+    // Checkpoint header above tracks
+    const ckTop = project(-0.6, 1.24, 0, basis);
+    if (ckTop) {
+      ctx.font = '600 9.5px "IBM Plex Mono", monospace';
+      ctx.fillStyle = isAbl ? pal.plateEditedStroke : pal.plateAttnStroke;
+      ctx.textAlign = 'center';
+      ctx.fillText(isAbl ? 'ABLITERATED CHECKPOINT · L10–L15 W2 + L3–L15 ATTN/CONV EDITED' : 'ORIGINAL BASE CHECKPOINT · UNMODIFIED WEIGHTS', ckTop.x, ckTop.y);
+    }
+
+    // 3. Sliding vertical Release Wall (CLAMP OFF) with live JS divergence fill
     const wall = [
       [xRelease, -1.14, -0.82],
       [xRelease, 1.14, -0.82],
@@ -1376,28 +1473,49 @@
       ctx.lineWidth = 1.6;
       ctx.stroke();
 
-      const wTop = project(xRelease, 1.24, 0, basis);
+      // Live JS height stripe inside the wall
+      const jsTopY = lerp(-1.14, 1.05, jsStrength);
+      const jsBand = [
+        [xRelease, -1.14, -0.82], [xRelease, jsTopY, -0.82],
+        [xRelease, jsTopY, 0.82], [xRelease, -1.14, 0.82],
+      ].map(([x, y, z]) => project(x, y, z, basis));
+      if (!jsBand.some((w) => !w)) {
+        ctx.beginPath();
+        ctx.moveTo(jsBand[0].x, jsBand[0].y);
+        jsBand.slice(1).forEach((w) => ctx.lineTo(w.x, w.y));
+        ctx.closePath();
+        ctx.fillStyle = pal.wallFill;
+        ctx.fill();
+      }
+
+      const wTop = project(xRelease, 1.24, 0.45, basis);
       if (wTop) {
         ctx.font = '700 10px "IBM Plex Mono", monospace';
         ctx.fillStyle = pal.wallStroke;
         ctx.textAlign = 'center';
-        ctx.fillText(`CLAMP OFF @ k=${branch} · RELEASE JS=${metrics.js.toFixed(3)}`, wTop.x, wTop.y);
+        ctx.fillText(`CLAMP OFF @ k=${branch} · JS=${state.flowAnim.js.toFixed(3)}`, wTop.x, wTop.y);
       }
     }
 
-    // 4. Divergence outcome badges on right side of both tracks
-    const rOn = project(xEnd + 0.08, 0.15, zOn, basis);
-    const rOff = project(xEnd + 0.08, 0.15, zOff, basis);
-    ctx.font = '600 10px "IBM Plex Mono", monospace';
-    ctx.textAlign = 'left';
-    if (rOn) {
-      ctx.fillStyle = pal.cacheOn;
-      ctx.fillText(`CARRYOVER: ${metrics.tOn}/${metrics.n} (T) · ${metrics.sOn}/${metrics.n} (S)`, rOn.x, rOn.y);
-    }
-    if (rOff) {
-      ctx.fillStyle = pal.cacheOff;
-      ctx.fillText(`UNTOUCHED: ${metrics.tOff}/${metrics.n} (T) · ${metrics.sOff}/${metrics.n} (S)`, rOff.x, rOff.y);
-    }
+    // 4. Physical 3D Carryover Columns at the output edge (visibly rise/fall when changing any dropdown!)
+    drawCarryoverPillar(
+      xEnd + 0.14,
+      zOff,
+      state.flowAnim.offRate,
+      pal.cacheOff,
+      `UNTOUCHED: ${metrics.tOff}/${metrics.n} (T) · ${metrics.sOff}/${metrics.n} (S)`,
+      basis,
+      pal
+    );
+    drawCarryoverPillar(
+      xEnd + 0.14,
+      zOn,
+      state.flowAnim.onRate,
+      pal.cacheOn,
+      `CARRYOVER: ${metrics.tOn}/${metrics.n} (T) · ${metrics.sOn}/${metrics.n} (S)`,
+      basis,
+      pal
+    );
   }
 
   function drawTwinBridges(basis, pal) {
@@ -1564,7 +1682,7 @@
 
     if (state.layoutMode === 'flow') {
       lastProjected = [];
-      drawTokenTimeFlow(basis, pal);
+      drawTokenTimeFlow(basis, pal, dt);
       return;
     }
 
