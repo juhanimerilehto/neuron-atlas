@@ -10,6 +10,11 @@ PROGRAM=ROOT/'campaigns/lfm-inquiry-20261128-v1'
 def export(target):
     if not PROGRAM.exists():return
     dest=target/'evidence'/PROGRAM.name;dest.mkdir(parents=True,exist_ok=True)
+    review_pass=PROGRAM/'review-only-20261129-v1'
+    if (review_pass/'manifest.json').exists():
+        public_pass=dest/review_pass.name;public_pass.mkdir(exist_ok=True)
+        for name in ('manifest.json','retained-input-hashes.json','status.json','coverage.json','audit.json','preregistration-receipt.json'):
+            if (review_pass/name).exists():shutil.copyfile(review_pass/name,public_pass/name)
     calibration=ROOT/'campaigns/paired-lfm25-350m-v1/original/calibration.json'
     edited=ROOT/'campaigns/paired-lfm25-350m-v1/abliterated/calibration.json'
     assert calibration.read_bytes()==edited.read_bytes(),'Shared calibration assumption changed'

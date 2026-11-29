@@ -1,0 +1,13 @@
+{
+  "pass": "review-only-20261129-v1",
+  "stage": "registered",
+  "timestamp_utc": "2026-11-29T13:24:28.388904+00:00",
+  "missing": {
+    "Terra": 1212,
+    "Sol": 1110
+  },
+  "request_limits": {
+    "Terra": 180,
+    "Sol": 170
+  }
+}
