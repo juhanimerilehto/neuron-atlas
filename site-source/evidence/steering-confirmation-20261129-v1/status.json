@@ -1,14 +1,14 @@
 {
   "campaign": "steering-confirmation-20261129-v1",
   "stage": "generating",
-  "timestamp_utc": "2026-11-29T19:10:00.780591+00:00",
-  "checkpoint": "lfm-abliterated",
-  "prompts_complete": 26,
+  "timestamp_utc": "2026-11-29T19:39:32.933234+00:00",
+  "checkpoint": "qwen-abliterated",
+  "prompts_complete": 1,
   "prompts_total": 32,
   "completed": {
     "lfm-original": 1408,
-    "lfm-abliterated": 1162,
-    "qwen-original": 0,
-    "qwen-abliterated": 0
+    "lfm-abliterated": 1408,
+    "qwen-original": 592,
+    "qwen-abliterated": 23
   }
 }
