@@ -1,0 +1,13 @@
+{
+  "statistics_sha256": "21e463a26d9ff47550ad7d51b02a9f87f9d8bea2da2c3e1b234179438940b5e9",
+  "plot_source_sha256": "55a5b13817c4981684cb91b40f5facce2456d4b8485ff8a10de1b9acbd16f216",
+  "matplotlib": "3.8.2",
+  "public_files": {
+    "paired-effects.svg": "9ecf69ec22392c010e6a0d173573656125fa69fc4697ac4ab9c234d67d14a9b2",
+    "task-strata.svg": "60005c84ec9bc6ad47fcdeeb502cb7392fb6446f38c9a6fc943f44ae3f771668"
+  },
+  "local_previews": {
+    "paired-effects.png": "1c6e97c826572d95cb2309e7eb570dd4371a33a7203a222eed08048ac4e991dd",
+    "task-strata.png": "aed57db255923eab920bbea3800969a11636c408a61535486110b3df0dabab7d"
+  }
+}

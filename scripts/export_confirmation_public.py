@@ -42,8 +42,24 @@ def export(release):
         (release/'paperconfirm').mkdir(exist_ok=True);shutil.copyfile(p,release/'paperconfirm'/p.name)
     for name in ['run_paper_confirmation.py','launch_paper_confirmation.py','test_paper_confirmation.py','export_confirmation_public.py','check_confirmation_evidence.py','check_confirmation_public_selection_v1.py','summarize_confirmation_results.py']:
         shutil.copyfile(ROOT/'scripts'/name,release/'scripts'/name)
-    for p in [ROOT/'docs/paper-steering-carryover-draft.md',ROOT/'docs/steering-confirmation-20261129-v1.md',ROOT/'docs/campaign-steering-confirmation-20261129-v1.md',ROOT/'docs/confirmation-review-recovery-v2.md']:
+    for p in [ROOT/'docs/paper-steering-carryover-draft.md',ROOT/'docs/steering-confirmation-20261129-v1.md',ROOT/'docs/campaign-steering-confirmation-20261129-v1.md',ROOT/'docs/confirmation-review-recovery-v2.md',ROOT/'docs/confirmation-statistics-20261130-v1.md']:
         if p.exists():shutil.copyfile(p,release/'docs'/p.name)
+    analysis=ROOT/'analyses/confirmation-statistics-20261130-v1'
+    if (analysis/'statistics.json').exists():
+        statistics=json.loads((analysis/'statistics.json').read_text(encoding='utf-8'))
+        validation=json.loads((analysis/'validation.json').read_text(encoding='utf-8'))
+        assert validation['passed'] and validation['statistics_sha256']==hashlib.sha256((analysis/'statistics.json').read_bytes()).hexdigest()
+        assert statistics['retrospective'] and statistics['family_size']==100
+        public_analysis=release/'analyses'/analysis.name;public_analysis.mkdir(parents=True,exist_ok=True)
+        for name in ['analysis-plan.md','statistics.json','numeric-summaries.json','numeric-reproduction.json','contrasts.csv','validation.json','figure-provenance.json','requirements.txt','preserved-study-audit.json']:
+            shutil.copyfile(analysis/name,public_analysis/name)
+        for name in ['analyze_confirmation_statistics_v1.py','check_confirmation_statistics_v1.py','reproduce_confirmation_statistics_v1.py','plot_confirmation_statistics_v1.py']:
+            shutil.copyfile(ROOT/'scripts'/name,release/'scripts'/name)
+        for figure in (analysis/'figures').glob('*.svg'):
+            (public_analysis/'figures').mkdir(exist_ok=True)
+            shutil.copyfile(figure,public_analysis/'figures'/figure.name)
+            (dest/'statistics-v1').mkdir(exist_ok=True)
+            shutil.copyfile(figure,dest/'statistics-v1'/figure.name)
     counts={};review={}
     for p in OUT.glob('*/jobs.sqlite'):
         with sqlite3.connect(p.resolve().as_uri()+'?mode=ro',uri=True) as c:counts[p.parent.name]=c.execute("SELECT count(*) FROM jobs WHERE status='complete'").fetchone()[0]

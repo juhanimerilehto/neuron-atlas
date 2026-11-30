@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "no_response_corpus_required": true,
+  "paired_hypotheses_recomputed": 100,
+  "rater_tables_recomputed": 44,
+  "all_paired_and_simultaneous_intervals_recomputed": true,
+  "all_three_paired_bootstrap_models_recomputed": true,
+  "holm_and_stratum_sensitivity_recomputed": true,
+  "cluster_kappa_and_duplicate_intervals_recomputed": true,
+  "statistics_sha256": "21e463a26d9ff47550ad7d51b02a9f87f9d8bea2da2c3e1b234179438940b5e9",
+  "numeric_summaries_sha256": "5218632b2541c65eb6c6b43e3fb01645e610fb8dcd680395046a934ca51fb2c9",
+  "source_sha256": "e37ee3b80d11908e890f567027f73e819c428e735bfd4b8faf8df8362922e22c",
+  "scope": "Reproduction of numerical calculations from published derived counts; no claim of independent annotation extraction, human validation or model reproduction."
+}

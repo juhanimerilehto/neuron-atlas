@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "family_tests_checked": 100,
+  "table_identities_checked": true,
+  "binomial_tail_interval_checks": true,
+  "independent_exact_mcnemar_checks": true,
+  "known_holm_and_kappa_fixtures": true,
+  "all_input_hashes_unchanged": true,
+  "coverage_and_prior_duplicate_counts_reconciled": true,
+  "statistics_sha256": "21e463a26d9ff47550ad7d51b02a9f87f9d8bea2da2c3e1b234179438940b5e9",
+  "checker_sha256": "96d01aa8333984edc685926cf473481dc7d46453851e13e681a600ab3eda425d",
+  "public_checked": false,
+  "scope": "Formula and provenance verification, not human semantic validation or independent model reproduction."
+}

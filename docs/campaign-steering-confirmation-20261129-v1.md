@@ -4,6 +4,8 @@ All 4,000 registered configurations are complete. Terra and Sol each annotated a
 
 The fresh-prompt study confirms selected timing and stored-state effects in the LFM pair and replicates the assay with Chinese-language switching in the Qwen3-0.6B pair. Effects occur in both original and abliterated checkpoints. These finite, selected conditions do not establish a universal effect of abliteration, permanent learning or unique semantic functions of neurons.
 
+A subsequent [retrospective statistical supplement](confirmation-statistics-20261130-v1.md) adds paired uncertainty, a single 100-hypothesis correction family, consensus/task-preserving endpoints and prompt-dependence and reviewer-reliability checks. Workshop effects have the strongest prompt-level support; Qwen's adjusted support is weaker. Treating only eight task strata as independent units leaves insufficient resolution for corrected inference. That supplement does not replace the descriptive results below or retroactively introduce a registered significance gate.
+
 ## Design, identities and coverage
 
 The [registered protocol](steering-confirmation-20261129-v1.md) fixes 32 ordinary, LLM-authored prompts across eight strata, with exact-overlap checks against archived prompts. Conceptual overlap remains possible. Settings were selected from earlier findings before these responses were inspected:

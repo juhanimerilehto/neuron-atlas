@@ -1,0 +1,5 @@
+# Analysis environment only. Do not change the frozen inference environment.
+# Recorded successful runtime: Python3.11.5 on Windows.
+numpy==1.26.0
+scipy==1.11.4
+matplotlib==3.8.2
