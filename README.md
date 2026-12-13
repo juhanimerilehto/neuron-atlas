@@ -1,6 +1,12 @@
 # Neuron Atlas
 
-Explore what changes when we intervene on MLP activations in small language models. The public atlas shows exact before-and-after responses to ordinary prompts, selected matched random-direction controls, and evidence from discovery, validation and held-out tests. Each record identifies the intervention and its evidence status.
+Explore how small language models respond when we change individual neuron activations or the memory they use during a conversation. The catalogue pairs interventions with ordinary prompts, measured outputs and controls.
+
+## [The Surgery Lab](https://juhanimerilehto.github.io/neuron-atlas/lab/index.html)
+
+Explore six studies of memory, attention and self-report. Change checkpoints, compare recorded replies and inspect cases where a score moved but the answer stayed the same. These studies have their own units of analysis and are counted separately from the neuron catalogue.
+
+[Methods and downloadable trials](docs/surgery-lab.md) · [Reproduce the viewer statistics](scripts/check_surgery.mjs)
 
 [Open the interactive atlas](https://juhanimerilehto.github.io/neuron-atlas/) · [Published studies](#published-studies) · [Measurement architecture](docs/architecture.md)
 

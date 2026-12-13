@@ -141,3 +141,7 @@
     flex-direction: column;
   }
 }
+
+/* Surgery Lab navigation */
+@media (max-width:750px){.sidebar nav{flex-wrap:wrap}.sidebar nav .nav{width:auto;flex:1 0 94px;align-items:center}.sidebar nav .nav span{font-size:11px}}
+@media (min-width:751px){.sidebar{overflow-y:auto}}
